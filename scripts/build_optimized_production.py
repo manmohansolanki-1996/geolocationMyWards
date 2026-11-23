@@ -9,6 +9,9 @@ while maintaining high visual fidelity and zero external dependencies.
 import json
 import os
 import re
+import sys
+
+sys.setrecursionlimit(50000)
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(BASE_DIR, 'docs', 'wards', 'data')
@@ -22,34 +25,40 @@ ARTIFACT_META = os.path.join(ARTIFACT_DIR, 'ward_explorer.html.metadata.json')
 PROJECT_HTML = os.path.join(BASE_DIR, 'ward_explorer.html')
 DOCS_HTML = os.path.join(BASE_DIR, 'docs', 'wards', 'ward_explorer.html')
 
-PRELOAD_FILES = [
-    # Uttar Pradesh Nagar Nigams
-    'lucknow.json',
-    'kanpur.json',
-    'prayagraj.json',
-    'varanasi.json',
-    'agra.json',
-    'ghaziabad.json',
-    'meerut.json',
-    'ayodhya.json',
-    'gorakhpur.json',
-    'bareilly.json',
-    'aligarh.json',
-    'jhansi.json',
-    'mathura.json',
-    'saharanpur.json',
+def get_preload_files():
+    import glob
+    targets = set()
 
-    # Uttarakhand
-    'uttarakhand_all.json',
-    'dehradun.json',
-    'haridwar.json',
+    # All Uttar Pradesh District files (all 74 districts)
+    for f in glob.glob(os.path.join(DATA_DIR, 'uttar_pradesh_*.json')):
+        targets.add(os.path.basename(f))
 
-    # Other Major Indian Metros
-    'bikaner.json',
-    'jaipur.json',
-    'delhi.json',
-    'mumbai.json'
-]
+    # All Uttarakhand District files (all 13 districts) + Uttarakhand All
+    for f in glob.glob(os.path.join(DATA_DIR, 'uttarakhand_*.json')):
+        targets.add(os.path.basename(f))
+
+    # Major Cities
+    major_cities = [
+        'lucknow.json', 'kanpur.json', 'prayagraj.json', 'varanasi.json', 'agra.json',
+        'ghaziabad.json', 'meerut.json', 'ayodhya.json', 'gorakhpur.json', 'bareilly.json',
+        'aligarh.json', 'jhansi.json', 'mathura.json', 'saharanpur.json', 'moradabad.json',
+        'firozabad.json', 'deoria.json', 'sitapur.json', 'hardoi.json', 'bijnor.json',
+        'bulandshahr.json', 'jaunpur.json', 'mau.json', 'rampur.json', 'muzaffarnagar.json',
+        'dehradun.json', 'haridwar.json', 'nainital.json', 'haldwani.json', 'roorkee.json',
+        'kashipur.json', 'rudrapur.json', 'rishikesh.json', 'kotdwar.json',
+        'bikaner.json', 'jaipur.json', 'delhi.json', 'mumbai.json'
+    ]
+    for mc in major_cities:
+        if os.path.exists(os.path.join(DATA_DIR, mc)):
+            targets.add(mc)
+
+    # Exclude the 31MB raw uttar_pradesh_all.json since all 74 individual districts are already included!
+    if 'uttar_pradesh_all.json' in targets:
+        targets.remove('uttar_pradesh_all.json')
+
+    return sorted(list(targets))
+
+PRELOAD_FILES = get_preload_files()
 
 def simplify_ring(pts, tol=0.00008):
     if len(pts) <= 6:

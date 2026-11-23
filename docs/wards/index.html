@@ -899,10 +899,39 @@
       }
 
       function getWardsForSelection(file, cityName, distName, stateName) {
-        // Direct match in preloaded cities by filename
+        // Helper: filter features by town if a specific town is requested
+        function filterByTown(data) {
+          if (!data || !data.features || !cityName) return data;
+          const lowerC = cityName.toLowerCase();
+          if (lowerC.startsWith('all ') || !distName) return data;
+          
+          const normC = lowerC.replace(/[^a-z0-9]/g, '');
+          const townFeats = data.features.filter(f => {
+            const p = f.properties || {};
+            const sp = p.source_properties || {};
+            const t = (p.town || sp.ulbname || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+            return t && (t === normC || t.includes(normC) || normC.includes(t));
+          });
+
+          if (townFeats.length > 0) {
+            return {
+              type: 'FeatureCollection',
+              metadata: {
+                city: { en: cityName, hi: cityName },
+                district: { en: distName, hi: distName },
+                state: { en: stateName, hi: stateName },
+                ward_count: townFeats.length
+              },
+              features: townFeats
+            };
+          }
+          return data;
+        }
+
+        // 1. Direct match in preloaded cities by filename
         if (window.PRELOADED_CITIES && window.PRELOADED_CITIES[file]) {
           if (!cityName || cityName.toLowerCase().startsWith('all ' + (stateName || '').toLowerCase()) || !file.includes('_all.json')) {
-            return window.PRELOADED_CITIES[file];
+            return filterByTown(window.PRELOADED_CITIES[file]);
           }
         }
 
@@ -914,30 +943,30 @@
           for (const [k, d] of Object.entries(window.PRELOADED_CITIES)) {
             const base = k.replace(/\.json$/, '').toLowerCase().replace(/[^a-z0-9]/g, '');
             if (base.length >= 3 && !base.includes('all')) {
-              if (normC && (normC.includes(base) || base.includes(normC))) return d;
-              if (normD && (normD.includes(base) || base.includes(normD))) return d;
+              if (normC && (normC.includes(base) || base.includes(normC))) return filterByTown(d);
+              if (normD && (normD.includes(base) || base.includes(normD))) return filterByTown(d);
             }
           }
         }
 
-        // 3. Synthesize statewide dataset from all preloaded cities if requested
+        // 3. Statewide aggregation across all preloaded districts of this state
         if (window.PRELOADED_CITIES && (!cityName || cityName.toLowerCase().startsWith('all ' + (stateName || '').toLowerCase()))) {
-          const matchingCities = [];
+          const matchingDistricts = [];
           for (const [k, d] of Object.entries(window.PRELOADED_CITIES)) {
             const st = (d.metadata && d.metadata.state && (d.metadata.state.en || d.metadata.state)) || '';
             if (st.toLowerCase() === (stateName || '').toLowerCase() && !k.includes('_all.json')) {
-              matchingCities.push(d);
+              matchingDistricts.push(d);
             }
           }
-          if (matchingCities.length > 0) {
+          if (matchingDistricts.length > 0) {
             const combinedFeatures = [];
-            matchingCities.forEach(c => {
+            matchingDistricts.forEach(c => {
               if (c.features) combinedFeatures.push(...c.features);
             });
             return {
               type: 'FeatureCollection',
               metadata: {
-                city: { en: 'All Major Cities (' + stateName + ')', hi: 'समस्त प्रमुख नगर (' + stateName + ')' },
+                city: { en: 'All ' + stateName + ' (' + combinedFeatures.length + ' Wards)', hi: 'समस्त ' + stateName + ' (' + combinedFeatures.length + ' वार्ड)' },
                 state: { en: stateName, hi: stateName },
                 ward_count: combinedFeatures.length
               },
@@ -946,7 +975,7 @@
           }
         }
 
-        // Dynamic filter from state dataset if state dataset is preloaded
+        // 4. Dynamic filter from state dataset if state dataset is preloaded
         if (window.PRELOADED_CITIES) {
           let stateData = null;
           const stateKey = (stateName || '').toLowerCase().replace(/[^a-z0-9]/g, '_') + '_all.json';
