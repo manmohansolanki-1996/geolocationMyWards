@@ -19,6 +19,8 @@ HTML_SRC_PATH = os.path.join(BASE_DIR, 'docs', 'wards', 'index.html')
 ARTIFACT_DIR = '/Users/home/.gemini/antigravity/brain/bd5a614a-57e0-4712-8d76-2db7ead5dbff'
 ARTIFACT_HTML = os.path.join(ARTIFACT_DIR, 'ward_explorer.html')
 ARTIFACT_META = os.path.join(ARTIFACT_DIR, 'ward_explorer.html.metadata.json')
+PROJECT_HTML = os.path.join(BASE_DIR, 'ward_explorer.html')
+DOCS_HTML = os.path.join(BASE_DIR, 'docs', 'wards', 'ward_explorer.html')
 
 PRELOAD_FILES = [
     # Uttar Pradesh Nagar Nigams
@@ -182,8 +184,13 @@ def main():
 
     with open(ARTIFACT_HTML, 'w', encoding='utf-8') as fp:
         fp.write(standalone_html)
+    with open(PROJECT_HTML, 'w', encoding='utf-8') as fp:
+        fp.write(standalone_html)
+    with open(DOCS_HTML, 'w', encoding='utf-8') as fp:
+        fp.write(standalone_html)
     artifact_size_mb = os.path.getsize(ARTIFACT_HTML) / (1024 * 1024)
     print(f"Generated {ARTIFACT_HTML}: {artifact_size_mb:.2f} MB")
+    print(f"Generated {PROJECT_HTML}: {artifact_size_mb:.2f} MB")
 
     print("=== Step 4: Writing Artifact Metadata ===")
     meta = {
