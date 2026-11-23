@@ -29,6 +29,7 @@ _site/
 *.parquet
 *.pmtiles
 *.geojsonl.7z
+*.7z
 
 # Temporary
 downloads/

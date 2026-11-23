@@ -1,0 +1,1610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>India Ward Boundary Explorer | भारत वार्ड मानचित्र अन्वेषक</title>
+  <meta name="description" content="Select any state, district, or city in India to explore municipal ward boundaries, coordinates, and elected representatives on an interactive vector map.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="data/bundle.js"></script>
+  <style>
+    :root {
+      --bg-primary: #0a0e17;
+      --bg-surface: #111827;
+      --bg-card: #1a2234;
+      --bg-card-hover: #222d44;
+      --border: #2a364f;
+      --border-accent: #3b82f6;
+      --text-main: #f3f4f6;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+      --accent: #38bdf8;
+      --accent-glow: rgba(56, 189, 248, 0.35);
+      --highlight: #f59e0b;
+      --highlight-glow: rgba(245, 158, 11, 0.4);
+      --success: #10b981;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      user-select: none;
+    }
+
+    /* Top Navigation Bar */
+    header {
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      z-index: 30;
+      flex-shrink: 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-icon {
+      width: 36px;
+      height: 36px;
+      background: linear-gradient(135deg, #0284c7, #38bdf8);
+      border-radius: 9px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 18px;
+      color: #fff;
+      box-shadow: 0 0 16px var(--accent-glow);
+    }
+    .brand-title {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      line-height: 1.2;
+    }
+    .brand-title span { color: var(--accent); }
+    .brand-subtitle {
+      font-size: 11px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* Selectors in Header */
+    .controls-strip {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .select-group {
+      display: flex;
+      align-items: center;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 4px 10px;
+      gap: 8px;
+    }
+    .select-group label {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--text-dim);
+    }
+    select {
+      background: transparent;
+      border: none;
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      outline: none;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+    select option {
+      background: var(--bg-surface);
+      color: var(--text-main);
+    }
+
+    .btn-action {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      border-radius: 8px;
+      padding: 7px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s;
+    }
+    .btn-action:hover {
+      background: var(--border);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #0284c7, #0ea5e9);
+      border: none;
+      color: #fff;
+    }
+    .btn-primary:hover {
+      opacity: 0.9;
+      box-shadow: 0 0 12px var(--accent-glow);
+    }
+
+    /* Main Workspace */
+    .workspace {
+      display: flex;
+      flex: 1;
+      height: calc(100vh - 61px);
+      position: relative;
+    }
+
+    /* Left Sidebar: Ward Catalog */
+    .sidebar {
+      width: 380px;
+      background: var(--bg-surface);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      z-index: 20;
+      transition: transform 0.3s;
+    }
+    .sidebar-header {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(17, 24, 39, 0.7);
+      backdrop-filter: blur(8px);
+    }
+    .search-box {
+      position: relative;
+      margin-top: 8px;
+    }
+    .search-box input {
+      width: 100%;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 7px 10px 7px 32px;
+      color: var(--text-main);
+      font-size: 13px;
+      outline: none;
+      font-family: inherit;
+    }
+    .search-box input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 8px var(--accent-glow);
+    }
+    .search-icon {
+      position: absolute;
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-dim);
+      font-size: 14px;
+      pointer-events: none;
+    }
+
+    .ward-stats-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 16px;
+      background: var(--bg-primary);
+      border-bottom: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .badge-count {
+      background: var(--bg-card);
+      padding: 2px 8px;
+      border-radius: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      border: 1px solid var(--border);
+      font-family: var(--font-mono);
+    }
+
+    /* Wards Scrollable List */
+    .ward-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .ward-list::-webkit-scrollbar { width: 6px; }
+    .ward-list::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+
+    .ward-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      cursor: pointer;
+      transition: all 0.15s ease-out;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .ward-card:hover {
+      background: var(--bg-card-hover);
+      border-color: #475569;
+      transform: translateY(-1px);
+    }
+    .ward-card.active {
+      background: rgba(14, 165, 233, 0.12);
+      border-color: var(--accent);
+      box-shadow: 0 0 12px rgba(56, 189, 248, 0.25);
+    }
+    .ward-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .ward-num-badge {
+      width: 32px;
+      height: 32px;
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 13px;
+      color: var(--accent);
+      font-family: var(--font-mono);
+      flex-shrink: 0;
+    }
+    .ward-card.active .ward-num-badge {
+      background: var(--accent);
+      color: #0f172a;
+      border-color: var(--accent);
+    }
+    .ward-info {
+      min-width: 0;
+    }
+    .ward-name-en {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-main);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .ward-name-hi {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 1px;
+    }
+    .ward-rep {
+      font-size: 11px;
+      color: #38bdf8;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 2px;
+    }
+    .party-tag {
+      font-size: 9px;
+      font-weight: 800;
+      padding: 1px 4px;
+      border-radius: 3px;
+      background: rgba(255, 255, 255, 0.1);
+      color: #cbd5e1;
+    }
+
+    /* Center Map Container */
+    .map-container {
+      flex: 1;
+      position: relative;
+      background: radial-gradient(circle at 50% 50%, #0d1527 0%, #060911 100%);
+      overflow: hidden;
+    }
+
+    #mapSvg {
+      width: 100%;
+      height: 100%;
+      cursor: grab;
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+    #mapSvg:active { cursor: grabbing; }
+
+    /* SVG Ward Styles */
+    .ward-polygon {
+      fill: rgba(14, 165, 233, 0.35);
+      stroke: #38bdf8;
+      stroke-width: 1.2;
+      vector-effect: non-scaling-stroke;
+      transition: fill 0.15s, stroke 0.15s;
+      cursor: pointer;
+    }
+    .ward-polygon:hover {
+      fill: rgba(245, 158, 11, 0.65) !important;
+      stroke: #fbbf24 !important;
+      stroke-width: 2.2 !important;
+    }
+    .ward-polygon.selected {
+      fill: rgba(239, 68, 68, 0.7) !important;
+      stroke: #fca5a5 !important;
+      stroke-width: 3 !important;
+      filter: drop-shadow(0 0 10px rgba(239, 68, 68, 0.9));
+    }
+    .ward-label {
+      font-family: var(--font-mono);
+      font-size: 9px;
+      font-weight: 700;
+      fill: #94a3b8;
+      pointer-events: none;
+      text-anchor: middle;
+      dominant-baseline: central;
+    }
+    .ward-label.selected {
+      fill: #ffffff;
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    /* Map Float Controls */
+    .map-tools {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 10;
+    }
+    .map-tool-btn {
+      width: 36px;
+      height: 36px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+      transition: all 0.15s;
+    }
+    .map-tool-btn:hover {
+      background: var(--bg-card-hover);
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    /* Floating Ward Detail Card */
+    .ward-detail-card {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      width: 340px;
+      background: rgba(17, 24, 39, 0.92);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+      z-index: 15;
+      display: none;
+      animation: slideUp 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @keyframes slideUp {
+      from { transform: translateY(12px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    .detail-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+    }
+    .detail-title {
+      font-size: 17px;
+      font-weight: 800;
+      color: #fff;
+    }
+    .detail-subtitle {
+      font-size: 12px;
+      color: var(--accent);
+      margin-top: 2px;
+    }
+    .btn-close {
+      background: transparent;
+      border: none;
+      color: var(--text-dim);
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .btn-close:hover { color: #fff; }
+
+    .detail-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .detail-metric {
+      background: var(--bg-card);
+      padding: 8px 10px;
+      border-radius: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    .metric-label {
+      font-size: 10px;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--text-dim);
+    }
+    .metric-value {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-top: 3px;
+      font-family: var(--font-mono);
+    }
+
+    .rep-section {
+      background: rgba(14, 165, 233, 0.07);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 8px;
+      padding: 10px;
+      margin-bottom: 12px;
+    }
+    .rep-title {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      font-weight: 800;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .rep-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      margin-bottom: 4px;
+    }
+    .rep-name { font-weight: 700; color: #fff; }
+
+    /* Tooltip */
+    .map-tooltip {
+      position: absolute;
+      pointer-events: none;
+      background: rgba(15, 23, 42, 0.95);
+      border: 1px solid var(--accent);
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #fff;
+      display: none;
+      z-index: 100;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+      white-space: nowrap;
+    }
+
+    /* Modal / File drop */
+    #dropOverlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(10, 14, 23, 0.85);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 50;
+      border: 2px dashed var(--accent);
+    }
+    .drop-message {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Header Navigation & Selectors -->
+  <header>
+    <div class="brand">
+      <div class="brand-icon">🏛️</div>
+      <div>
+        <div class="brand-title">India <span>Ward Explorer</span></div>
+        <div class="brand-subtitle">भारत वार्ड मानचित्र अन्वेषक • Pan-India Boundary Viewer</div>
+      </div>
+    </div>
+
+    <div class="controls-strip">
+      <!-- State Dropdown -->
+      <div class="select-group">
+        <label for="stateSelect">1. State</label>
+        <select id="stateSelect">
+          <option value="">Loading states...</option>
+        </select>
+      </div>
+
+      <!-- District / City Dropdown -->
+      <div class="select-group">
+        <label for="citySelect">2. District / City</label>
+        <select id="citySelect">
+          <option value="">Select a state first</option>
+        </select>
+      </div>
+
+      <!-- Ward Quick Jump -->
+      <div class="select-group">
+        <label for="wardJumpSelect">3. Ward</label>
+        <select id="wardJumpSelect">
+          <option value="">All Wards</option>
+        </select>
+      </div>
+
+      <!-- Action buttons -->
+      <button class="btn-action" id="btnFitMap" title="Fit district boundaries in view">
+        <span>⛶</span> Fit District
+      </button>
+
+      <label class="btn-action" style="cursor: pointer;" title="Load your own GeoJSON file">
+        <span>📁</span> Upload GeoJSON
+        <input type="file" id="fileInput" accept=".json,.geojson" style="display: none;">
+      </label>
+
+      <button class="btn-action btn-primary" id="btnExportGeoJSON" title="Export current ward or city GeoJSON">
+        <span>📥</span> Export GeoJSON
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <div class="workspace" id="dropZone">
+    <div id="dropOverlay"><div class="drop-message">Drop your Ward GeoJSON anywhere to view</div></div>
+
+    <!-- Left Sidebar: Ward Search & Catalog -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div style="display: flex; justify-content: space-between; align-items: baseline;">
+          <h2 id="sidebarCityTitle" style="font-size: 15px; font-weight: 800;">Bikaner Wards</h2>
+          <span id="sidebarStateTitle" style="font-size: 11px; color: var(--text-muted);">Rajasthan</span>
+        </div>
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Search ward by number or name...">
+        </div>
+      </div>
+
+      <div class="ward-stats-bar">
+        <span>Total Municipal Wards</span>
+        <span class="badge-count" id="wardCountBadge">80</span>
+      </div>
+
+      <!-- Ward Cards Container -->
+      <div class="ward-list" id="wardList">
+        <!-- Dynamically injected cards -->
+      </div>
+    </aside>
+
+    <!-- Map Viewport -->
+    <main class="map-container" id="mapWrapper">
+      <svg id="mapSvg">
+        <g id="mapViewport">
+          <g id="polygonsGroup"></g>
+          <g id="labelsGroup"></g>
+          <g id="highlightGroup"></g>
+        </g>
+      </svg>
+
+      <!-- Map Zoom & View Controls -->
+      <div class="map-tools">
+        <button class="map-tool-btn" id="btnZoomIn" title="Zoom In">+</button>
+        <button class="map-tool-btn" id="btnZoomOut" title="Zoom Out">−</button>
+        <button class="map-tool-btn" id="btnResetView" title="Reset View">⟲</button>
+        <button class="map-tool-btn" id="btnToggleLabels" title="Toggle Ward Numbers">123</button>
+      </div>
+
+      <!-- Floating Ward Details Card -->
+      <div class="ward-detail-card" id="wardDetailCard">
+        <div class="detail-header">
+          <div>
+            <div class="detail-title" id="cardWardTitle">Ward No. 1</div>
+            <div class="detail-subtitle" id="cardWardSubTitle">वार्ड संख्या 1 • Bikaner</div>
+          </div>
+          <button class="btn-close" id="btnCloseCard">×</button>
+        </div>
+
+        <div class="detail-grid">
+          <div class="detail-metric">
+            <div class="metric-label">Ward No</div>
+            <div class="metric-value" id="cardWardNo">1</div>
+          </div>
+          <div class="detail-metric">
+            <div class="metric-label">Area Approx</div>
+            <div class="metric-value" id="cardWardArea">-</div>
+          </div>
+          <div class="detail-metric">
+            <div class="metric-label">Perimeter</div>
+            <div class="metric-value" id="cardWardPerim">-</div>
+          </div>
+          <div class="detail-metric">
+            <div class="metric-label">Centroid</div>
+            <div class="metric-value" id="cardWardCentroid">-</div>
+          </div>
+        </div>
+
+        <div class="rep-section" id="cardRepSection">
+          <div class="rep-title">Elected Representation</div>
+          <div class="rep-row">
+            <span style="color: var(--text-muted);">Councillor (पार्षद):</span>
+            <span class="rep-name" id="cardCouncillor">-</span>
+          </div>
+          <div class="rep-row">
+            <span style="color: var(--text-muted);">Mayor (महापौर):</span>
+            <span class="rep-name" id="cardMayor">-</span>
+          </div>
+          <div class="rep-row">
+            <span style="color: var(--text-muted);">MLA (विधायक):</span>
+            <span class="rep-name" id="cardMla">-</span>
+          </div>
+          <div class="rep-row">
+            <span style="color: var(--text-muted);">MP (सांसद):</span>
+            <span class="rep-name" id="cardMp">-</span>
+          </div>
+        </div>
+
+        <button class="btn-action btn-primary" id="btnDownloadSingleWard" style="width: 100%; justify-content: center;">
+          Download Single Ward GeoJSON
+        </button>
+      </div>
+
+      <!-- Tooltip -->
+      <div class="map-tooltip" id="mapTooltip"></div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // Application State
+      let masterIndex = null;
+      let currentFeatures = [];
+      let currentCityMeta = {};
+      let selectedWardIndex = null;
+      let showLabels = true;
+
+      // Transform / Pan-Zoom State
+      let zoom = 1;
+      let panX = 0;
+      let panY = 0;
+      let isDragging = false;
+      let startX, startY;
+      let bbox = [73.2, 27.9, 73.4, 28.1];
+
+      // DOM Elements
+      const stateSelect = document.getElementById('stateSelect');
+      const citySelect = document.getElementById('citySelect');
+      const wardJumpSelect = document.getElementById('wardJumpSelect');
+      const wardList = document.getElementById('wardList');
+      const searchInput = document.getElementById('searchInput');
+      const wardCountBadge = document.getElementById('wardCountBadge');
+      const sidebarCityTitle = document.getElementById('sidebarCityTitle');
+      const sidebarStateTitle = document.getElementById('sidebarStateTitle');
+      
+      const mapWrapper = document.getElementById('mapWrapper');
+      const mapSvg = document.getElementById('mapSvg');
+      const mapViewport = document.getElementById('mapViewport');
+      const polygonsGroup = document.getElementById('polygonsGroup');
+      const labelsGroup = document.getElementById('labelsGroup');
+      const highlightGroup = document.getElementById('highlightGroup');
+      const mapTooltip = document.getElementById('mapTooltip');
+      
+      const wardDetailCard = document.getElementById('wardDetailCard');
+      const cardWardTitle = document.getElementById('cardWardTitle');
+      const cardWardSubTitle = document.getElementById('cardWardSubTitle');
+      const cardWardNo = document.getElementById('cardWardNo');
+      const cardWardArea = document.getElementById('cardWardArea');
+      const cardWardPerim = document.getElementById('cardWardPerim');
+      const cardWardCentroid = document.getElementById('cardWardCentroid');
+      const cardCouncillor = document.getElementById('cardCouncillor');
+      const cardMayor = document.getElementById('cardMayor');
+      const cardMla = document.getElementById('cardMla');
+      const cardMp = document.getElementById('cardMp');
+
+      // Initialize
+      async function init() {
+        setupEventListeners();
+        if (window.WARD_MASTER_INDEX) {
+          masterIndex = window.WARD_MASTER_INDEX;
+          populateStates();
+          return;
+        }
+        try {
+          const res = await fetch('data/index.json');
+          if (!res.ok) throw new Error('Index not found');
+          masterIndex = await res.json();
+          populateStates();
+        } catch (e) {
+          console.warn('Could not fetch index.json directly, falling back to local defaults:', e);
+          loadFallbackState();
+        }
+      }
+
+      function populateStates() {
+        stateSelect.innerHTML = '<option value="">-- Select State --</option>';
+        if (!masterIndex || !masterIndex.states) return;
+        const states = Object.keys(masterIndex.states).sort();
+        states.forEach(st => {
+          const sObj = masterIndex.states[st];
+          const opt = document.createElement('option');
+          opt.value = st;
+          const hiName = sObj.name && sObj.name.hi ? ` (${sObj.name.hi})` : '';
+          opt.textContent = `${st}${hiName}`;
+          stateSelect.appendChild(opt);
+        });
+
+        // Default to Uttar Pradesh or Rajasthan if present
+        if (masterIndex.states['Uttar Pradesh']) {
+          stateSelect.value = 'Uttar Pradesh';
+          onStateChange();
+        } else if (masterIndex.states['Rajasthan']) {
+          stateSelect.value = 'Rajasthan';
+          onStateChange();
+        } else if (states.length > 0) {
+          stateSelect.value = states[0];
+          onStateChange();
+        }
+      }
+
+      function onStateChange() {
+        const selectedState = stateSelect.value;
+        citySelect.innerHTML = '<option value="">-- Select District / City --</option>';
+        wardJumpSelect.innerHTML = '<option value="">All Wards</option>';
+
+        if (!selectedState || !masterIndex.states[selectedState]) return;
+        const sObj = masterIndex.states[selectedState];
+
+        // 1. All State option
+        const allFile = sObj.file || (selectedState.toLowerCase().replace(/[^a-z0-9]/g, '_') + '_all.json');
+        const allOpt = document.createElement('option');
+        allOpt.value = allFile;
+        allOpt.setAttribute('data-city-name', 'All ' + selectedState);
+        allOpt.setAttribute('data-state-name', selectedState);
+        if (allOpt.dataset) {
+          allOpt.dataset.cityName = 'All ' + selectedState;
+          allOpt.dataset.stateName = selectedState;
+        }
+        allOpt.textContent = `All ${selectedState} (${(sObj.ward_count || 0).toLocaleString()} Wards)`;
+        citySelect.appendChild(allOpt);
+
+        // 2. Direct cities (if state has a flat cities object)
+        if (sObj.cities) {
+          const cKeys = Object.keys(sObj.cities).sort();
+          cKeys.forEach(ck => {
+            const cObj = sObj.cities[ck];
+            const opt = document.createElement('option');
+            opt.value = cObj.file || allFile;
+            opt.setAttribute('data-city-name', ck);
+            opt.setAttribute('data-state-name', selectedState);
+            if (opt.dataset) {
+              opt.dataset.cityName = ck;
+              opt.dataset.stateName = selectedState;
+            }
+            opt.textContent = `${ck} - ${cObj.ward_count} Wards`;
+            citySelect.appendChild(opt);
+          });
+        }
+
+        // 3. Districts (if state has districts object)
+        if (sObj.districts) {
+          const distKeys = Object.keys(sObj.districts).sort();
+          distKeys.forEach(dk => {
+            const dObj = sObj.districts[dk];
+            if (dObj.cities) {
+              const group = document.createElement('optgroup');
+              group.label = `${dk} District (${dObj.ward_count} Wards)`;
+              const cityNames = Object.keys(dObj.cities).sort();
+              cityNames.forEach(cn => {
+                const cObj = dObj.cities[cn];
+                const opt = document.createElement('option');
+                opt.value = cObj.file || allFile;
+                opt.setAttribute('data-city-name', cn);
+                opt.setAttribute('data-district-name', dk);
+                opt.setAttribute('data-state-name', selectedState);
+                if (opt.dataset) {
+                  opt.dataset.cityName = cn;
+                  opt.dataset.districtName = dk;
+                  opt.dataset.stateName = selectedState;
+                }
+                opt.textContent = `${cn} (${cObj.ward_count} Wards)`;
+                group.appendChild(opt);
+              });
+              citySelect.appendChild(group);
+            } else {
+              const opt = document.createElement('option');
+              opt.value = dObj.file || allFile;
+              opt.setAttribute('data-city-name', dk);
+              opt.setAttribute('data-district-name', dk);
+              opt.setAttribute('data-state-name', selectedState);
+              if (opt.dataset) {
+                opt.dataset.cityName = dk;
+                opt.dataset.districtName = dk;
+                opt.dataset.stateName = selectedState;
+              }
+              opt.textContent = `${dk} (${dObj.ward_count} Wards)`;
+              citySelect.appendChild(opt);
+            }
+          });
+        }
+
+        // Default select:
+        // For Uttar Pradesh, prefer Lucknow
+        // For Rajasthan, prefer Bikaner
+        // For Uttarakhand, prefer Dehradun or All Uttarakhand
+        let defaultIndex = 0;
+        for (let i = 0; i < citySelect.options.length; i++) {
+          const opt = citySelect.options[i];
+          const cName = (opt.getAttribute('data-city-name') || (opt.dataset && opt.dataset.cityName) || opt.textContent).toLowerCase();
+          if (selectedState === 'Uttar Pradesh' && cName.includes('lucknow')) {
+            defaultIndex = i; break;
+          } else if (selectedState === 'Rajasthan' && cName.includes('bikaner')) {
+            defaultIndex = i; break;
+          } else if (selectedState === 'Uttarakhand' && (cName.includes('dehradun') || cName.includes('all uttarakhand'))) {
+            defaultIndex = i; break;
+          }
+        }
+
+        if (citySelect.options.length > 0) {
+          citySelect.selectedIndex = defaultIndex;
+          if (citySelect.options[defaultIndex]) {
+            citySelect.options[defaultIndex].selected = true;
+            citySelect.value = citySelect.options[defaultIndex].value;
+          }
+        }
+
+        onCityChange();
+      }
+
+      function getWardsForSelection(file, cityName, distName, stateName) {
+        // Direct match in preloaded cities by filename
+        if (window.PRELOADED_CITIES && window.PRELOADED_CITIES[file]) {
+          if (!cityName || cityName.toLowerCase().startsWith('all ' + (stateName || '').toLowerCase()) || !file.includes('_all.json')) {
+            return window.PRELOADED_CITIES[file];
+          }
+        }
+
+        // 2. Direct match in preloaded cities by cityName or districtName
+        if (window.PRELOADED_CITIES) {
+          const normC = (cityName || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+          const normD = (distName || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+
+          for (const [k, d] of Object.entries(window.PRELOADED_CITIES)) {
+            const base = k.replace(/\.json$/, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+            if (base.length >= 3 && !base.includes('all')) {
+              if (normC && (normC.includes(base) || base.includes(normC))) return d;
+              if (normD && (normD.includes(base) || base.includes(normD))) return d;
+            }
+          }
+        }
+
+        // 3. Synthesize statewide dataset from all preloaded cities if requested
+        if (window.PRELOADED_CITIES && (!cityName || cityName.toLowerCase().startsWith('all ' + (stateName || '').toLowerCase()))) {
+          const matchingCities = [];
+          for (const [k, d] of Object.entries(window.PRELOADED_CITIES)) {
+            const st = (d.metadata && d.metadata.state && (d.metadata.state.en || d.metadata.state)) || '';
+            if (st.toLowerCase() === (stateName || '').toLowerCase() && !k.includes('_all.json')) {
+              matchingCities.push(d);
+            }
+          }
+          if (matchingCities.length > 0) {
+            const combinedFeatures = [];
+            matchingCities.forEach(c => {
+              if (c.features) combinedFeatures.push(...c.features);
+            });
+            return {
+              type: 'FeatureCollection',
+              metadata: {
+                city: { en: 'All Major Cities (' + stateName + ')', hi: 'समस्त प्रमुख नगर (' + stateName + ')' },
+                state: { en: stateName, hi: stateName },
+                ward_count: combinedFeatures.length
+              },
+              features: combinedFeatures
+            };
+          }
+        }
+
+        // Dynamic filter from state dataset if state dataset is preloaded
+        if (window.PRELOADED_CITIES) {
+          let stateData = null;
+          const stateKey = (stateName || '').toLowerCase().replace(/[^a-z0-9]/g, '_') + '_all.json';
+          if (window.PRELOADED_CITIES[stateKey]) {
+            stateData = window.PRELOADED_CITIES[stateKey];
+          } else if (window.PRELOADED_CITIES[file]) {
+            stateData = window.PRELOADED_CITIES[file];
+          }
+
+          if (stateData && stateData.features) {
+            if (!cityName || cityName.toLowerCase().startsWith('all ' + (stateName || '').toLowerCase())) {
+              return stateData;
+            }
+
+            const normC = (cityName || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+            const normD = (distName || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+
+            const matched = stateData.features.filter(f => {
+              const p = f.properties || {};
+              const t = (p.town || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+              const u = (p.source_properties && p.source_properties.ulbname || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+              const d = (p.district || (p.source_properties && p.source_properties.districtname) || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+
+              if (normC && (t.includes(normC) || normC.includes(t) || u.includes(normC) || normC.includes(u))) return true;
+              if (cityName.toLowerCase().startsWith('all wards') && normD && (d.includes(normD) || normD.includes(d))) return true;
+              return false;
+            });
+
+            if (matched.length > 0) {
+              return {
+                type: 'FeatureCollection',
+                metadata: {
+                  city: { en: cityName, hi: cityName },
+                  state: { en: stateName, hi: stateName },
+                  ward_count: matched.length
+                },
+                features: matched
+              };
+            }
+          }
+        }
+
+        return null;
+      }
+
+      async function onCityChange() {
+        const file = citySelect.value;
+        if (!file) return;
+
+        const selOpt = citySelect.options[citySelect.selectedIndex];
+        const cityName = selOpt ? (selOpt.getAttribute('data-city-name') || (selOpt.dataset && selOpt.dataset.cityName) || selOpt.text.split('(')[0].trim()) : '';
+        const distName = selOpt ? (selOpt.getAttribute('data-district-name') || (selOpt.dataset && selOpt.dataset.districtName) || '') : '';
+        const stateName = selOpt ? (selOpt.getAttribute('data-state-name') || (selOpt.dataset && selOpt.dataset.stateName) || stateSelect.value) : stateSelect.value;
+
+        // 1. Try preloaded or dynamic extraction in memory
+        const localData = getWardsForSelection(file, cityName, distName, stateName);
+        if (localData) {
+          loadGeoJsonData(localData);
+          return;
+        }
+
+        // 2. Fetch from data directory if online / web server
+        try {
+          const res = await fetch('data/' + file);
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const data = await res.json();
+          loadGeoJsonData(data);
+        } catch (e) {
+          console.warn('Fetch failed for', file, e);
+          if (window.PRELOADED_CITIES) {
+            const fallbackKey = Object.keys(window.PRELOADED_CITIES).find(k => {
+              const d = window.PRELOADED_CITIES[k];
+              const st = (d.metadata && d.metadata.state && (d.metadata.state.en || d.metadata.state)) || '';
+              return st.toLowerCase() === (stateName || '').toLowerCase();
+            });
+            if (fallbackKey) {
+              loadGeoJsonData(window.PRELOADED_CITIES[fallbackKey]);
+            }
+          }
+        }
+      }
+
+      function loadGeoJsonData(data) {
+        currentFeatures = data.features || [];
+        currentCityMeta = data.metadata || {};
+        selectedWardIndex = null;
+        closeWardCard();
+
+        // Update titles
+        const cityName = currentCityMeta.city ? (currentCityMeta.city.en || currentCityMeta.city) : 'Selected City';
+        const stateName = currentCityMeta.state ? (currentCityMeta.state.en || currentCityMeta.state) : '';
+        sidebarCityTitle.textContent = `${cityName} Wards`;
+        sidebarStateTitle.textContent = stateName;
+        wardCountBadge.textContent = currentFeatures.length;
+
+        // Calculate Bounding Box
+        bbox = calculateBBox(currentFeatures);
+
+        // Populate Ward Jump Dropdown
+        wardJumpSelect.innerHTML = '<option value="">All Wards (' + currentFeatures.length + ')</option>';
+        currentFeatures.forEach((f, idx) => {
+          const wNo = getFeatureWardNo(f, idx + 1);
+          const opt = document.createElement('option');
+          opt.value = idx;
+          opt.textContent = `Ward ${wNo}`;
+          wardJumpSelect.appendChild(opt);
+        });
+
+        // Render List and Map
+        renderWardList();
+        renderMap();
+        fitToDistrict();
+      }
+
+      function calculateBBox(features) {
+        let minX = 999, minY = 999, maxX = -999, maxY = -999;
+        features.forEach(f => {
+          const coords = f.geometry && f.geometry.coordinates;
+          function checkCoords(c) {
+            if (!c || !c.length) return;
+            if (typeof c[0] === 'number') {
+              if (!isNaN(c[0]) && !isNaN(c[1])) {
+                minX = Math.min(minX, c[0]);
+                minY = Math.min(minY, c[1]);
+                maxX = Math.max(maxX, c[0]);
+                maxY = Math.max(maxY, c[1]);
+              }
+            } else {
+              c.forEach(sub => checkCoords(sub));
+            }
+          }
+          checkCoords(coords);
+        });
+        if (minX === 999) return [77.5, 28.5, 80.5, 31.5];
+        return [minX, minY, maxX, maxY];
+      }
+
+      function getFeatureBBox(f) {
+        let minX = 999, minY = 999, maxX = -999, maxY = -999;
+        function checkCoords(c) {
+          if (!c || !c.length) return;
+          if (typeof c[0] === 'number') {
+            if (!isNaN(c[0]) && !isNaN(c[1])) {
+              minX = Math.min(minX, c[0]);
+              minY = Math.min(minY, c[1]);
+              maxX = Math.max(maxX, c[0]);
+              maxY = Math.max(maxY, c[1]);
+            }
+          } else {
+            c.forEach(sub => checkCoords(sub));
+          }
+        }
+        checkCoords(f.geometry && f.geometry.coordinates);
+        if (minX === 999) return bbox;
+        return [minX, minY, maxX, maxY];
+      }
+
+      function getFeatureWardNo(f, fallback) {
+        const p = f.properties || {};
+        return p.ward_no || p.Ward_No || p.WARD_NO || p.code || fallback;
+      }
+
+      function getFeatureNames(f, fallback) {
+        const p = f.properties || {};
+        let en = `Ward No. ${fallback}`;
+        let hi = `वार्ड संख्या ${fallback}`;
+        if (p.name && typeof p.name === 'object') {
+          en = p.name.en || en;
+          hi = p.name.hi || hi;
+        } else if (p.Ward_Name || p.ward_name) {
+          en = p.Ward_Name || p.ward_name;
+        }
+        return { en, hi };
+      }
+
+      function renderWardList(filterText = '') {
+        wardList.innerHTML = '';
+        const search = filterText.toLowerCase().trim();
+        const frag = document.createDocumentFragment();
+
+        let visibleCount = 0;
+        const maxCards = search ? 400 : 150;
+
+        for (let idx = 0; idx < currentFeatures.length; idx++) {
+          const f = currentFeatures[idx];
+          const wNo = getFeatureWardNo(f, idx + 1);
+          const names = getFeatureNames(f, wNo);
+          const p = f.properties || {};
+          const town = p.town || (p.source_properties && p.source_properties.ulbname) || '';
+          const corp = p.councillor && p.councillor.name ? (p.councillor.name.en || p.councillor.name) : (p.corporator || '');
+
+          if (search) {
+            const matchesNo = String(wNo).includes(search);
+            const matchesEn = names.en.toLowerCase().includes(search);
+            const matchesHi = names.hi.toLowerCase().includes(search);
+            const matchesCorp = corp.toLowerCase().includes(search);
+            const matchesTown = town.toLowerCase().includes(search);
+            if (!matchesNo && !matchesEn && !matchesHi && !matchesCorp && !matchesTown) continue;
+          }
+
+          visibleCount++;
+          if (visibleCount <= maxCards) {
+            const card = document.createElement('div');
+            card.className = 'ward-card' + (selectedWardIndex === idx ? ' active' : '');
+            card.setAttribute('data-idx', idx);
+            if (card.dataset) card.dataset.idx = idx;
+
+            card.innerHTML = `
+              <div class="ward-left">
+                <div class="ward-num-badge">${wNo}</div>
+                <div class="ward-info">
+                  <div class="ward-name-en">${names.en}</div>
+                  <div class="ward-name-hi">${names.hi}${town ? ' • <span style="color:var(--accent);font-weight:600">' + town + '</span>' : ''}</div>
+                  ${corp && corp !== 'To be updated' ? `<div class="ward-rep">👤 ${corp}</div>` : ''}
+                </div>
+              </div>
+            `;
+
+            card.addEventListener('click', () => selectWard(idx, true));
+            card.addEventListener('mouseenter', () => highlightWardOnHover(idx));
+            card.addEventListener('mouseleave', () => clearHover());
+
+            frag.appendChild(card);
+          }
+        }
+
+        wardList.appendChild(frag);
+        wardCountBadge.textContent = visibleCount;
+
+        if (visibleCount > maxCards) {
+          const notice = document.createElement('div');
+          notice.style.cssText = 'padding: 14px 16px; margin: 10px 0; background: rgba(56, 189, 248, 0.08); border: 1px dashed var(--border); border-radius: 8px; font-size: 11px; text-align: center; color: var(--text-muted); line-height: 1.5;';
+          notice.innerHTML = `Showing first <strong>${maxCards}</strong> of <strong>${visibleCount.toLocaleString()}</strong> wards.<br>Use the search box above to quickly find any specific ward by number, name, or city.`;
+          wardList.appendChild(notice);
+        }
+      }
+
+      // Projections (Geo Lon/Lat to SVG Width/Height)
+      function project(lon, lat, width, height) {
+        const [minX, minY, maxX, maxY] = bbox;
+        const pad = 40;
+        const availW = width - pad * 2;
+        const availH = height - pad * 2;
+
+        const scaleX = availW / (maxX - minX || 1);
+        const scaleY = availH / (maxY - minY || 1);
+        const scale = Math.min(scaleX, scaleY);
+
+        const cx = (minX + maxX) / 2;
+        const cy = (minY + maxY) / 2;
+
+        const x = width / 2 + (lon - cx) * scale;
+        const y = height / 2 - (lat - cy) * scale; // Invert Y
+        return [x, y];
+      }
+
+      function coordsToSvgPath(coords, geomType, w, h) {
+        if (!coords || !coords.length) return '';
+        let d = '';
+
+        function ringToPath(ring) {
+          if (!ring || ring.length < 3) return '';
+          let seg = '';
+          for (let i = 0; i < ring.length; i++) {
+            const pt = project(ring[i][0], ring[i][1], w, h);
+            seg += (i === 0 ? 'M' : 'L') + pt[0].toFixed(1) + ',' + pt[1].toFixed(1);
+          }
+          return seg + 'Z';
+        }
+
+        if (geomType === 'Polygon') {
+          coords.forEach(ring => { d += ringToPath(ring) + ' '; });
+        } else if (geomType === 'MultiPolygon') {
+          coords.forEach(poly => {
+            poly.forEach(ring => { d += ringToPath(ring) + ' '; });
+          });
+        }
+        return d;
+      }
+
+      function computeCentroid(coords, geomType) {
+        let sumX = 0, sumY = 0, count = 0;
+        function addRing(ring) {
+          ring.forEach(pt => {
+            sumX += pt[0];
+            sumY += pt[1];
+            count++;
+          });
+        }
+        if (geomType === 'Polygon') {
+          if (coords[0]) addRing(coords[0]);
+        } else if (geomType === 'MultiPolygon') {
+          coords.forEach(p => { if (p[0]) addRing(p[0]); });
+        }
+        return count > 0 ? [sumX / count, sumY / count] : [0, 0];
+      }
+
+      function renderMap() {
+        const rect = mapWrapper.getBoundingClientRect();
+        const w = rect.width > 50 ? rect.width : (window.innerWidth ? Math.max(window.innerWidth - 380, 400) : 800);
+        const h = rect.height > 50 ? rect.height : (window.innerHeight ? Math.max(window.innerHeight - 60, 400) : 600);
+
+        while (polygonsGroup.firstChild) polygonsGroup.removeChild(polygonsGroup.firstChild);
+        while (labelsGroup.firstChild) labelsGroup.removeChild(labelsGroup.firstChild);
+
+        const polyFrag = document.createDocumentFragment();
+        const labelFrag = document.createDocumentFragment();
+
+        const shouldRenderLabels = showLabels && (currentFeatures.length <= 150 || zoom >= 2.5);
+
+        currentFeatures.forEach((f, idx) => {
+          const geom = f.geometry;
+          if (!geom) return;
+
+          const pathStr = coordsToSvgPath(geom.coordinates, geom.type, w, h);
+          if (!pathStr) return;
+
+          const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+          path.setAttribute('d', pathStr);
+          path.setAttribute('class', 'ward-polygon' + (selectedWardIndex === idx ? ' selected' : ''));
+          path.setAttribute('data-idx', idx);
+          if (path.dataset) path.dataset.idx = idx;
+
+          path.addEventListener('click', (e) => {
+            e.stopPropagation();
+            selectWard(idx, true);
+          });
+
+          path.addEventListener('mousemove', (e) => showTooltip(e, f, idx));
+          path.addEventListener('mouseleave', hideTooltip);
+
+          polyFrag.appendChild(path);
+
+          // Add Centroid Label
+          if (shouldRenderLabels) {
+            const centroid = computeCentroid(geom.coordinates, geom.type);
+            const pt = project(centroid[0], centroid[1], w, h);
+            const wNo = getFeatureWardNo(f, idx + 1);
+
+            const text = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+            text.setAttribute('x', pt[0].toFixed(1));
+            text.setAttribute('y', pt[1].toFixed(1));
+            text.setAttribute('class', 'ward-label' + (selectedWardIndex === idx ? ' selected' : ''));
+            text.textContent = wNo;
+            labelFrag.appendChild(text);
+          }
+        });
+
+        polygonsGroup.appendChild(polyFrag);
+        labelsGroup.appendChild(labelFrag);
+      }
+
+      function selectWard(idx, shouldZoom = false) {
+        selectedWardIndex = idx;
+        const f = currentFeatures[idx];
+        if (!f) return;
+
+        // Update list highlight
+        const cards = wardList.querySelectorAll('.ward-card');
+        cards.forEach(c => {
+          const cIdx = parseInt(c.getAttribute('data-idx') || (c.dataset && c.dataset.idx) || -1);
+          c.classList.toggle('active', cIdx === idx);
+          if (cIdx === idx) {
+            c.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }
+        });
+
+        // Update SVG polygons
+        const polygons = polygonsGroup.querySelectorAll('.ward-polygon');
+        polygons.forEach(p => {
+          const pIdx = parseInt(p.getAttribute('data-idx') || (p.dataset && p.dataset.idx) || -1);
+          p.classList.toggle('selected', pIdx === idx);
+        });
+
+        // Update jump selector
+        wardJumpSelect.value = idx;
+
+        // Open Detail Card
+        openWardCard(f, idx);
+
+        if (shouldZoom) {
+          zoomToWard(f);
+        }
+      }
+
+      function openWardCard(f, idx) {
+        const wNo = getFeatureWardNo(f, idx + 1);
+        const names = getFeatureNames(f, wNo);
+        const p = f.properties || {};
+
+        cardWardTitle.textContent = names.en;
+        const town = p.town || (p.source_properties && p.source_properties.ulbname) || '';
+        cardWardSubTitle.textContent = `${names.hi}${town ? ' • ' + town : ''}`;
+        cardWardNo.textContent = wNo;
+
+        const areaRaw = p.area || p['st_area(shape)'];
+        if (areaRaw) {
+          const num = Number(areaRaw);
+          if (num > 10000) {
+            cardWardArea.textContent = (num / 1000000).toFixed(2) + ' km²';
+          } else if (num < 0.05) {
+            const km2 = num * 111 * 96;
+            cardWardArea.textContent = km2 >= 0.01 ? km2.toFixed(2) + ' km²' : (km2 * 1000000).toFixed(0) + ' m²';
+          } else {
+            cardWardArea.textContent = num.toFixed(2) + ' km²';
+          }
+        } else {
+          cardWardArea.textContent = 'Available in GIS';
+        }
+
+        const perimRaw = p.perimeter || p['st_perimeter(shape)'] || p['st_length(shape)'];
+        if (perimRaw) {
+          const pnum = Number(perimRaw);
+          if (pnum > 1000) {
+            cardWardPerim.textContent = (pnum / 1000).toFixed(2) + ' km';
+          } else if (pnum < 5.0) {
+            const km = pnum * 103;
+            cardWardPerim.textContent = km.toFixed(2) + ' km';
+          } else {
+            cardWardPerim.textContent = pnum.toFixed(1) + ' m';
+          }
+        } else {
+          cardWardPerim.textContent = '-';
+        }
+
+        const centroid = computeCentroid(f.geometry.coordinates, f.geometry.type);
+        cardWardCentroid.textContent = `${centroid[1].toFixed(4)}° N, ${centroid[0].toFixed(4)}° E`;
+
+        // Reps
+        const corp = p.councillor && p.councillor.name ? (p.councillor.name.en || p.councillor.name) : (p.corporator || 'Municipal Ward Rep');
+        const mayor = p.mayor && p.mayor.name ? (p.mayor.name.en || p.mayor.name) : ((town || p.district || 'Municipal') + ' Body');
+        const mla = p.mla && p.mla.name ? (p.mla.name.en || p.mla.name) : (p.AC || p.district || 'Vidhan Sabha Constituency');
+        const mp = p.mp && p.mp.name ? (p.mp.name.en || p.mp.name) : (p.district ? p.district + ' Lok Sabha' : 'Parliamentary');
+
+        cardCouncillor.textContent = corp;
+        cardMayor.textContent = mayor;
+        cardMla.textContent = mla;
+        cardMp.textContent = mp;
+
+        wardDetailCard.style.display = 'block';
+      }
+
+      function closeWardCard() {
+        wardDetailCard.style.display = 'none';
+        selectedWardIndex = null;
+        polygonsGroup.querySelectorAll('.ward-polygon').forEach(p => p.classList.remove('selected'));
+        wardList.querySelectorAll('.ward-card').forEach(c => c.classList.remove('active'));
+      }
+
+      function zoomToWard(f) {
+        const wBox = getFeatureBBox(f);
+        const centroid = computeCentroid(f.geometry.coordinates, f.geometry.type);
+        const rect = mapWrapper.getBoundingClientRect();
+        const w = rect.width > 50 ? rect.width : (window.innerWidth ? Math.max(window.innerWidth - 380, 400) : 800);
+        const h = rect.height > 50 ? rect.height : (window.innerHeight ? Math.max(window.innerHeight - 60, 400) : 600);
+        const pt = project(centroid[0], centroid[1], w, h);
+
+        const totalSpanX = Math.max(bbox[2] - bbox[0], 0.05);
+        const wardSpanX = Math.max(wBox[2] - wBox[0], 0.005);
+        let targetZoom = (totalSpanX / wardSpanX) * 0.4;
+        targetZoom = Math.max(2.5, Math.min(targetZoom, 28));
+
+        zoom = targetZoom;
+        panX = (w / 2) - pt[0] * zoom;
+        panY = (h / 2) - pt[1] * zoom;
+        applyTransform();
+      }
+
+      function fitToDistrict() {
+        zoom = 1;
+        panX = 0;
+        panY = 0;
+        applyTransform();
+      }
+
+      function applyTransform() {
+        mapViewport.setAttribute('transform', `translate(${panX}, ${panY}) scale(${zoom})`);
+      }
+
+      function showTooltip(e, f, idx) {
+        const wNo = getFeatureWardNo(f, idx + 1);
+        const names = getFeatureNames(f, wNo);
+        mapTooltip.style.display = 'block';
+        mapTooltip.style.left = (e.clientX + 14) + 'px';
+        mapTooltip.style.top = (e.clientY + 14) + 'px';
+        mapTooltip.innerHTML = `<strong>${names.en}</strong> (${names.hi})`;
+      }
+
+      function hideTooltip() {
+        mapTooltip.style.display = 'none';
+      }
+
+      function highlightWardOnHover(idx) {
+        const p = polygonsGroup.querySelector(`.ward-polygon[data-idx="${idx}"]`);
+        if (p && !p.classList.contains('selected')) {
+          p.style.fill = 'rgba(56, 189, 248, 0.35)';
+        }
+      }
+
+      function clearHover() {
+        polygonsGroup.querySelectorAll('.ward-polygon').forEach(p => {
+          if (!p.classList.contains('selected')) p.style.fill = '';
+        });
+      }
+
+      function setupEventListeners() {
+        stateSelect.addEventListener('change', onStateChange);
+        citySelect.addEventListener('change', onCityChange);
+        wardJumpSelect.addEventListener('change', (e) => {
+          if (e.target.value !== '') selectWard(parseInt(e.target.value), true);
+          else fitToDistrict();
+        });
+
+        searchInput.addEventListener('input', (e) => renderWardList(e.target.value));
+
+        document.getElementById('btnCloseCard').addEventListener('click', closeWardCard);
+        document.getElementById('btnFitMap').addEventListener('click', fitToDistrict);
+        document.getElementById('btnResetView').addEventListener('click', fitToDistrict);
+
+        document.getElementById('btnZoomIn').addEventListener('click', () => {
+          zoom *= 1.35;
+          applyTransform();
+        });
+        document.getElementById('btnZoomOut').addEventListener('click', () => {
+          zoom /= 1.35;
+          applyTransform();
+        });
+
+        document.getElementById('btnToggleLabels').addEventListener('click', () => {
+          showLabels = !showLabels;
+          renderMap();
+        });
+
+        // Pan and Zoom
+        mapSvg.addEventListener('mousedown', (e) => {
+          isDragging = true;
+          startX = e.clientX - panX;
+          startY = e.clientY - panY;
+        });
+        window.addEventListener('mousemove', (e) => {
+          if (!isDragging) return;
+          panX = e.clientX - startX;
+          panY = e.clientY - startY;
+          applyTransform();
+        });
+        window.addEventListener('mouseup', () => { isDragging = false; });
+
+        mapSvg.addEventListener('wheel', (e) => {
+          e.preventDefault();
+          const scaleFactor = e.deltaY < 0 ? 1.15 : 0.85;
+          const rect = mapWrapper.getBoundingClientRect();
+          const mouseX = e.clientX - rect.left;
+          const mouseY = e.clientY - rect.top;
+
+          panX = mouseX - (mouseX - panX) * scaleFactor;
+          panY = mouseY - (mouseY - panY) * scaleFactor;
+          zoom *= scaleFactor;
+          applyTransform();
+        }, { passive: false });
+
+        window.addEventListener('resize', () => {
+          renderMap();
+          applyTransform();
+        });
+
+        // File drop & upload
+        const fileInput = document.getElementById('fileInput');
+        fileInput.addEventListener('change', (e) => {
+          const file = e.target.files[0];
+          if (file) readFile(file);
+        });
+
+        const dropZone = document.getElementById('dropZone');
+        const dropOverlay = document.getElementById('dropOverlay');
+
+        ['dragenter', 'dragover'].forEach(name => {
+          window.addEventListener(name, (e) => {
+            e.preventDefault();
+            dropOverlay.style.display = 'flex';
+          });
+        });
+        ['dragleave', 'drop'].forEach(name => {
+          dropOverlay.addEventListener(name, (e) => {
+            e.preventDefault();
+            dropOverlay.style.display = 'none';
+          });
+        });
+        window.addEventListener('drop', (e) => {
+          e.preventDefault();
+          dropOverlay.style.display = 'none';
+          if (e.dataTransfer.files && e.dataTransfer.files.length > 0) {
+            readFile(e.dataTransfer.files[0]);
+          }
+        });
+
+        // Export GeoJSON
+        document.getElementById('btnExportGeoJSON').addEventListener('click', () => {
+          if (!currentFeatures.length) return;
+          const blob = new Blob([JSON.stringify({
+            type: "FeatureCollection",
+            metadata: currentCityMeta,
+            features: currentFeatures
+          }, null, 2)], { type: 'application/json' });
+          downloadBlob(blob, `${(currentCityMeta.city && currentCityMeta.city.en || 'wards').toLowerCase()}_wards.geojson`);
+        });
+
+        document.getElementById('btnDownloadSingleWard').addEventListener('click', () => {
+          if (selectedWardIndex === null) return;
+          const feat = currentFeatures[selectedWardIndex];
+          const wNo = getFeatureWardNo(feat, selectedWardIndex + 1);
+          const blob = new Blob([JSON.stringify({
+            type: "FeatureCollection",
+            metadata: { single_ward: wNo },
+            features: [feat]
+          }, null, 2)], { type: 'application/json' });
+          downloadBlob(blob, `ward_${wNo}_boundary.geojson`);
+        });
+      }
+
+      function readFile(file) {
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          try {
+            const data = JSON.parse(e.target.result);
+            loadGeoJsonData(data);
+            sidebarCityTitle.textContent = file.name.replace(/\.[^/.]+$/, "");
+          } catch (err) {
+            alert('Invalid JSON file format: ' + err.message);
+          }
+        };
+        reader.readAsText(file);
+      }
+
+      function downloadBlob(blob, filename) {
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      }
+
+      // Fallback if data/index.json is loaded on strict file://
+      function loadFallbackState() {
+        stateSelect.innerHTML = `
+          <option value="Rajasthan" selected>Rajasthan (राजस्थान)</option>
+        `;
+        citySelect.innerHTML = `
+          <option value="bikaner.json" selected>Bikaner (80 Wards)</option>
+          <option value="jaipur.json">Jaipur (150 Wards)</option>
+        `;
+        onCityChange();
+      }
+
+      init();
+    })();
+  </script>
+</body>
+</html>
