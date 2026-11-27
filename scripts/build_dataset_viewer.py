@@ -936,7 +936,8 @@ HTML_TEMPLATE = r'''<!DOCTYPE html>
         center: [22.5, 80.0],
         zoom: 4,
         zoomControl: true,
-        attributionControl: false
+        attributionControl: false,
+        preferCanvas: true
       });
 
       // 1. Dark Basemap (Default)
@@ -1308,7 +1309,7 @@ HTML_TEMPLATE = r'''<!DOCTYPE html>
       const data = await resp.json();
       tableColumns = ['Facility Name', 'Amenity Type', 'State', 'City', 'Latitude', 'Longitude'];
 
-      data.features.slice(0, 1500).forEach((f, idx) => {
+      data.features.forEach((f, idx) => {
         const p = f.properties || {};
         const coords = f.geometry?.coordinates || [null, null];
         const name = p.name || p['name:en'] || `Educational Facility #${idx + 1}`;
@@ -1458,7 +1459,7 @@ HTML_TEMPLATE = r'''<!DOCTYPE html>
       currentGeoJsonData = data;
       tableColumns = ['Soil Unit', 'Dominant Soil', 'Soil Symbol', 'Phase', 'Country'];
 
-      data.features.slice(0, 500).forEach((f, idx) => {
+      data.features.forEach((f, idx) => {
         const p = f.properties || {};
         rawFeatures.push({
           id: idx + 1,
@@ -1603,7 +1604,8 @@ HTML_TEMPLATE = r'''<!DOCTYPE html>
         else if (datasetId.includes('health')) color = '#10b981';
         else if (datasetId.includes('building')) color = '#8b5cf6';
 
-        const maxPoints = Math.min(validPoints.length, 1500);
+        // Render ALL verified features across all 36 States & UTs (preferCanvas handles 20k+ smoothly)
+        const maxPoints = validPoints.length;
         const bounds = [];
 
         for (let i = 0; i < maxPoints; i++) {
