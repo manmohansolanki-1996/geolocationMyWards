@@ -1,0 +1,1745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>India GeoData Explorer | भारत भू-स्थानिक डेटा पोर्टल</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #0a0e17;
+      --bg-card: #111827;
+      --bg-card-hover: #1f293d;
+      --bg-panel: rgba(17, 24, 39, 0.85);
+      --border-color: rgba(255, 255, 255, 0.08);
+      --border-focus: #3b82f6;
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --text-subtle: #6b7280;
+      --accent-blue: #3b82f6;
+      --accent-cyan: #06b6d4;
+      --accent-green: #10b981;
+      --accent-amber: #f59e0b;
+      --accent-purple: #8b5cf6;
+      --accent-rose: #f43f5e;
+      --accent-indigo: #6366f1;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --shadow-lg: 0 10px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.5);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      line-height: 1.5;
+    }
+
+    /* Top Navigation Bar */
+    header {
+      background: rgba(10, 14, 23, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-color);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      padding: 12px 24px;
+    }
+
+    .header-container {
+      max-width: 1600px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .brand-icon {
+      font-size: 28px;
+      background: linear-gradient(135deg, #f59e0b, #10b981);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 2px 8px rgba(245, 158, 11, 0.3));
+    }
+
+    .brand-title h1 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      background: linear-gradient(to right, #ffffff, #93c5fd);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .brand-title p {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+    }
+    .btn-primary:hover {
+      background: linear-gradient(135deg, #3b82f6, #2563eb);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: var(--border-color);
+      color: var(--text-main);
+    }
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .btn-lang {
+      background: rgba(16, 185, 129, 0.1);
+      border-color: rgba(16, 185, 129, 0.3);
+      color: #34d399;
+    }
+
+    /* Main Container */
+    main {
+      flex: 1;
+      max-width: 1600px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    /* Filter Controls Section */
+    .filter-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 20px 24px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .filter-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      align-items: flex-end;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-group label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .select-wrapper {
+      position: relative;
+    }
+
+    select, input[type="text"] {
+      width: 100%;
+      padding: 10px 14px;
+      background: #1a2234;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      color: var(--text-main);
+      font-size: 0.9rem;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    select:focus, input[type="text"]:focus {
+      border-color: var(--border-focus);
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+    }
+
+    .filter-actions {
+      display: flex;
+      gap: 10px;
+    }
+
+    /* KPI Summary Cards Grid */
+    .kpi-section {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .section-title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .section-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .location-badge {
+      font-size: 0.8rem;
+      padding: 4px 10px;
+      border-radius: 9999px;
+      background: rgba(59, 130, 246, 0.15);
+      border: 1px solid rgba(59, 130, 246, 0.3);
+      color: #60a5fa;
+      font-weight: 600;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+    }
+
+    .kpi-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .kpi-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .kpi-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+    }
+
+    .kpi-card.wards::before { background: var(--accent-blue); }
+    .kpi-card.aq::before { background: var(--accent-cyan); }
+    .kpi-card.police::before { background: var(--accent-rose); }
+    .kpi-card.energy::before { background: var(--accent-amber); }
+    .kpi-card.admin::before { background: var(--accent-green); }
+    .kpi-card.datasets::before { background: var(--accent-purple); }
+
+    .kpi-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .kpi-label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .kpi-icon {
+      font-size: 1.25rem;
+    }
+
+    .kpi-value {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.2;
+    }
+
+    .kpi-subtext {
+      font-size: 0.75rem;
+      color: var(--text-subtle);
+      margin-top: 4px;
+    }
+
+    .kpi-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 8px;
+      font-size: 0.75rem;
+      color: var(--accent-blue);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .kpi-link:hover { text-decoration: underline; }
+
+    /* Map & Explorer Split Layout */
+    .content-layout {
+      display: grid;
+      grid-template-columns: 1fr 380px;
+      gap: 24px;
+    }
+
+    @media (max-width: 1200px) {
+      .content-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Left Side: Category Filters & Dataset Cards */
+    .catalog-container {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .category-pills-scroll {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+    }
+
+    .cat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 9999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .cat-pill:hover {
+      background: var(--bg-card-hover);
+      color: var(--text-main);
+    }
+
+    .cat-pill.active {
+      background: rgba(59, 130, 246, 0.15);
+      border-color: var(--accent-blue);
+      color: #93c5fd;
+    }
+
+    .pill-count {
+      padding: 2px 6px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 9999px;
+      font-size: 0.7rem;
+    }
+
+    .cat-pill.active .pill-count {
+      background: var(--accent-blue);
+      color: #fff;
+    }
+
+    /* Dataset Cards Grid */
+    .dataset-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+      gap: 16px;
+    }
+
+    .dataset-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .dataset-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(59, 130, 246, 0.4);
+      box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.4);
+    }
+
+    .ds-top {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .ds-meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .ds-category-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #93c5fd;
+      background: rgba(59, 130, 246, 0.1);
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+
+    .ds-level-badge {
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--text-subtle);
+      background: rgba(255, 255, 255, 0.05);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    .ds-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.3;
+    }
+
+    .ds-desc {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .ds-source {
+      font-size: 0.72rem;
+      color: var(--text-subtle);
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .ds-formats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .format-tag {
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 4px;
+      text-transform: uppercase;
+    }
+
+    .format-parquet { background: rgba(16, 185, 129, 0.15); color: #34d399; }
+    .format-geojson { background: rgba(59, 130, 246, 0.15); color: #60a5fa; }
+    .format-pmtiles { background: rgba(139, 92, 246, 0.15); color: #a78bfa; }
+    .format-csv { background: rgba(245, 158, 11, 0.15); color: #fbbf24; }
+    .format-tif { background: rgba(244, 63, 94, 0.15); color: #fb7185; }
+
+    .ds-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-color);
+      gap: 8px;
+    }
+
+    .ds-file-info {
+      font-size: 0.75rem;
+      color: var(--text-subtle);
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn-xs {
+      padding: 6px 10px;
+      font-size: 0.75rem;
+      border-radius: var(--radius-sm);
+    }
+
+    /* Right Side: Map & Location Insights Panel */
+    .insights-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .panel-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .panel-header {
+      padding: 14px 16px;
+      background: rgba(255, 255, 255, 0.02);
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .panel-header h3 {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    #map-preview {
+      height: 280px;
+      width: 100%;
+      background: #0d131f;
+    }
+
+    .map-controls-row {
+      padding: 10px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0f1523;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .map-note {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+    }
+
+    /* Quick Links & Details in Panel */
+    .panel-content {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .quick-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .quick-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 12px;
+      background: #172033;
+      border-radius: var(--radius-sm);
+      font-size: 0.8rem;
+    }
+
+    .quick-item-label {
+      color: var(--text-muted);
+    }
+
+    .quick-item-value {
+      font-weight: 700;
+      color: #fff;
+    }
+
+    /* Modal Styles */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(8px);
+      z-index: 2000;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .modal-content {
+      background: #111827;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      width: 100%;
+      max-width: 720px;
+      max-height: 85vh;
+      overflow-y: auto;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .modal-header {
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .modal-header h2 {
+      font-size: 1.25rem;
+      color: #fff;
+      font-weight: 700;
+    }
+
+    .btn-close {
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1.5rem;
+      cursor: pointer;
+      line-height: 1;
+    }
+    .btn-close:hover { color: #fff; }
+
+    .modal-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      font-size: 0.88rem;
+      line-height: 1.6;
+    }
+
+    .detail-group {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .detail-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-subtle);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .code-box {
+      background: #090d16;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+      font-family: 'JetBrains Mono', monospace, Consolas;
+      font-size: 0.8rem;
+      color: #93c5fd;
+      overflow-x: auto;
+    }
+
+    /* Footer */
+    footer {
+      background: #070a10;
+      border-top: 1px solid var(--border-color);
+      padding: 24px;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-subtle);
+      margin-top: 40px;
+    }
+
+    footer a {
+      color: var(--accent-blue);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 48px 24px;
+      background: var(--bg-card);
+      border: 1px dashed var(--border-color);
+      border-radius: var(--radius-md);
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="brand">
+        <div class="brand-icon">🇮🇳</div>
+        <div class="brand-title">
+          <h1 id="txt-app-title">India GeoData Explorer</h1>
+          <p id="txt-app-subtitle">Unified Spatial Data Hub: State, District, City & Wards</p>
+        </div>
+      </a>
+      <div class="header-actions">
+        <button id="btn-lang-toggle" class="btn btn-lang" onclick="toggleLanguage()">
+          🌐 <span id="lbl-lang-btn">हिंदी</span>
+        </button>
+        <a href="../wards/index.html" class="btn btn-primary" id="btn-nav-wards" target="_blank">
+          🏙️ <span id="lbl-nav-wards">Municipal Ward Explorer</span> ↗
+        </a>
+        <a href="https://github.com/manmohansolanki-1996/geolocationMyWards" class="btn btn-outline" target="_blank">
+          ⭐ GitHub
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main>
+
+    <!-- Geographic Hierarchy Selector Bar -->
+    <section class="filter-card">
+      <div class="filter-grid">
+        <div class="form-group">
+          <label id="lbl-sel-state">State / UT (राज्य)</label>
+          <div class="select-wrapper">
+            <select id="sel-state" onchange="onStateChange()">
+              <option value="">All India (अखिल भारतीय)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label id="lbl-sel-district">District (जिला)</label>
+          <div class="select-wrapper">
+            <select id="sel-district" onchange="onDistrictChange()" disabled>
+              <option value="">All Districts (सभी जिले)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label id="lbl-sel-city">City / Urban Body (शहर / ULB)</label>
+          <div class="select-wrapper">
+            <select id="sel-city" onchange="onCityChange()" disabled>
+              <option value="">All Cities / Towns (समस्त नगर)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label id="lbl-search">Search Datasets (डेटासेट खोजें)</label>
+          <input type="text" id="txt-search" placeholder="Type title, format, tag, authority..." oninput="onSearchInput()">
+        </div>
+
+        <div class="filter-actions">
+          <button class="btn btn-outline" onclick="resetFilters()" id="btn-reset">
+            🔄 <span id="lbl-reset">Reset</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- KPI Summary Cards Section -->
+    <section class="kpi-section">
+      <div class="section-title-row">
+        <div class="section-title">
+          <span>📊</span>
+          <span id="txt-kpi-heading">Spatial Intelligence & Metrics</span>
+          <span id="badge-location" class="location-badge">All India (राष्ट्रीय)</span>
+        </div>
+        <div style="font-size: 0.8rem; color: var(--text-subtle);">
+          <span id="txt-data-coverage-indicator">62 Curated Open Geo Datasets</span>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <!-- Wards -->
+        <div class="kpi-card wards">
+          <div class="kpi-header">
+            <span class="kpi-label" id="lbl-kpi-wards">Municipal Wards</span>
+            <span class="kpi-icon">🏙️</span>
+          </div>
+          <div class="kpi-value" id="val-kpi-wards">75,000+</div>
+          <div class="kpi-subtext" id="sub-kpi-wards">Across 3,557 Cities & ULBs</div>
+          <a href="../wards/index.html" class="kpi-link" id="link-kpi-wards" target="_blank">Open Ward Explorer →</a>
+        </div>
+
+        <!-- Air Quality -->
+        <div class="kpi-card aq">
+          <div class="kpi-header">
+            <span class="kpi-label" id="lbl-kpi-aq">Air Quality Monitors</span>
+            <span class="kpi-icon">🌬️</span>
+          </div>
+          <div class="kpi-value" id="val-kpi-aq">500+</div>
+          <div class="kpi-subtext" id="sub-kpi-aq">36.2% Land Area within 50km</div>
+          <span class="kpi-link" style="color: var(--accent-cyan);">CPCB CAAQMS Network</span>
+        </div>
+
+        <!-- Police Stations -->
+        <div class="kpi-card police">
+          <div class="kpi-header">
+            <span class="kpi-label" id="lbl-kpi-police">Police Stations</span>
+            <span class="kpi-icon">🚓</span>
+          </div>
+          <div class="kpi-value" id="val-kpi-police">16,459</div>
+          <div class="kpi-subtext" id="sub-kpi-police">Geo-referenced Police Stations</div>
+          <span class="kpi-link" style="color: var(--accent-rose);">National Coverage</span>
+        </div>
+
+        <!-- Energy Plants -->
+        <div class="kpi-card energy">
+          <div class="kpi-header">
+            <span class="kpi-label" id="lbl-kpi-energy">Power Plants</span>
+            <span class="kpi-icon">⚡</span>
+          </div>
+          <div class="kpi-value" id="val-kpi-energy">534</div>
+          <div class="kpi-subtext" id="sub-kpi-energy">Solar, Hydro, Thermal, Wind</div>
+          <span class="kpi-link" style="color: var(--accent-amber);">Major Generation Units</span>
+        </div>
+
+        <!-- Administrative Units -->
+        <div class="kpi-card admin">
+          <div class="kpi-header">
+            <span class="kpi-label" id="lbl-kpi-admin">Districts & Towns</span>
+            <span class="kpi-icon">🏛️</span>
+          </div>
+          <div class="kpi-value" id="val-kpi-admin">785 / 3,557</div>
+          <div class="kpi-subtext" id="sub-kpi-admin">LGD 2026 Admin Boundaries</div>
+          <span class="kpi-link" style="color: var(--accent-green);">Blocks & Panchayats</span>
+        </div>
+
+        <!-- Datasets -->
+        <div class="kpi-card datasets">
+          <div class="kpi-header">
+            <span class="kpi-label" id="lbl-kpi-datasets">Geo Datasets</span>
+            <span class="kpi-icon">📦</span>
+          </div>
+          <div class="kpi-value" id="val-kpi-datasets">62</div>
+          <div class="kpi-subtext" id="sub-kpi-datasets">Across 17 Domains</div>
+          <span class="kpi-link" style="color: var(--accent-purple);">Parquet, GeoJSON, PMTiles</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Content Layout: Catalog on Left, Map & Insights on Right -->
+    <div class="content-layout">
+
+      <!-- Left Column: Catalog & Datasets -->
+      <div class="catalog-container">
+        
+        <!-- Category Filter Pills -->
+        <div class="category-pills-scroll" id="cat-pills-container">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Dataset Grid Header -->
+        <div class="section-title-row">
+          <div class="section-title">
+            <span id="txt-catalog-title">Available Datasets</span>
+            <span id="badge-dataset-count" class="location-badge">62 Datasets</span>
+          </div>
+          <div style="font-size: 0.8rem; color: var(--text-muted);">
+            <span id="txt-format-notice">Parquet • GeoJSON • PMTiles • CSV • Shapefile</span>
+          </div>
+        </div>
+
+        <!-- Grid of Dataset Cards -->
+        <div class="dataset-grid" id="dataset-grid">
+          <!-- Populated by JS -->
+        </div>
+
+      </div>
+
+      <!-- Right Column: Interactive Map Preview & Spatial Insights -->
+      <div class="insights-panel">
+        
+        <!-- Leaflet Map Card -->
+        <div class="panel-card">
+          <div class="panel-header">
+            <h3 id="txt-map-title">🗺️ Geographic Context Map</h3>
+            <span id="map-status-pill" class="location-badge">India Overview</span>
+          </div>
+          <div id="map-preview"></div>
+          <div class="map-controls-row">
+            <span class="map-note" id="txt-map-note">Click markers for facility details</span>
+            <button class="btn btn-outline btn-xs" onclick="resetMapView()">Zoom All India</button>
+          </div>
+        </div>
+
+        <!-- Location Quick Facts Card -->
+        <div class="panel-card">
+          <div class="panel-header">
+            <h3 id="txt-facts-title">📍 Selection Summary</h3>
+          </div>
+          <div class="panel-content">
+            <ul class="quick-list">
+              <li class="quick-item">
+                <span class="quick-item-label" id="lbl-fact-state">Selected State</span>
+                <span class="quick-item-value" id="val-fact-state">All India (राष्ट्रीय)</span>
+              </li>
+              <li class="quick-item">
+                <span class="quick-item-label" id="lbl-fact-district">Selected District</span>
+                <span class="quick-item-value" id="val-fact-district">All Districts (समस्त)</span>
+              </li>
+              <li class="quick-item">
+                <span class="quick-item-label" id="lbl-fact-city">Selected City / ULB</span>
+                <span class="quick-item-value" id="val-fact-city">All Cities (समस्त)</span>
+              </li>
+              <li class="quick-item">
+                <span class="quick-item-label" id="lbl-fact-wards">Municipal Wards in Unit</span>
+                <span class="quick-item-value" id="val-fact-wards">75,000+</span>
+              </li>
+              <li class="quick-item">
+                <span class="quick-item-label" id="lbl-fact-aq">Air Quality 50km Coverage</span>
+                <span class="quick-item-value" id="val-fact-aq">36.2%</span>
+              </li>
+              <li class="quick-item">
+                <span class="quick-item-label" id="lbl-fact-police">Police Stations in Unit</span>
+                <span class="quick-item-value" id="val-fact-police">16,459</span>
+              </li>
+            </ul>
+
+            <a href="../wards/index.html" id="btn-deep-link-wards" class="btn btn-primary" style="justify-content: center; margin-top: 8px;" target="_blank">
+              🚀 <span id="lbl-deep-link">Explore Municipal Wards in Map</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Featured Domains & Downloads -->
+        <div class="panel-card">
+          <div class="panel-header">
+            <h3 id="txt-featured-title">⚡ Quick Data Links</h3>
+          </div>
+          <div class="panel-content">
+            <p style="font-size: 0.78rem; color: var(--text-muted); line-height: 1.5;" id="txt-featured-desc">
+              Direct access to verified national datasets with open licenses:
+            </p>
+            <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 4px;">
+              <a href="https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/wards/INDIA_WARDS_ALL.parquet" class="btn btn-outline btn-xs" target="_blank">
+                ⬇️ All India Wards (Parquet - 110 MB)
+              </a>
+              <a href="https://github.com/manmohansolanki-1996/geolocationMyWards/raw/main/data/air-quality/monitor-coverage.csv" class="btn btn-outline btn-xs" target="_blank">
+                ⬇️ Air Quality Monitor Coverage (CSV)
+              </a>
+              <a href="https://github.com/manmohansolanki-1996/geolocationMyWards/raw/main/data/police/stations/INDIA_POLICE_STATIONS.geojson" class="btn btn-outline btn-xs" target="_blank">
+                ⬇️ Police Stations (GeoJSON - 16.5 MB)
+              </a>
+              <a href="https://github.com/manmohansolanki-1996/geolocationMyWards/raw/main/data/energy/power-plants/INDIA_ENERGY_PLANTS.geojson" class="btn btn-outline btn-xs" target="_blank">
+                ⬇️ Power Plants (GeoJSON)
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- Dataset Details & Schema Modal -->
+  <div class="modal-overlay" id="detail-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="modal-title">Dataset Details</h2>
+        <button class="btn-close" onclick="closeModal()">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="detail-group">
+          <span class="detail-label" id="lbl-modal-cat">Category & Level</span>
+          <span id="modal-category" style="color: var(--accent-cyan); font-weight: 600;"></span>
+        </div>
+
+        <div class="detail-group">
+          <span class="detail-label" id="lbl-modal-desc">Description</span>
+          <p id="modal-desc" style="color: var(--text-main);"></p>
+        </div>
+
+        <div class="detail-group">
+          <span class="detail-label" id="lbl-modal-sources">Official Sources & Authorities</span>
+          <div id="modal-sources" style="color: var(--text-muted);"></div>
+        </div>
+
+        <div class="detail-group">
+          <span class="detail-label" id="lbl-modal-formats">Formats & Files</span>
+          <div id="modal-files" style="display: flex; flex-direction: column; gap: 8px;"></div>
+        </div>
+
+        <div class="detail-group">
+          <span class="detail-label" id="lbl-modal-code">Quick Python (GeoPandas / DuckDB) Snippet</span>
+          <pre class="code-box" id="modal-code"></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>
+      🇮🇳 <strong>India GeoData Project</strong> — Open Geospatial Data for India • 
+      <a href="../wards/index.html">Municipal Ward Explorer</a> • 
+      <a href="https://github.com/manmohansolanki-1996/geolocationMyWards" target="_blank">GitHub Repository</a> • 
+      Open Government Data License & CC-BY 4.0
+    </p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <!-- Load pre-bundled database for offline/file:// support -->
+  <script src="portal_data.js"></script>
+
+  <script>
+    // Global State
+    let currentLang = 'en';
+    let db = null;
+    let activeCategory = 'all';
+    let selectedState = '';
+    let selectedDistrict = '';
+    let selectedCity = '';
+    let searchQuery = '';
+
+    // Leaflet Map Object
+    let map = null;
+    let mapMarkersLayer = null;
+    let mapBBoxLayer = null;
+
+    // Bilingual Dictionary
+    const i18n = {
+      en: {
+        app_title: "India GeoData Explorer",
+        app_subtitle: "Unified Spatial Data Hub: State, District, City & Wards",
+        lbl_lang_btn: "हिंदी",
+        lbl_nav_wards: "Municipal Ward Explorer",
+        lbl_sel_state: "State / UT",
+        lbl_sel_district: "District",
+        lbl_sel_city: "City / Urban Body",
+        lbl_search: "Search Datasets",
+        lbl_reset: "Reset Filters",
+        txt_kpi_heading: "Spatial Intelligence & Metrics",
+        lbl_kpi_wards: "Municipal Wards",
+        lbl_kpi_aq: "Air Quality Monitors",
+        lbl_kpi_police: "Police Stations",
+        lbl_kpi_energy: "Power Plants",
+        lbl_kpi_admin: "Districts & Towns",
+        lbl_kpi_datasets: "Geo Datasets",
+        txt_catalog_title: "Available Datasets",
+        txt_map_title: "🗺️ Geographic Context Map",
+        txt_map_note: "Click markers for facility details",
+        txt_facts_title: "📍 Selection Summary",
+        lbl_fact_state: "Selected State",
+        lbl_fact_district: "Selected District",
+        lbl_fact_city: "Selected City / ULB",
+        lbl_fact_wards: "Municipal Wards in Unit",
+        lbl_fact_aq: "Air Quality 50km Coverage",
+        lbl_fact_police: "Police Stations in Unit",
+        lbl_deep_link: "Explore Municipal Wards in Map",
+        txt_featured_title: "⚡ Quick Data Links",
+        txt_featured_desc: "Direct access to verified national datasets with open licenses:",
+        all_india: "All India (National)",
+        all_districts: "All Districts",
+        all_cities: "All Cities / Towns",
+        all_cat: "All Datasets",
+        no_results: "No datasets match your filters. Try clearing the search or category."
+      },
+      hi: {
+        app_title: "भारत भू-स्थानिक डेटा पोर्टल",
+        app_subtitle: "राज्य, जिला, शहर एवं वार्ड के अनुसार एकीकृत स्थानिक डेटा प्रणाली",
+        lbl_lang_btn: "English",
+        lbl_nav_wards: "नगरपालिका वार्ड एक्सप्लोरर",
+        lbl_sel_state: "राज्य / केंद्र शासित प्रदेश",
+        lbl_sel_district: "जिला",
+        lbl_sel_city: "शहर / नगर निकाय (ULB)",
+        lbl_search: "डेटासेट खोजें",
+        lbl_reset: "रीसेट करें",
+        txt_kpi_heading: "स्थानिक आँकड़े एवं मेट्रिक्स",
+        lbl_kpi_wards: "नगरपालिका वार्ड",
+        lbl_kpi_aq: "वायु गुणवत्ता मॉनिटर",
+        lbl_kpi_police: "पुलिस स्टेशन",
+        lbl_kpi_energy: "विद्युत संयंत्र",
+        lbl_kpi_admin: "जिले एवं नगर",
+        lbl_kpi_datasets: "भू-स्थानिक डेटासेट",
+        txt_catalog_title: "उपलब्ध डेटासेट",
+        txt_map_title: "🗺️ भौगोलिक मानचित्र",
+        txt_map_note: "विवरण देखने के लिए मार्कर पर क्लिक करें",
+        txt_facts_title: "📍 चयनित इकाई सारांश",
+        lbl_fact_state: "चयनित राज्य",
+        lbl_fact_district: "चयनित जिला",
+        lbl_fact_city: "चयनित शहर / निकाय",
+        lbl_fact_wards: "इकाई में नगरपालिका वार्ड",
+        lbl_fact_aq: "50 किमी में वायु गुणवत्ता कवरेज",
+        lbl_fact_police: "इकाई में पुलिस स्टेशन",
+        lbl_deep_link: "मानचित्र पर नगरपालिका वार्ड देखें",
+        txt_featured_title: "⚡ त्वरित डेटा डाउनलोड",
+        txt_featured_desc: "खुले लाइसेंस के साथ राष्ट्रीय सत्यापित डेटासेट तक सीधी पहुंच:",
+        all_india: "अखिल भारतीय (राष्ट्रीय)",
+        all_districts: "सभी जिले",
+        all_cities: "समस्त नगर",
+        all_cat: "समस्त डेटासेट",
+        no_results: "आपके फिल्टर से मेल खाता कोई डेटासेट नहीं मिला। कृपया खोज साफ़ करें।"
+      }
+    };
+
+    // Initialize Leaflet Map
+    function initMap() {
+      map = L.map('map-preview', {
+        center: [22.5, 80.0],
+        zoom: 4,
+        zoomControl: true,
+        attributionControl: false
+      });
+
+      L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+        maxZoom: 19
+      }).addTo(map);
+
+      mapMarkersLayer = L.layerGroup().addTo(map);
+      mapBBoxLayer = L.layerGroup().addTo(map);
+    }
+
+    // Reset Map View
+    function resetMapView() {
+      if (!map) return;
+      map.setView([22.5, 80.0], 4);
+    }
+
+    // Initialize Portal Data
+    async function initData() {
+      if (window.GEODATA_PORTAL_DATABASE) {
+        db = window.GEODATA_PORTAL_DATABASE;
+      } else {
+        try {
+          const resp = await fetch('data/portal_index.json');
+          db = await resp.json();
+        } catch (err) {
+          console.error("Could not fetch portal_index.json:", err);
+          return;
+        }
+      }
+
+      populateStateDropdown();
+      populateCategoryPills();
+      updateDashboard();
+      renderDatasets();
+      plotSamplePowerPlants();
+    }
+
+    // Populate State Dropdown
+    function populateStateDropdown() {
+      const sel = document.getElementById('sel-state');
+      sel.innerHTML = `<option value="">${i18n[currentLang].all_india}</option>`;
+      
+      const states = Object.keys(db.hierarchy).sort();
+      states.forEach(s => {
+        const item = db.hierarchy[s];
+        const label = currentLang === 'hi' && item.name_hi ? `${item.name_hi} (${s})` : s;
+        const opt = document.createElement('option');
+        opt.value = s;
+        opt.textContent = label;
+        sel.appendChild(opt);
+      });
+    }
+
+    // Populate Category Pills
+    function populateCategoryPills() {
+      const container = document.getElementById('cat-pills-container');
+      container.innerHTML = '';
+
+      // "All" pill
+      const allPill = document.createElement('div');
+      allPill.className = `cat-pill ${activeCategory === 'all' ? 'active' : ''}`;
+      allPill.onclick = () => selectCategory('all');
+      allPill.innerHTML = `🌐 <span>${i18n[currentLang].all_cat}</span> <span class="pill-count">${db.datasets.length}</span>`;
+      container.appendChild(allPill);
+
+      const cats = db.categories;
+      const sortedCatKeys = Object.keys(cats).sort((a,b) => (cats[a].order || 99) - (cats[b].order || 99));
+
+      sortedCatKeys.forEach(catKey => {
+        const catMeta = cats[catKey];
+        const count = db.summary.category_counts[catKey] || 0;
+        if (count === 0) return;
+
+        const pill = document.createElement('div');
+        pill.className = `cat-pill ${activeCategory === catKey ? 'active' : ''}`;
+        pill.onclick = () => selectCategory(catKey);
+        
+        const catName = currentLang === 'hi' && catMeta.hi ? catMeta.hi : catMeta.en;
+        pill.innerHTML = `${catMeta.icon || '📁'} <span>${catName}</span> <span class="pill-count">${count}</span>`;
+        container.appendChild(pill);
+      });
+    }
+
+    function selectCategory(catKey) {
+      activeCategory = catKey;
+      populateCategoryPills();
+      renderDatasets();
+    }
+
+    // State Change Handler
+    function onStateChange() {
+      selectedState = document.getElementById('sel-state').value;
+      selectedDistrict = '';
+      selectedCity = '';
+
+      const distSel = document.getElementById('sel-district');
+      const citySel = document.getElementById('sel-city');
+
+      if (!selectedState) {
+        distSel.innerHTML = `<option value="">${i18n[currentLang].all_districts}</option>`;
+        distSel.disabled = true;
+        citySel.innerHTML = `<option value="">${i18n[currentLang].all_cities}</option>`;
+        citySel.disabled = true;
+        resetMapView();
+        clearBBoxMap();
+      } else {
+        distSel.disabled = false;
+        distSel.innerHTML = `<option value="">${i18n[currentLang].all_districts}</option>`;
+        
+        const stateObj = db.hierarchy[selectedState];
+        if (stateObj && stateObj.districts) {
+          const distNames = Object.keys(stateObj.districts).sort();
+          distNames.forEach(d => {
+            const dObj = stateObj.districts[d];
+            const dLabel = currentLang === 'hi' && dObj.name_hi ? `${dObj.name_hi} (${d})` : d;
+            const opt = document.createElement('option');
+            opt.value = d;
+            opt.textContent = dLabel;
+            distSel.appendChild(opt);
+          });
+        }
+
+        citySel.innerHTML = `<option value="">${i18n[currentLang].all_cities}</option>`;
+        citySel.disabled = true;
+
+        // Zoom map to state bbox
+        if (stateObj && stateObj.bbox && stateObj.bbox.length === 4) {
+          zoomToBBox(stateObj.bbox, stateObj.name_en);
+        }
+      }
+
+      updateDashboard();
+      renderDatasets();
+      updateDeepLinks();
+    }
+
+    // District Change Handler
+    function onDistrictChange() {
+      selectedDistrict = document.getElementById('sel-district').value;
+      selectedCity = '';
+
+      const citySel = document.getElementById('sel-city');
+
+      if (!selectedDistrict) {
+        citySel.innerHTML = `<option value="">${i18n[currentLang].all_cities}</option>`;
+        citySel.disabled = true;
+        // Re-zoom to state
+        const stateObj = db.hierarchy[selectedState];
+        if (stateObj && stateObj.bbox) zoomToBBox(stateObj.bbox, stateObj.name_en);
+      } else {
+        citySel.disabled = false;
+        citySel.innerHTML = `<option value="">${i18n[currentLang].all_cities}</option>`;
+
+        const stateObj = db.hierarchy[selectedState];
+        const distObj = stateObj?.districts?.[selectedDistrict];
+
+        if (distObj && distObj.cities) {
+          distObj.cities.forEach(c => {
+            const opt = document.createElement('option');
+            opt.value = c.name;
+            opt.textContent = `${c.name} (${c.ward_count} wards)`;
+            citySel.appendChild(opt);
+          });
+        }
+
+        if (distObj && distObj.bbox && distObj.bbox.length === 4) {
+          zoomToBBox(distObj.bbox, distObj.name_en);
+        }
+      }
+
+      updateDashboard();
+      renderDatasets();
+      updateDeepLinks();
+    }
+
+    // City Change Handler
+    function onCityChange() {
+      selectedCity = document.getElementById('sel-city').value;
+
+      if (selectedCity) {
+        const stateObj = db.hierarchy[selectedState];
+        const distObj = stateObj?.districts?.[selectedDistrict];
+        const cityObj = distObj?.cities?.find(c => c.name === selectedCity);
+        if (cityObj && cityObj.bbox && cityObj.bbox.length === 4) {
+          zoomToBBox(cityObj.bbox, cityObj.name);
+        }
+      } else if (selectedDistrict) {
+        const stateObj = db.hierarchy[selectedState];
+        const distObj = stateObj?.districts?.[selectedDistrict];
+        if (distObj && distObj.bbox) zoomToBBox(distObj.bbox, distObj.name_en);
+      }
+
+      updateDashboard();
+      updateDeepLinks();
+    }
+
+    function onSearchInput() {
+      searchQuery = document.getElementById('txt-search').value.trim().toLowerCase();
+      renderDatasets();
+    }
+
+    function resetFilters() {
+      document.getElementById('sel-state').value = '';
+      document.getElementById('sel-district').value = '';
+      document.getElementById('sel-city').value = '';
+      document.getElementById('txt-search').value = '';
+      selectedState = '';
+      selectedDistrict = '';
+      selectedCity = '';
+      searchQuery = '';
+      activeCategory = 'all';
+
+      const distSel = document.getElementById('sel-district');
+      const citySel = document.getElementById('sel-city');
+      distSel.innerHTML = `<option value="">${i18n[currentLang].all_districts}</option>`;
+      distSel.disabled = true;
+      citySel.innerHTML = `<option value="">${i18n[currentLang].all_cities}</option>`;
+      citySel.disabled = true;
+
+      populateCategoryPills();
+      updateDashboard();
+      renderDatasets();
+      resetMapView();
+      clearBBoxMap();
+      updateDeepLinks();
+    }
+
+    // Zoom Map to Bounding Box
+    function zoomToBBox(bbox, label) {
+      if (!map || !bbox || bbox.length < 4) return;
+      clearBBoxMap();
+
+      // bbox: [min_lon, min_lat, max_lon, max_lat]
+      const bounds = [[bbox[1], bbox[0]], [bbox[3], bbox[2]]];
+      map.fitBounds(bounds, { padding: [20, 20], maxZoom: 13 });
+
+      const rect = L.rectangle(bounds, {
+        color: '#3b82f6',
+        weight: 2,
+        fillColor: '#3b82f6',
+        fillOpacity: 0.1
+      }).addTo(mapBBoxLayer);
+
+      rect.bindPopup(`<b>${label}</b><br>Bounding Box: ${bbox[1].toFixed(3)}, ${bbox[0].toFixed(3)} to ${bbox[3].toFixed(3)}, ${bbox[2].toFixed(3)}`);
+      
+      document.getElementById('map-status-pill').textContent = label;
+    }
+
+    function clearBBoxMap() {
+      if (mapBBoxLayer) mapBBoxLayer.clearLayers();
+      document.getElementById('map-status-pill').textContent = 'India Overview';
+    }
+
+    // Plot Sample Energy Power Plants
+    function plotSamplePowerPlants() {
+      if (!map || !db || !db.sample_power_plants) return;
+      mapMarkersLayer.clearLayers();
+
+      db.sample_power_plants.forEach(plant => {
+        if (!plant.lat || !plant.lng) return;
+        
+        let color = '#f59e0b';
+        if (plant.type.includes('hydro')) color = '#06b6d4';
+        else if (plant.type.includes('solar')) color = '#10b981';
+        else if (plant.type.includes('nuclear')) color = '#ec4899';
+
+        const marker = L.circleMarker([plant.lat, plant.lng], {
+          radius: 4,
+          fillColor: color,
+          color: '#ffffff',
+          weight: 1,
+          opacity: 0.9,
+          fillOpacity: 0.7
+        }).addTo(mapMarkersLayer);
+
+        marker.bindPopup(`
+          <div style="font-family: sans-serif; font-size: 12px; color: #111;">
+            <b style="font-size: 13px;">${plant.name}</b><br>
+            <span>Type: <b>${plant.type}</b></span><br>
+            <span>Capacity: <b>${plant.cap_mw} MW</b></span><br>
+            <span>Location: ${plant.district}, ${plant.state}</span>
+          </div>
+        `);
+      });
+    }
+
+    // Update KPI Dashboard
+    function updateDashboard() {
+      let locLabel = i18n[currentLang].all_india;
+      let wardsVal = "75,000+";
+      let wardsSub = "Across 3,557 Cities & ULBs";
+      let aqVal = "500+";
+      let aqSub = "36.2% Land Area within 50km";
+      let policeVal = "16,459";
+      let policeSub = "Geo-referenced Police Stations";
+      let energyVal = "534";
+      let energySub = "Major Generation Units";
+      let adminVal = "785 / 3,557";
+      let adminSub = "Districts & Towns";
+
+      if (selectedCity) {
+        locLabel = `${selectedCity}, ${selectedDistrict}, ${selectedState}`;
+        const stateObj = db.hierarchy[selectedState];
+        const distObj = stateObj?.districts?.[selectedDistrict];
+        const cityObj = distObj?.cities?.find(c => c.name === selectedCity);
+
+        wardsVal = cityObj?.ward_count ? cityObj.ward_count.toLocaleString() : "Wards Available";
+        wardsSub = `Municipal Wards in ${selectedCity}`;
+        
+        // Inherit district metrics
+        if (distObj?.metrics) {
+          const m = distObj.metrics;
+          aqVal = m.air_quality_stations ? m.air_quality_stations : "0 (Buffer)";
+          aqSub = `${m.air_quality_coverage_pct}% area in 50km`;
+          policeVal = m.police_stations ? m.police_stations.toLocaleString() : "N/A";
+          policeSub = `In ${selectedDistrict} District`;
+          energyVal = m.power_plants ? m.power_plants : "0";
+          energySub = m.power_capacity_mw ? `${m.power_capacity_mw} MW Capacity` : "None inside city";
+          adminVal = `1 ULB`;
+          adminSub = `Part of ${selectedDistrict}`;
+        }
+      } else if (selectedDistrict) {
+        locLabel = `${selectedDistrict}, ${selectedState}`;
+        const stateObj = db.hierarchy[selectedState];
+        const distObj = stateObj?.districts?.[selectedDistrict];
+
+        if (distObj) {
+          wardsVal = distObj.ward_count ? distObj.ward_count.toLocaleString() : "0";
+          wardsSub = `Across ${distObj.cities_count || 0} Cities & ULBs`;
+          
+          if (distObj.metrics) {
+            const m = distObj.metrics;
+            aqVal = m.air_quality_stations ? `${m.air_quality_stations} Monitors` : "0 Monitors";
+            aqSub = `${m.air_quality_coverage_pct}% area covered in 50km`;
+            policeVal = m.police_stations ? m.police_stations.toLocaleString() : "0";
+            policeSub = `Police Stations in ${selectedDistrict}`;
+            energyVal = m.power_plants ? `${m.power_plants}` : "0";
+            energySub = m.power_capacity_mw ? `${m.power_capacity_mw} MW Capacity` : "No plants mapped";
+            adminVal = `${distObj.cities_count || 1} Towns`;
+            adminSub = `District in ${selectedState}`;
+          }
+        }
+      } else if (selectedState) {
+        locLabel = selectedState;
+        const stateObj = db.hierarchy[selectedState];
+        if (stateObj) {
+          wardsVal = stateObj.ward_count ? stateObj.ward_count.toLocaleString() : "0";
+          wardsSub = `Across ${stateObj.districts_count || 0} Districts`;
+
+          if (stateObj.metrics) {
+            const m = stateObj.metrics;
+            aqVal = m.air_quality_stations ? `${m.air_quality_stations} Monitors` : "Monitored";
+            aqSub = `${m.air_quality_coverage_pct}% land area in 50km`;
+            policeVal = m.police_stations ? m.police_stations.toLocaleString() : "Mapped";
+            policeSub = `Police Stations in State`;
+            energyVal = m.power_plants ? `${m.power_plants} Plants` : "Plants";
+            energySub = m.power_capacity_mw ? `${m.power_capacity_mw} MW Capacity` : "Generation Units";
+            adminVal = `${stateObj.districts_count || 0} Districts`;
+            adminSub = `Administrative Division`;
+          }
+        }
+      }
+
+      // Update UI elements
+      document.getElementById('badge-location').textContent = locLabel;
+      document.getElementById('val-kpi-wards').textContent = wardsVal;
+      document.getElementById('sub-kpi-wards').textContent = wardsSub;
+
+      document.getElementById('val-kpi-aq').textContent = aqVal;
+      document.getElementById('sub-kpi-aq').textContent = aqSub;
+
+      document.getElementById('val-kpi-police').textContent = policeVal;
+      document.getElementById('sub-kpi-police').textContent = policeSub;
+
+      document.getElementById('val-kpi-energy').textContent = energyVal;
+      document.getElementById('sub-kpi-energy').textContent = energySub;
+
+      document.getElementById('val-kpi-admin').textContent = adminVal;
+      document.getElementById('sub-kpi-admin').textContent = adminSub;
+
+      // Update Summary Facts panel
+      document.getElementById('val-fact-state').textContent = selectedState || i18n[currentLang].all_india;
+      document.getElementById('val-fact-district').textContent = selectedDistrict || i18n[currentLang].all_districts;
+      document.getElementById('val-fact-city').textContent = selectedCity || i18n[currentLang].all_cities;
+      document.getElementById('val-fact-wards').textContent = wardsVal;
+      document.getElementById('val-fact-aq').textContent = aqSub;
+      document.getElementById('val-fact-police').textContent = policeVal;
+    }
+
+    // Render Filtered Datasets Grid
+    function renderDatasets() {
+      const grid = document.getElementById('dataset-grid');
+      grid.innerHTML = '';
+
+      if (!db || !db.datasets) return;
+
+      const filtered = db.datasets.filter(ds => {
+        // Category filter
+        if (activeCategory !== 'all' && ds.category !== activeCategory) {
+          return false;
+        }
+
+        // Search filter
+        if (searchQuery) {
+          const text = `${ds.title} ${ds.description} ${ds.category} ${ds.id} ${ds.formats.join(' ')} ${ds.sources.map(s => s.authority || s.name).join(' ')}`.toLowerCase();
+          if (!text.includes(searchQuery)) return false;
+        }
+
+        return true;
+      });
+
+      document.getElementById('badge-dataset-count').textContent = `${filtered.length} Datasets`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="empty-state"><p>${i18n[currentLang].no_results}</p></div>`;
+        return;
+      }
+
+      filtered.forEach(ds => {
+        const card = document.createElement('div');
+        card.className = 'dataset-card';
+
+        const catMeta = db.categories[ds.category] || { en: ds.category, icon: '📁' };
+        const catName = currentLang === 'hi' && catMeta.hi ? catMeta.hi : catMeta.en;
+        const mainSource = ds.sources && ds.sources[0] ? (ds.sources[0].authority || ds.sources[0].name) : 'Open Government Source';
+
+        // Formats badges
+        const formatTags = ds.formats.map(fmt => {
+          const lower = fmt.toLowerCase();
+          let cls = 'format-geojson';
+          if (lower.includes('parquet')) cls = 'format-parquet';
+          else if (lower.includes('pmtiles')) cls = 'format-pmtiles';
+          else if (lower.includes('csv')) cls = 'format-csv';
+          else if (lower.includes('tif')) cls = 'format-tif';
+          return `<span class="format-tag ${cls}">${fmt}</span>`;
+        }).join(' ');
+
+        // Primary download file
+        const primaryFile = ds.files && ds.files.length > 0 ? ds.files[0] : null;
+        const fileSize = primaryFile ? primaryFile.size : 'N/A';
+        const fileUrl = primaryFile ? primaryFile.url : '#';
+
+        // Check if dataset is urban wards to provide interactive map action
+        const isWard = ds.id.includes('ward') || ds.category === 'urban';
+
+        card.innerHTML = `
+          <div class="ds-top">
+            <div class="ds-meta-row">
+              <span class="ds-category-badge">${catMeta.icon || '📁'} ${catName}</span>
+              <span class="ds-level-badge">${ds.level}</span>
+            </div>
+            <h3 class="ds-title">${ds.title}</h3>
+            <p class="ds-desc">${ds.description || 'Comprehensive verified open geospatial dataset covering India.'}</p>
+            <div class="ds-source">🏛️ ${mainSource}</div>
+            <div class="ds-formats">${formatTags}</div>
+          </div>
+
+          <div class="ds-actions">
+            <span class="ds-file-info">📦 ${fileSize}</span>
+            <div class="btn-group">
+              <button class="btn btn-outline btn-xs" onclick='openModal(${JSON.stringify(ds.id)})'>Schema</button>
+              ${isWard ? `
+                <a href="../wards/index.html" class="btn btn-primary btn-xs" target="_blank">Map ↗</a>
+              ` : `
+                <a href="${fileUrl}" class="btn btn-primary btn-xs" target="_blank" download>Download</a>
+              `}
+            </div>
+          </div>
+        `;
+
+        grid.appendChild(card);
+      });
+    }
+
+    // Modal Details Handler
+    function openModal(datasetId) {
+      const ds = db.datasets.find(d => d.id === datasetId);
+      if (!ds) return;
+
+      document.getElementById('modal-title').textContent = ds.title;
+      document.getElementById('modal-category').textContent = `${ds.category.toUpperCase()} • ${ds.level.toUpperCase()} • ${ds.coordinate_system}`;
+      document.getElementById('modal-desc').textContent = ds.description || 'No detailed description available.';
+
+      // Sources
+      const sourcesHtml = ds.sources.map(s => {
+        return `<div><strong>${s.name || s.authority}</strong> ${s.url ? `<a href="${s.url}" target="_blank" style="color: var(--accent-blue);">(Source Link)</a>` : ''}</div>`;
+      }).join('');
+      document.getElementById('modal-sources').innerHTML = sourcesHtml || 'Government of India Open Data';
+
+      // Files list
+      const filesHtml = ds.files.map(f => {
+        return `
+          <div style="display: flex; justify-content: space-between; align-items: center; background: #1a2234; padding: 8px 12px; border-radius: 6px;">
+            <span><strong>${f.name}</strong> <small style="color: var(--text-subtle);">(${f.format.toUpperCase()} • ${f.size})</small></span>
+            <a href="${f.url}" class="btn btn-primary btn-xs" target="_blank" download>Download ⬇</a>
+          </div>
+        `;
+      }).join('');
+      document.getElementById('modal-files').innerHTML = filesHtml || 'Release download link available on GitHub.';
+
+      // Quick Code
+      const sampleFile = ds.files[0] ? ds.files[0].url : 'dataset_url';
+      const sampleName = ds.files[0] ? ds.files[0].name : 'data.parquet';
+      const isParquet = sampleName.endsWith('.parquet');
+      
+      let codeSnippet = '';
+      if (isParquet) {
+        codeSnippet = `# Read in Python with GeoPandas or DuckDB\nimport geopandas as gpd\ngdf = gpd.read_parquet("${sampleFile}")\nprint(gdf.info())\ngdf.plot()`;
+      } else {
+        codeSnippet = `# Read in Python with GeoPandas\nimport geopandas as gpd\ngdf = gpd.read_file("${sampleFile}")\nprint(f"Features: {len(gdf)}")\nprint(gdf.head())`;
+      }
+      document.getElementById('modal-code').textContent = codeSnippet;
+
+      document.getElementById('detail-modal').style.display = 'flex';
+    }
+
+    function closeModal() {
+      document.getElementById('detail-modal').style.display = 'none';
+    }
+
+    window.onclick = function(event) {
+      const modal = document.getElementById('detail-modal');
+      if (event.target === modal) {
+        modal.style.display = "none";
+      }
+    };
+
+    // Deep link updates for Ward Explorer
+    function updateDeepLinks() {
+      const wardBtn = document.getElementById('btn-deep-link-wards');
+      const topWardBtn = document.getElementById('btn-nav-wards');
+      let params = new URLSearchParams();
+
+      if (selectedState) params.set('state', selectedState);
+      if (selectedDistrict) params.set('district', selectedDistrict);
+      if (selectedCity) params.set('city', selectedCity);
+
+      const queryStr = params.toString();
+      const targetUrl = queryStr ? `../wards/index.html?${queryStr}` : '../wards/index.html';
+
+      if (wardBtn) wardBtn.href = targetUrl;
+      if (topWardBtn) topWardBtn.href = targetUrl;
+    }
+
+    // Toggle Language
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'hi' : 'en';
+      document.getElementById('lbl-lang-btn').textContent = i18n[currentLang].lbl_lang_btn;
+
+      // Update static texts
+      document.getElementById('txt-app-title').textContent = i18n[currentLang].app_title;
+      document.getElementById('txt-app-subtitle').textContent = i18n[currentLang].app_subtitle;
+      document.getElementById('lbl-nav-wards').textContent = i18n[currentLang].lbl_nav_wards;
+      document.getElementById('lbl-sel-state').textContent = i18n[currentLang].lbl_sel_state;
+      document.getElementById('lbl-sel-district').textContent = i18n[currentLang].lbl_sel_district;
+      document.getElementById('lbl-sel-city').textContent = i18n[currentLang].lbl_sel_city;
+      document.getElementById('lbl-search').textContent = i18n[currentLang].lbl_search;
+      document.getElementById('lbl-reset').textContent = i18n[currentLang].lbl_reset;
+      document.getElementById('txt-kpi-heading').textContent = i18n[currentLang].txt_kpi_heading;
+      document.getElementById('lbl-kpi-wards').textContent = i18n[currentLang].lbl_kpi_wards;
+      document.getElementById('lbl-kpi-aq').textContent = i18n[currentLang].lbl_kpi_aq;
+      document.getElementById('lbl-kpi-police').textContent = i18n[currentLang].lbl_kpi_police;
+      document.getElementById('lbl-kpi-energy').textContent = i18n[currentLang].lbl_kpi_energy;
+      document.getElementById('lbl-kpi-admin').textContent = i18n[currentLang].lbl_kpi_admin;
+      document.getElementById('lbl-kpi-datasets').textContent = i18n[currentLang].lbl_kpi_datasets;
+      document.getElementById('txt-catalog-title').textContent = i18n[currentLang].txt_catalog_title;
+      document.getElementById('txt-map-title').textContent = i18n[currentLang].txt_map_title;
+      document.getElementById('txt-map-note').textContent = i18n[currentLang].txt_map_note;
+      document.getElementById('txt-facts-title').textContent = i18n[currentLang].txt_facts_title;
+      document.getElementById('lbl-fact-state').textContent = i18n[currentLang].lbl_fact_state;
+      document.getElementById('lbl-fact-district').textContent = i18n[currentLang].lbl_fact_district;
+      document.getElementById('lbl-fact-city').textContent = i18n[currentLang].lbl_fact_city;
+      document.getElementById('lbl-fact-wards').textContent = i18n[currentLang].lbl_fact_wards;
+      document.getElementById('lbl-fact-aq').textContent = i18n[currentLang].lbl_fact_aq;
+      document.getElementById('lbl-fact-police').textContent = i18n[currentLang].lbl_fact_police;
+      document.getElementById('lbl-deep-link').textContent = i18n[currentLang].lbl_deep_link;
+      document.getElementById('txt-featured-title').textContent = i18n[currentLang].txt_featured_title;
+      document.getElementById('txt-featured-desc').textContent = i18n[currentLang].txt_featured_desc;
+
+      populateStateDropdown();
+      populateCategoryPills();
+      updateDashboard();
+      renderDatasets();
+    }
+
+    // Startup on page load
+    window.addEventListener('DOMContentLoaded', () => {
+      initMap();
+      initData();
+    });
+  </script>
+</body>
+</html>

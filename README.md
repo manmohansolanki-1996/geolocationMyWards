@@ -9,6 +9,31 @@ Browse and download at **[india-geodata](https://yashveeeeeeer.github.io/india-g
 
 ---
 
+## 🇮🇳 India GeoData Explorer — State, District & City Portal
+
+**[Open the GeoData Explorer](geodata_explorer.html)** (or [`docs/explorer/index.html`](docs/explorer/index.html))
+
+A unified multi-domain spatial data intelligence system organized by **State, District, and City**:
+- **Geographic Hierarchy**: Select from 35 States/UTs, 599+ Districts, and 3,557+ Cities/ULBs.
+- **62 Curated Datasets** across 17 domain pillars: Air Quality, Buildings, Census, Education, Energy, Environment, Healthcare, Infrastructure, Police, Postal, Survey of India, Transport, Urban, Water, Remote Sensing.
+- **Dynamic Spatial Metrics**: Real-time counts of Municipal Wards, CAAQMS Air Quality monitors (and 50km coverage %), Police Stations, Power Plants (MW capacity & types), and administrative units.
+- **Bilingual Interface**: Full English and Hindi (हिंदी) language support.
+- **Offline & Standalone Ready**: Works directly in the browser via `geodata_explorer.html` with zero external server dependencies.
+
+---
+
+## 🏙️ Municipal Ward Explorer — Interactive Boundary Map
+
+**[Open Ward Explorer](docs/wards/index.html)** (or standalone [`ward_explorer.html`](ward_explorer.html))
+
+- **75,000+ Wards**: Comprehensive municipal boundary viewer covering 35 States, 599 Districts, and 3,557 Cities/Towns.
+- **100% Complete Production Coverage** for:
+  - **Uttar Pradesh**: All 74 districts, 11,677 municipal wards.
+  - **Uttarakhand**: All 13 districts, 1,000 municipal wards.
+- **High-Performance Map**: Instant boundary rendering, dark theme, ward search, zoom to ward, and bilingual labels.
+
+---
+
 ## India Map Maker — free online map maker for India
 
 **[Open the map maker](https://yashveeeeeeer.github.io/india-geodata/maps/)** · paste a spreadsheet, get a coloured map. No sign-up, no watermark, nothing is uploaded.
