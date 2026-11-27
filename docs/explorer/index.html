@@ -500,6 +500,52 @@
     .format-csv { background: rgba(245, 158, 11, 0.15); color: #fbbf24; }
     .format-tif { background: rgba(244, 63, 94, 0.15); color: #fb7185; }
 
+    .ds-action-box {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .ds-action-primary {
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn-view-map {
+      flex: 1;
+      justify-content: center;
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      color: #fff;
+      font-weight: 700;
+      box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+    }
+    .btn-view-map:hover {
+      background: linear-gradient(135deg, #3b82f6, #2563eb);
+      transform: translateY(-1px);
+    }
+
+    .btn-view-table {
+      flex: 1;
+      justify-content: center;
+      background: linear-gradient(135deg, #0d9488, #0f766e);
+      color: #fff;
+      font-weight: 700;
+      box-shadow: 0 4px 10px rgba(13, 148, 136, 0.25);
+    }
+    .btn-view-table:hover {
+      background: linear-gradient(135deg, #14b8a6, #0d9488);
+      transform: translateY(-1px);
+    }
+
+    .ds-action-secondary {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
     .ds-actions {
       display: flex;
       justify-content: space-between;
@@ -1103,7 +1149,11 @@
         all_districts: "All Districts",
         all_cities: "All Cities / Towns",
         all_cat: "All Datasets",
-        no_results: "No datasets match your filters. Try clearing the search or category."
+        no_results: "No datasets match your filters. Try clearing the search or category.",
+        btn_view_map: "View Map",
+        btn_view_table: "View Table",
+        btn_schema: "Schema",
+        btn_download: "Download"
       },
       hi: {
         app_title: "भारत भू-स्थानिक डेटा पोर्टल",
@@ -1139,7 +1189,11 @@
         all_districts: "सभी जिले",
         all_cities: "समस्त नगर",
         all_cat: "समस्त डेटासेट",
-        no_results: "आपके फिल्टर से मेल खाता कोई डेटासेट नहीं मिला। कृपया खोज साफ़ करें।"
+        no_results: "आपके फिल्टर से मेल खाता कोई डेटासेट नहीं मिला। कृपया खोज साफ़ करें।",
+        btn_view_map: "नक्शा देखें",
+        btn_view_table: "तालिका देखें",
+        btn_schema: "स्कीमा",
+        btn_download: "डाउनलोड"
       }
     };
 
@@ -1607,15 +1661,21 @@
             <div class="ds-formats">${formatTags}</div>
           </div>
 
-          <div class="ds-actions">
-            <span class="ds-file-info">📦 ${fileSize}</span>
-            <div class="btn-group">
-              <button class="btn btn-outline btn-xs" onclick='openModal(${JSON.stringify(ds.id)})'>Schema</button>
-              ${isWard ? `
-                <a href="../wards/index.html" class="btn btn-primary btn-xs" target="_blank">Map ↗</a>
-              ` : `
-                <a href="${fileUrl}" class="btn btn-primary btn-xs" target="_blank" download>Download</a>
-              `}
+          <div class="ds-action-box">
+            <div class="ds-action-primary">
+              <a href="dataset_viewer.html?id=${encodeURIComponent(ds.id)}&view=map" class="btn btn-view-map btn-xs" target="_blank" title="View dataset on interactive Map">
+                🗺️ <span>${i18n[currentLang].btn_view_map}</span>
+              </a>
+              <a href="dataset_viewer.html?id=${encodeURIComponent(ds.id)}&view=table" class="btn btn-view-table btn-xs" target="_blank" title="View dataset in Data Table">
+                📊 <span>${i18n[currentLang].btn_view_table}</span>
+              </a>
+            </div>
+            <div class="ds-action-secondary">
+              <span class="ds-file-info">📦 ${fileSize}</span>
+              <div class="btn-group">
+                <button class="btn btn-outline btn-xs" onclick='openModal(${JSON.stringify(ds.id)})'>${i18n[currentLang].btn_schema}</button>
+                <a href="${fileUrl}" class="btn btn-outline btn-xs" target="_blank" download>${i18n[currentLang].btn_download} ⬇</a>
+              </div>
             </div>
           </div>
         `;

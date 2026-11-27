@@ -3,12 +3,13 @@
 
 Aggregates:
 1. All 62 dataset metadata files across all 15+ domains.
-2. Administrative hierarchy: 35 States, 599+ Districts, 3,557+ Cities/Towns.
-3. Air Quality coverage metrics by State and District.
-4. Police Stations distribution (16,459 stations) by State and District.
-5. Energy & Power Plants distribution (534 plants) with capacity and type.
-6. Education & Transport facility points.
-7. Municipal wards statistics and links.
+2. Complete file lists, sizes, and download URLs from docs/_data/catalog.yml.
+3. Administrative hierarchy: 35 States, 599+ Districts, 3,557+ Cities/Towns.
+4. Air Quality coverage metrics by State and District.
+5. Police Stations distribution (16,459 stations) by State and District.
+6. Energy & Power Plants distribution (534 plants) with capacity and type.
+7. Education & Transport facility points.
+8. Municipal wards statistics and links.
 
 Outputs:
 - docs/explorer/data/portal_index.json
@@ -93,8 +94,96 @@ def clean_state_key(s):
     norm = normalize_name(s)
     return STATE_ALIASES.get(norm, norm)
 
+# Known local files for datasets that can be previewed directly
+LOCAL_DATA_FILES = {
+    'police-stations': 'data/police/stations/INDIA_POLICE_STATIONS.geojson',
+    'energy-power-plants': 'data/energy/power-plants/INDIA_ENERGY_PLANTS.geojson',
+    'transport-airports': 'data/transport/airports/INDIA_AIRPORTS_POINTS.geojson',
+    'education-facilities': 'data/education/facilities/INDIA_EDUCATION_FACILITIES_POINTS.geojson',
+    'air-quality-monitor-coverage': 'data/air-quality/monitor-coverage.csv',
+    'electoral-pc': 'data/electoral/parliamentary-constituencies/national/india_pc_2019_simplified.geojson',
+    'admin-country': 'data/administrative/country/india-composite.geojson',
+    'env-soil': 'data/environment/soil/INDIA_SOIL_MAP_FAO.geojson',
+    'census-historical': 'data/census/historical/District_Timeseries_1951-2024.csv',
+    'env-flood-atlas': 'data/environment/flood-atlas/State_Wise_flood_risk_data.json',
+    'urban-wards': 'docs/wards/index.html'
+}
+
+def parse_catalog_yml(path):
+    """Robust parser for docs/_data/catalog.yml."""
+    if not os.path.exists(path):
+        return {}
+    with open(path, 'r', encoding='utf-8') as f:
+        lines = f.readlines()
+    entries = {}
+    current = None
+    current_files = []
+    in_files = False
+    file_item = None
+
+    for line in lines:
+        stripped = line.rstrip()
+        if not stripped or stripped.startswith('#'):
+            continue
+        
+        if stripped.startswith('- name:'):
+            if current:
+                if file_item:
+                    current_files.append(file_item)
+                    file_item = None
+                current['files'] = current_files
+                entries[current['name']] = current
+            name_val = stripped.split(':', 1)[1].strip()
+            current = {'name': name_val, 'files': []}
+            current_files = []
+            in_files = False
+            file_item = None
+            continue
+        
+        if current is None:
+            continue
+
+        indent = len(line) - len(line.lstrip())
+
+        if '  files:' in line:
+            in_files = True
+            continue
+
+        if in_files:
+            if stripped.strip().startswith('- name:'):
+                if file_item:
+                    current_files.append(file_item)
+                fname = stripped.split(':', 1)[1].strip()
+                file_item = {'name': fname}
+            elif file_item and ':' in stripped:
+                k, v = stripped.split(':', 1)
+                file_item[k.strip()] = v.strip().strip('\"\'')
+            elif indent <= 2 and not stripped.strip().startswith('-'):
+                if file_item:
+                    current_files.append(file_item)
+                    file_item = None
+                in_files = False
+
+        if not in_files and ':' in stripped:
+            k, v = stripped.split(':', 1)
+            k = k.strip()
+            v = v.strip().strip('\"\'')
+            if k not in current:
+                current[k] = v
+
+    if current:
+        if file_item:
+            current_files.append(file_item)
+        current['files'] = current_files
+        entries[current['name']] = current
+
+    return entries
+
 def main():
-    print("Step 1: Reading all dataset metadata files...")
+    print("Step 1: Reading catalog.yml and dataset metadata files...")
+    catalog_entries = parse_catalog_yml('docs/_data/catalog.yml')
+    print(f"Catalog entries parsed: {len(catalog_entries)}")
+
     meta_files = sorted(glob.glob('data/**/metadata.json', recursive=True))
     datasets = []
     category_counts = {}
@@ -139,44 +228,58 @@ def main():
 
         category_counts[cat] = category_counts.get(cat, 0) + 1
 
+        # Use files from catalog.yml if available
+        cat_item = catalog_entries.get(ds_id, {})
         files_info = []
-        storage_val = meta.get('storage')
-        if isinstance(storage_val, dict):
-            rel_tag = storage_val.get('release_tag')
-        else:
-            rel_tag = None
-        
-        for fl in meta.get('files', []):
-            if isinstance(fl, str):
-                fname = fl
-                fmt = fl.split('.')[-1] if '.' in fl else 'unknown'
-                fsize = 'N/A'
-                fdesc = ''
-                fstorage = 'release'
-            elif isinstance(fl, dict):
-                fname = fl.get('name') or fl.get('filename') or ''
-                fmt = fl.get('format', 'unknown')
+
+        if cat_item.get('files'):
+            for fl in cat_item['files']:
+                fname = fl.get('name', '')
+                fmt = fl.get('format', fname.split('.')[-1] if '.' in fname else 'unknown')
                 fsize = fl.get('size', 'N/A')
-                fdesc = fl.get('description', '')
-                fstorage = fl.get('storage', 'release')
-            else:
-                continue
+                durl = fl.get('download_url') or fl.get('url') or f"{RAW_BASE}/{os.path.dirname(mf)}/{fname}"
+                files_info.append({
+                    'name': fname,
+                    'format': fmt,
+                    'size': fsize,
+                    'description': fl.get('description', ''),
+                    'url': durl
+                })
+        else:
+            # Fallback to metadata files
+            storage_val = meta.get('storage')
+            rel_tag = storage_val.get('release_tag') if isinstance(storage_val, dict) else None
+            
+            for fl in meta.get('files', []):
+                if isinstance(fl, str):
+                    fname = fl
+                    fmt = fl.split('.')[-1] if '.' in fl else 'unknown'
+                    fsize = 'N/A'
+                    fdesc = ''
+                    fstorage = 'release'
+                elif isinstance(fl, dict):
+                    fname = fl.get('name') or fl.get('filename') or ''
+                    fmt = fl.get('format', 'unknown')
+                    fsize = fl.get('size', 'N/A')
+                    fdesc = fl.get('description', '')
+                    fstorage = fl.get('storage', 'release')
+                else:
+                    continue
 
-            # Download URL construction
-            if fstorage == 'repo':
-                durl = f"{RAW_BASE}/{os.path.dirname(mf)}/{fname}"
-            elif rel_tag:
-                durl = f"{RELEASES_BASE}/{rel_tag}/{fname}"
-            else:
-                durl = f"https://github.com/yashveeeeeeer/india-geodata/tree/main/{os.path.dirname(mf)}"
+                if fstorage == 'repo':
+                    durl = f"{RAW_BASE}/{os.path.dirname(mf)}/{fname}"
+                elif rel_tag:
+                    durl = f"{RELEASES_BASE}/{rel_tag}/{fname}"
+                else:
+                    durl = f"https://github.com/yashveeeeeeer/india-geodata/tree/main/{os.path.dirname(mf)}"
 
-            files_info.append({
-                'name': fname,
-                'format': fmt,
-                'size': fsize,
-                'description': fdesc,
-                'url': durl
-            })
+                files_info.append({
+                    'name': fname,
+                    'format': fmt,
+                    'size': fsize,
+                    'description': fdesc,
+                    'url': durl
+                })
 
         sources_info = []
         for s in meta.get('sources', []):
@@ -199,6 +302,9 @@ def main():
         else:
             license_name = str(lic_val)
 
+        local_file = LOCAL_DATA_FILES.get(ds_id)
+        has_direct_map = local_file is not None
+
         datasets.append({
             'id': ds_id,
             'title': meta.get('title', ds_id),
@@ -212,6 +318,8 @@ def main():
             'license': license_name,
             'sources': sources_info,
             'files': files_info,
+            'local_file': local_file,
+            'has_direct_map': has_direct_map,
             'rel_dir': os.path.dirname(mf),
             'last_updated': meta.get('last_updated', '2026')
         })
@@ -246,10 +354,12 @@ def main():
     print("Step 3: Processing Police Stations (16,459 points)...")
     police_by_state = {}
     police_by_district = {}
+    police_samples = []
     if os.path.exists('data/police/stations/INDIA_POLICE_STATIONS.geojson'):
         with open('data/police/stations/INDIA_POLICE_STATIONS.geojson', 'r', encoding='utf-8') as f:
             p_data = json.load(f)
-            for feat in p_data.get('features', []):
+            feats = p_data.get('features', [])
+            for feat in feats:
                 props = feat.get('properties', {})
                 st = props.get('state', '').strip()
                 dist = props.get('district', '').strip()
@@ -259,6 +369,17 @@ def main():
                 
                 police_by_state[st_key] = police_by_state.get(st_key, 0) + 1
                 police_by_district[dist_key] = police_by_district.get(dist_key, 0) + 1
+
+            # Sample 200 police stations for quick table preview
+            for feat in feats[:200]:
+                p = feat.get('properties', {})
+                police_samples.append({
+                    'name': p.get('ps', 'Police Station'),
+                    'state': p.get('state', ''),
+                    'district': p.get('district', ''),
+                    'lat': p.get('latitude'),
+                    'lng': p.get('longitude')
+                })
 
     print(f"Police by state: {len(police_by_state)} states, {len(police_by_district)} districts")
 
@@ -322,7 +443,6 @@ def main():
     states_dict = wards_idx.get('states', {})
     print(f"Found {len(states_dict)} states in wards hierarchy.")
 
-    # Combine into a unified hierarchy with all metrics attached
     hierarchy = {}
     total_national_wards = 0
     total_national_cities = 0
@@ -341,7 +461,6 @@ def main():
             d_police = police_by_district.get(d_key, 0)
             d_energy = energy_by_district.get(d_key, {'count': 0, 'capacity_mw': 0.0, 'types': {}})
 
-            # Process cities
             raw_cities = dist_data.get('cities', {})
             clean_cities = []
             for c_name, c_info in raw_cities.items():
@@ -394,7 +513,6 @@ def main():
             }
         }
 
-    # Summary statistics
     portal_summary = {
         'total_datasets': len(datasets),
         'total_categories': len(category_counts),
@@ -414,10 +532,10 @@ def main():
         'categories': category_display_map,
         'datasets': datasets,
         'hierarchy': hierarchy,
-        'sample_power_plants': energy_details[:100]
+        'sample_power_plants': energy_details[:100],
+        'sample_police_stations': police_samples[:100]
     }
 
-    # Ensure output directories exist
     os.makedirs('docs/explorer/data', exist_ok=True)
 
     json_path = 'docs/explorer/data/portal_index.json'
@@ -428,7 +546,6 @@ def main():
     file_size_mb = os.path.getsize(json_path) / (1024 * 1024)
     print(f"Wrote {json_path} ({file_size_mb:.2f} MB)")
 
-    # Also output a pure JavaScript file for offline double-click file:// execution
     js_path = 'docs/explorer/portal_data.js'
     print(f"Writing {js_path} for offline execution...")
     with open(js_path, 'w', encoding='utf-8') as f:

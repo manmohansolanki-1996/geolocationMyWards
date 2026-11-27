@@ -1,0 +1,1399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dataset Viewer | भारत भू-स्थानिक डेटा दर्शक</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #0a0e17;
+      --bg-card: #111827;
+      --bg-card-hover: #1f293d;
+      --border-color: rgba(255, 255, 255, 0.08);
+      --border-focus: #3b82f6;
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --text-subtle: #6b7280;
+      --accent-blue: #3b82f6;
+      --accent-cyan: #06b6d4;
+      --accent-green: #10b981;
+      --accent-amber: #f59e0b;
+      --accent-purple: #8b5cf6;
+      --accent-rose: #f43f5e;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --shadow-lg: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    /* Top Navigation Header */
+    header {
+      background: rgba(10, 14, 23, 0.98);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-color);
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+      flex-shrink: 0;
+      gap: 16px;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-color);
+      color: var(--text-main);
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s;
+      white-space: nowrap;
+    }
+    .btn-back:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .dataset-header-info {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .dataset-header-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .dataset-header-meta {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 9999px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .badge-cat { background: rgba(59, 130, 246, 0.15); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.3); }
+    .badge-count { background: rgba(16, 185, 129, 0.15); color: #34d399; }
+
+    /* Center Segmented View Switcher */
+    .view-switcher {
+      display: flex;
+      background: #172033;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      padding: 3px;
+      gap: 2px;
+      flex-shrink: 0;
+    }
+
+    .btn-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      transition: all 0.2s;
+    }
+
+    .btn-switch:hover {
+      color: #fff;
+    }
+
+    .btn-switch.active {
+      background: var(--accent-blue);
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(37, 99, 235, 0.4);
+    }
+
+    /* Right Action Buttons */
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      color: #fff;
+    }
+    .btn-primary:hover {
+      background: linear-gradient(135deg, #3b82f6, #2563eb);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: var(--border-color);
+      color: var(--text-main);
+    }
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    /* Main Content Area */
+    .view-container {
+      flex: 1;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+    }
+
+    /* Map View Layout */
+    #map-view-section {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      position: relative;
+    }
+
+    #map {
+      flex: 1;
+      height: 100%;
+      background: #090d16;
+    }
+
+    /* Map Side Overlay Panel */
+    .map-sidebar {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      width: 340px;
+      max-height: calc(100% - 32px);
+      background: rgba(17, 24, 39, 0.92);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-lg);
+      z-index: 1000;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .map-sidebar.collapsed {
+      transform: translateX(-360px);
+    }
+
+    .map-sidebar-header {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .map-sidebar-header h3 {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .map-sidebar-content {
+      padding: 14px 16px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 0.8rem;
+    }
+
+    .control-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .control-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .input-search {
+      width: 100%;
+      padding: 8px 12px;
+      background: #172033;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      color: #fff;
+      font-size: 0.82rem;
+      outline: none;
+    }
+    .input-search:focus {
+      border-color: var(--border-focus);
+    }
+
+    /* Inspector Card */
+    .inspector-card {
+      background: #1a2234;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .inspector-title {
+      font-weight: 700;
+      color: #fff;
+      font-size: 0.85rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      padding-bottom: 4px;
+    }
+
+    .prop-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 0.75rem;
+    }
+    .prop-key { color: var(--text-muted); }
+    .prop-val { color: #fff; font-weight: 600; text-align: right; word-break: break-all; }
+
+    /* Table View Layout */
+    #table-view-section {
+      width: 100%;
+      height: 100%;
+      display: none;
+      flex-direction: column;
+      background: var(--bg-dark);
+      padding: 20px;
+      overflow: hidden;
+      gap: 14px;
+    }
+
+    .table-toolbar {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 12px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .table-toolbar-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex: 1;
+      min-width: 280px;
+    }
+
+    .table-toolbar-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .table-container {
+      flex: 1;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      overflow: auto;
+      box-shadow: var(--shadow-lg);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.82rem;
+      text-align: left;
+    }
+
+    thead {
+      position: sticky;
+      top: 0;
+      background: #172033;
+      z-index: 10;
+      box-shadow: 0 1px 0 var(--border-color);
+    }
+
+    th {
+      padding: 12px 14px;
+      font-weight: 700;
+      color: #93c5fd;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      font-size: 0.72rem;
+      border-bottom: 1px solid var(--border-color);
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+    }
+    th:hover {
+      background: rgba(255, 255, 255, 0.05);
+      color: #fff;
+    }
+
+    td {
+      padding: 10px 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+      color: var(--text-main);
+      max-width: 320px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    tbody tr:hover {
+      background: rgba(59, 130, 246, 0.05);
+    }
+
+    /* Table Footer & Pagination */
+    .table-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 4px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .pagination {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .page-btn {
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      color: var(--text-main);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .page-btn:hover:not(:disabled) {
+      background: var(--bg-card-hover);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+    .page-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+    .page-btn.active {
+      background: var(--accent-blue);
+      border-color: var(--accent-blue);
+      color: #fff;
+    }
+
+    /* Loading Overlay */
+    .loading-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(10, 14, 23, 0.85);
+      backdrop-filter: blur(6px);
+      z-index: 2000;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .spinner {
+      width: 44px;
+      height: 44px;
+      border: 3px solid rgba(59, 130, 246, 0.2);
+      border-top-color: var(--accent-blue);
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* Info Banner for Remote Parquet / PMTiles */
+    .info-banner {
+      background: rgba(59, 130, 246, 0.1);
+      border: 1px solid rgba(59, 130, 246, 0.3);
+      border-radius: var(--radius-sm);
+      padding: 10px 14px;
+      font-size: 0.78rem;
+      color: #93c5fd;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Header Bar -->
+  <header>
+    <div class="header-left">
+      <a href="index.html" class="btn-back" id="btn-back">
+        ← <span id="lbl-back">Back to Explorer</span>
+      </a>
+      <div class="dataset-header-info">
+        <div class="dataset-header-title">
+          <span id="ds-title">Loading Dataset...</span>
+          <span id="ds-category-badge" class="badge badge-cat">General</span>
+        </div>
+        <div class="dataset-header-meta">
+          <span id="ds-source">Authority: Government of India</span> • 
+          <span id="ds-level">Level: National</span> • 
+          <span id="ds-count-badge" class="badge badge-count">0 Features</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Center View Switcher Tabs -->
+    <div class="view-switcher">
+      <button class="btn-switch active" id="btn-view-map" onclick="switchView('map')">
+        🗺️ <span id="lbl-tab-map">Map View</span>
+      </button>
+      <button class="btn-switch" id="btn-view-table" onclick="switchView('table')">
+        📊 <span id="lbl-tab-table">Table View</span>
+      </button>
+    </div>
+
+    <!-- Right Action Buttons -->
+    <div class="header-right">
+      <button class="btn btn-outline" id="btn-lang" onclick="toggleLanguage()">
+        🌐 <span id="lbl-lang">हिंदी</span>
+      </button>
+      <a href="#" class="btn btn-primary" id="btn-download-primary" target="_blank" download>
+        ⬇️ <span id="lbl-download">Download Data</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- View Container -->
+  <div class="view-container">
+
+    <!-- Loading State -->
+    <div class="loading-overlay" id="loading-overlay">
+      <div class="spinner"></div>
+      <div style="font-size: 0.9rem; font-weight: 600; color: #93c5fd;" id="lbl-loading-text">
+        Loading dataset & spatial features...
+      </div>
+    </div>
+
+    <!-- 1. MAP VIEW SECTION -->
+    <div id="map-view-section">
+      <!-- Leaflet Map Element -->
+      <div id="map"></div>
+
+      <!-- Map Floating Sidebar -->
+      <div class="map-sidebar" id="map-sidebar">
+        <div class="map-sidebar-header">
+          <h3>
+            <span>📍</span>
+            <span id="lbl-map-controls">Dataset Layer Controls</span>
+          </h3>
+          <span id="badge-map-count" class="badge badge-cat">0 Points</span>
+        </div>
+
+        <div class="map-sidebar-content">
+          <!-- Info Banner if large remote dataset -->
+          <div class="info-banner" id="map-info-banner" style="display: none;">
+            ℹ️ <span id="txt-map-banner">Large remote spatial asset. Spatial bounds displayed on map. Full data available via Download.</span>
+          </div>
+
+          <div class="control-group">
+            <span class="control-label" id="lbl-map-search">Filter Features</span>
+            <input type="text" class="input-search" id="txt-map-search" placeholder="Filter by name, state, type..." oninput="onMapSearch()">
+          </div>
+
+          <!-- Feature Inspector -->
+          <div class="control-group">
+            <span class="control-label" id="lbl-inspector">Feature Inspector</span>
+            <div class="inspector-card" id="inspector-card">
+              <div class="inspector-title" id="inspector-name">Click a marker to inspect</div>
+              <div id="inspector-props" style="display: flex; flex-direction: column; gap: 4px;">
+                <span style="color: var(--text-subtle); font-size: 0.75rem;">Selected attributes will appear here.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <span class="control-label" id="lbl-sources">Official Source</span>
+            <div id="sidebar-source-text" style="color: var(--text-muted); font-size: 0.75rem;">Open Data</div>
+          </div>
+
+          <button class="btn btn-outline" style="width: 100%; justify-content: center;" onclick="resetMapBounds()">
+            🎯 <span id="lbl-reset-bounds">Fit India View</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. TABLE VIEW SECTION -->
+    <div id="table-view-section">
+      <!-- Toolbar -->
+      <div class="table-toolbar">
+        <div class="table-toolbar-left">
+          <input type="text" class="input-search" id="txt-table-search" placeholder="Search any column in table..." oninput="onTableSearch()">
+          <select id="sel-page-size" class="input-search" style="width: 130px;" onchange="onPageSizeChange()">
+            <option value="15">15 rows</option>
+            <option value="25">25 rows</option>
+            <option value="50">50 rows</option>
+            <option value="100">100 rows</option>
+            <option value="1000">All rows</option>
+          </select>
+        </div>
+
+        <div class="table-toolbar-right">
+          <button class="btn btn-outline" onclick="exportTableCSV()">
+            📥 <span id="lbl-export-csv">Export CSV</span>
+          </button>
+          <button class="btn btn-outline" onclick="exportTableJSON()">
+            💾 <span id="lbl-export-json">Export JSON</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Table Container -->
+      <div class="table-container">
+        <table id="data-table">
+          <thead id="table-head">
+            <!-- Dynamic Columns -->
+          </thead>
+          <tbody id="table-body">
+            <!-- Dynamic Rows -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Table Footer / Pagination -->
+      <div class="table-footer">
+        <span id="table-records-info">Showing 0 of 0 entries</span>
+        <div class="pagination" id="table-pagination">
+          <!-- Page buttons -->
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="portal_data.js"></script>
+
+  <script>
+    // State Variables
+    let currentLang = 'en';
+    let currentView = 'map'; // 'map' or 'table'
+    let datasetId = '';
+    let datasetMeta = null;
+    let rawFeatures = [];
+    let filteredFeatures = [];
+
+    // Map State
+    let map = null;
+    let markersLayer = null;
+    let bboxLayer = null;
+
+    // Table State
+    let tableCurrentPage = 1;
+    let tablePageSize = 15;
+    let tableSortColumn = '';
+    let tableSortAsc = true;
+    let tableColumns = [];
+
+    // Bilingual Dictionary
+    const i18n = {
+      en: {
+        lbl_back: "Back to Explorer",
+        lbl_tab_map: "Map View",
+        lbl_tab_table: "Table View",
+        lbl_lang: "हिंदी",
+        lbl_download: "Download Data",
+        lbl_map_controls: "Dataset Layer Controls",
+        lbl_map_search: "Filter Features",
+        lbl_inspector: "Feature Inspector",
+        lbl_sources: "Official Source",
+        lbl_reset_bounds: "Fit India View",
+        lbl_export_csv: "Export CSV",
+        lbl_export_json: "Export JSON",
+        click_marker: "Click a marker to inspect attributes",
+        showing_records: "Showing {start} to {end} of {total} entries",
+        loading_text: "Loading dataset & spatial features..."
+      },
+      hi: {
+        lbl_back: "एक्सप्लोरर पर वापस",
+        lbl_tab_map: "मानचित्र देखें",
+        lbl_tab_table: "तालिका देखें",
+        lbl_lang: "English",
+        lbl_download: "डेटा डाउनलोड",
+        lbl_map_controls: "मानचित्र लेयर नियंत्रण",
+        lbl_map_search: "सुविधाएं खोजें",
+        lbl_inspector: "फ़ीचर विवरण",
+        lbl_sources: "आधिकारिक स्रोत",
+        lbl_reset_bounds: "अखिल भारतीय दृश्य",
+        lbl_export_csv: "CSV डाउनलोड",
+        lbl_export_json: "JSON डाउनलोड",
+        click_marker: "विवरण देखने के लिए किसी बिंदु पर क्लिक करें",
+        showing_records: "{total} में से {start} से {end} प्रविष्टियाँ प्रदर्शित",
+        loading_text: "डेटासेट एवं स्थानिक विवरण लोड हो रहा है..."
+      }
+    };
+
+    // Parse URL Query Params
+    function getUrlParams() {
+      const params = new URLSearchParams(window.location.search);
+      return {
+        id: params.get('id') || 'energy-power-plants',
+        view: params.get('view') || 'map',
+        lang: params.get('lang') || 'en'
+      };
+    }
+
+    // Initialize Page
+    async function init() {
+      const params = getUrlParams();
+      datasetId = params.id;
+      currentView = params.view === 'table' ? 'table' : 'map';
+      if (params.lang === 'hi') currentLang = 'hi';
+
+      initMap();
+      loadDatasetInfo();
+      await fetchAndPrepareData();
+      switchView(currentView);
+      document.getElementById('loading-overlay').style.display = 'none';
+    }
+
+    // Initialize Map
+    function initMap() {
+      map = L.map('map', {
+        center: [22.5, 80.0],
+        zoom: 4,
+        zoomControl: true,
+        attributionControl: false
+      });
+
+      L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+        maxZoom: 19
+      }).addTo(map);
+
+      markersLayer = L.layerGroup().addTo(map);
+      bboxLayer = L.layerGroup().addTo(map);
+    }
+
+    // Load Dataset Metadata from portal_data.js
+    function loadDatasetInfo() {
+      if (!window.GEODATA_PORTAL_DATABASE) return;
+      const db = window.GEODATA_PORTAL_DATABASE;
+      datasetMeta = db.datasets.find(d => d.id === datasetId);
+
+      if (!datasetMeta) {
+        document.getElementById('ds-title').textContent = datasetId;
+        return;
+      }
+
+      const catMeta = db.categories[datasetMeta.category] || { en: datasetMeta.category };
+      const catLabel = currentLang === 'hi' && catMeta.hi ? catMeta.hi : catMeta.en;
+
+      document.getElementById('ds-title').textContent = datasetMeta.title;
+      document.getElementById('ds-category-badge').textContent = catLabel;
+      document.getElementById('ds-level').textContent = `Level: ${datasetMeta.level.toUpperCase()}`;
+
+      const sourceName = datasetMeta.sources && datasetMeta.sources[0] ? (datasetMeta.sources[0].authority || datasetMeta.sources[0].name) : 'Government of India';
+      document.getElementById('ds-source').textContent = `Authority: ${sourceName}`;
+      document.getElementById('sidebar-source-text').textContent = sourceName;
+
+      // Primary download link
+      const firstFile = datasetMeta.files && datasetMeta.files[0] ? datasetMeta.files[0] : null;
+      if (firstFile && firstFile.url) {
+        document.getElementById('btn-download-primary').href = firstFile.url;
+        document.getElementById('btn-download-primary').textContent = `⬇️ Download (${firstFile.size})`;
+      }
+
+      // Check if dataset is wards to provide deep link
+      if (datasetId.includes('ward') || datasetMeta.category === 'urban') {
+        const backBtn = document.getElementById('btn-back');
+        backBtn.href = '../wards/index.html';
+        backBtn.innerHTML = '🏙️ <span>Ward Explorer Map</span>';
+      }
+    }
+
+    // Fetch and Prepare Dataset Records
+    async function fetchAndPrepareData() {
+      rawFeatures = [];
+      tableColumns = [];
+
+      // Determine local path or data source
+      const localFile = datasetMeta ? datasetMeta.local_file : null;
+
+      // Priority 1: Check known local datasets
+      if (datasetId === 'energy-power-plants' || localFile === 'data/energy/power-plants/INDIA_ENERGY_PLANTS.geojson') {
+        await loadPowerPlantsData();
+      } else if (datasetId === 'police-stations' || localFile === 'data/police/stations/INDIA_POLICE_STATIONS.geojson') {
+        await loadPoliceStationsData();
+      } else if (datasetId === 'air-quality-monitor-coverage' || localFile === 'data/air-quality/monitor-coverage.csv') {
+        await loadAirQualityData();
+      } else if (datasetId === 'transport-airports' || localFile === 'data/transport/airports/INDIA_AIRPORTS_POINTS.geojson') {
+        await loadAirportsData();
+      } else if (localFile && (localFile.endsWith('.geojson') || localFile.endsWith('.json'))) {
+        await loadGenericGeoJSON(localFile);
+      } else {
+        // Fallback for datasets without local GeoJSON (Parquet, PMTiles, etc.): generate rich catalog table & bbox
+        loadCatalogFilesData();
+      }
+
+      filteredFeatures = [...rawFeatures];
+      document.getElementById('ds-count-badge').textContent = `${rawFeatures.length} Records`;
+      document.getElementById('badge-map-count').textContent = `${rawFeatures.length} Points`;
+
+      renderMapMarkers();
+      renderTable();
+    }
+
+    // Loader: Energy Power Plants
+    async function loadPowerPlantsData() {
+      try {
+        const resp = await fetch('../../data/energy/power-plants/INDIA_ENERGY_PLANTS.geojson');
+        const data = await resp.json();
+        tableColumns = ['Plant Name', 'State', 'District', 'Type', 'Capacity (MW)', 'Latitude', 'Longitude'];
+        
+        data.features.forEach((f, idx) => {
+          const p = f.properties || {};
+          const coords = f.geometry?.coordinates || [null, null];
+          rawFeatures.push({
+            id: idx + 1,
+            name: p.plant_name || 'Power Plant',
+            state: p.state || '',
+            district: p.district || '',
+            type: p.type || 'thermal',
+            capacity_mw: p.inst_cap || '0',
+            lat: coords[1],
+            lng: coords[0],
+            properties: {
+              'Plant Name': p.plant_name,
+              'State': p.state,
+              'District': p.district,
+              'Type': p.type,
+              'Capacity (MW)': p.inst_cap,
+              'Latitude': coords[1],
+              'Longitude': coords[0]
+            }
+          });
+        });
+      } catch (e) {
+        console.warn("Could not fetch power plants GeoJSON, using bundled sample:", e);
+        if (window.GEODATA_PORTAL_DATABASE?.sample_power_plants) {
+          tableColumns = ['Plant Name', 'State', 'District', 'Type', 'Capacity (MW)', 'Latitude', 'Longitude'];
+          window.GEODATA_PORTAL_DATABASE.sample_power_plants.forEach((p, idx) => {
+            rawFeatures.push({
+              id: idx + 1,
+              name: p.name,
+              state: p.state,
+              district: p.district,
+              type: p.type,
+              capacity_mw: p.cap_mw,
+              lat: p.lat,
+              lng: p.lng,
+              properties: {
+                'Plant Name': p.name,
+                'State': p.state,
+                'District': p.district,
+                'Type': p.type,
+                'Capacity (MW)': p.cap_mw,
+                'Latitude': p.lat,
+                'Longitude': p.lng
+              }
+            });
+          });
+        }
+      }
+    }
+
+    // Loader: Police Stations
+    async function loadPoliceStationsData() {
+      try {
+        const resp = await fetch('../../data/police/stations/INDIA_POLICE_STATIONS.geojson');
+        const data = await resp.json();
+        tableColumns = ['Police Station', 'State', 'District', 'PS Code', 'Latitude', 'Longitude'];
+
+        data.features.forEach((f, idx) => {
+          const p = f.properties || {};
+          rawFeatures.push({
+            id: idx + 1,
+            name: p.ps || 'Police Station',
+            state: p.state || '',
+            district: p.district || '',
+            ps_code: p.ps_cd || '',
+            lat: p.latitude,
+            lng: p.longitude,
+            properties: {
+              'Police Station': p.ps,
+              'State': p.state,
+              'District': p.district,
+              'PS Code': p.ps_cd,
+              'Latitude': p.latitude,
+              'Longitude': p.longitude
+            }
+          });
+        });
+      } catch (e) {
+        console.warn("Could not fetch full police stations GeoJSON, using bundled sample:", e);
+        tableColumns = ['Police Station', 'State', 'District', 'Latitude', 'Longitude'];
+        if (window.GEODATA_PORTAL_DATABASE?.sample_police_stations) {
+          window.GEODATA_PORTAL_DATABASE.sample_police_stations.forEach((p, idx) => {
+            rawFeatures.push({
+              id: idx + 1,
+              name: p.name,
+              state: p.state,
+              district: p.district,
+              lat: p.lat,
+              lng: p.lng,
+              properties: {
+                'Police Station': p.name,
+                'State': p.state,
+                'District': p.district,
+                'Latitude': p.lat,
+                'Longitude': p.lng
+              }
+            });
+          });
+        }
+      }
+    }
+
+    // Loader: Air Quality Coverage
+    async function loadAirQualityData() {
+      try {
+        const resp = await fetch('../../data/air-quality/monitor-coverage.csv');
+        const text = await resp.text();
+        const lines = text.trim().split('\n');
+        const header = lines[0].split(',').map(h => h.trim());
+        tableColumns = ['Level', 'Name', 'Stations', 'Cities', '50km Coverage %', 'Area (km²)'];
+
+        for (let i = 1; i < lines.length; i++) {
+          const cols = lines[i].split(',').map(c => c.trim());
+          if (cols.length < 5) continue;
+          rawFeatures.push({
+            id: i,
+            name: cols[3],
+            level: cols[0],
+            stations: parseInt(cols[4]) || 0,
+            cities: parseInt(cols[5]) || 0,
+            coverage_pct: parseFloat(cols[6]) || 0,
+            area_km2: parseFloat(cols[7]) || 0,
+            properties: {
+              'Level': cols[0],
+              'Name': cols[3],
+              'Stations': cols[4],
+              'Cities': cols[5],
+              '50km Coverage %': `${cols[6]}%`,
+              'Area (km²)': cols[7]
+            }
+          });
+        }
+      } catch (e) {
+        console.warn("Could not fetch AQ CSV:", e);
+      }
+    }
+
+    // Loader: Airports
+    async function loadAirportsData() {
+      try {
+        const resp = await fetch('../../data/transport/airports/INDIA_AIRPORTS_POINTS.geojson');
+        const data = await resp.json();
+        tableColumns = ['Airport / Facility', 'Aeroway Type', 'City', 'Latitude', 'Longitude'];
+
+        data.features.forEach((f, idx) => {
+          const p = f.properties || {};
+          const coords = f.geometry?.coordinates || [null, null];
+          const name = p.name || p['name:en'] || `Airport / Airfield #${idx + 1}`;
+          rawFeatures.push({
+            id: idx + 1,
+            name: name,
+            type: p.aeroway || 'airport',
+            city: p['addr:city'] || 'N/A',
+            lat: coords[1],
+            lng: coords[0],
+            properties: {
+              'Airport / Facility': name,
+              'Aeroway Type': p.aeroway,
+              'City': p['addr:city'] || 'N/A',
+              'Latitude': coords[1],
+              'Longitude': coords[0]
+            }
+          });
+        });
+      } catch (e) {
+        console.warn("Could not fetch airports GeoJSON:", e);
+      }
+    }
+
+    // Loader: Generic GeoJSON
+    async function loadGenericGeoJSON(path) {
+      try {
+        const resp = await fetch(`../../${path}`);
+        const data = await resp.json();
+        if (data.features && data.features.length > 0) {
+          const sampleProps = Object.keys(data.features[0].properties || {});
+          tableColumns = sampleProps.slice(0, 7);
+
+          data.features.slice(0, 1000).forEach((f, idx) => {
+            const p = f.properties || {};
+            const coords = f.geometry?.coordinates || [null, null];
+            rawFeatures.push({
+              id: idx + 1,
+              name: p.name || p.NAME || `Feature #${idx + 1}`,
+              lat: coords[1] || (f.geometry?.type === 'Polygon' ? f.geometry.coordinates[0][0][1] : null),
+              lng: coords[0] || (f.geometry?.type === 'Polygon' ? f.geometry.coordinates[0][0][0] : null),
+              properties: p
+            });
+          });
+        }
+      } catch (e) {
+        console.warn("Could not load generic GeoJSON:", e);
+        loadCatalogFilesData();
+      }
+    }
+
+    // Fallback: Catalog Files & Schema Table
+    function loadCatalogFilesData() {
+      document.getElementById('map-info-banner').style.display = 'block';
+      tableColumns = ['File Name', 'Format', 'Size', 'Storage', 'Download Link'];
+
+      if (datasetMeta && datasetMeta.files) {
+        datasetMeta.files.forEach((f, idx) => {
+          rawFeatures.push({
+            id: idx + 1,
+            name: f.name,
+            format: f.format,
+            size: f.size,
+            url: f.url,
+            properties: {
+              'File Name': f.name,
+              'Format': f.format.toUpperCase(),
+              'Size': f.size,
+              'Storage': 'GitHub Release / Cloud Archive',
+              'Download Link': `<a href="${f.url}" target="_blank" class="btn btn-primary" style="padding: 4px 8px; font-size: 0.72rem;">Download ⬇</a>`
+            }
+          });
+        });
+      }
+    }
+
+    // Render Leaflet Map Markers
+    function renderMapMarkers() {
+      if (!map || !markersLayer) return;
+      markersLayer.clearLayers();
+      bboxLayer.clearLayers();
+
+      const validPoints = filteredFeatures.filter(f => f.lat && f.lng);
+
+      if (validPoints.length > 0) {
+        const bounds = [];
+        // Determine pin color based on dataset category
+        let color = '#3b82f6';
+        if (datasetId.includes('energy') || datasetId.includes('power')) color = '#f59e0b';
+        else if (datasetId.includes('police')) color = '#f43f5e';
+        else if (datasetId.includes('water')) color = '#06b6d4';
+        else if (datasetId.includes('education')) color = '#10b981';
+
+        // Render points (sample up to 1,500 points for silky smooth 60fps rendering)
+        const renderPoints = validPoints.slice(0, 1500);
+
+        renderPoints.forEach(pt => {
+          bounds.push([pt.lat, pt.lng]);
+          const marker = L.circleMarker([pt.lat, pt.lng], {
+            radius: 5,
+            fillColor: color,
+            color: '#ffffff',
+            weight: 1,
+            opacity: 0.9,
+            fillOpacity: 0.75
+          }).addTo(markersLayer);
+
+          marker.bindTooltip(pt.name, { direction: 'top', offset: [0, -4] });
+          marker.on('click', () => {
+            inspectFeature(pt);
+          });
+        });
+
+        if (bounds.length > 0) {
+          map.fitBounds(bounds, { padding: [30, 30], maxZoom: 12 });
+        }
+      } else {
+        // Show India Bounding Box
+        const indiaBounds = [[8.0, 68.0], [37.0, 97.0]];
+        map.fitBounds(indiaBounds, { padding: [20, 20] });
+        L.rectangle(indiaBounds, {
+          color: '#3b82f6',
+          weight: 2,
+          fillColor: '#3b82f6',
+          fillOpacity: 0.05
+        }).addTo(bboxLayer);
+      }
+    }
+
+    // Feature Inspector
+    function inspectFeature(feature) {
+      document.getElementById('inspector-name').textContent = feature.name;
+      const propsContainer = document.getElementById('inspector-props');
+      propsContainer.innerHTML = '';
+
+      const props = feature.properties || {};
+      for (const [k, v] of Object.entries(props)) {
+        const row = document.createElement('div');
+        row.className = 'prop-row';
+        row.innerHTML = `<span class="prop-key">${k}:</span> <span class="prop-val">${v}</span>`;
+        propsContainer.appendChild(row);
+      }
+    }
+
+    function resetMapBounds() {
+      if (!map) return;
+      const validPoints = filteredFeatures.filter(f => f.lat && f.lng);
+      if (validPoints.length > 0) {
+        const bounds = validPoints.slice(0, 1500).map(pt => [pt.lat, pt.lng]);
+        map.fitBounds(bounds, { padding: [30, 30] });
+      } else {
+        map.setView([22.5, 80.0], 4);
+      }
+    }
+
+    function onMapSearch() {
+      const q = document.getElementById('txt-map-search').value.trim().toLowerCase();
+      if (!q) {
+        filteredFeatures = [...rawFeatures];
+      } else {
+        filteredFeatures = rawFeatures.filter(f => {
+          return `${f.name} ${f.state || ''} ${f.district || ''} ${f.type || ''}`.toLowerCase().includes(q);
+        });
+      }
+      document.getElementById('badge-map-count').textContent = `${filteredFeatures.length} Points`;
+      renderMapMarkers();
+    }
+
+    // Switch between Map and Table Views
+    function switchView(viewName) {
+      currentView = viewName;
+      const mapBtn = document.getElementById('btn-view-map');
+      const tableBtn = document.getElementById('btn-view-table');
+      const mapSec = document.getElementById('map-view-section');
+      const tableSec = document.getElementById('table-view-section');
+
+      if (viewName === 'table') {
+        mapBtn.classList.remove('active');
+        tableBtn.classList.add('active');
+        mapSec.style.display = 'none';
+        tableSec.style.display = 'flex';
+        renderTable();
+      } else {
+        tableBtn.classList.remove('active');
+        mapBtn.classList.add('active');
+        tableSec.style.display = 'none';
+        mapSec.style.display = 'flex';
+        if (map) {
+          setTimeout(() => map.invalidateSize(), 50);
+        }
+      }
+    }
+
+    // Render Data Table
+    function renderTable() {
+      const thead = document.getElementById('table-head');
+      const tbody = document.getElementById('table-body');
+      thead.innerHTML = '';
+      tbody.innerHTML = '';
+
+      if (tableColumns.length === 0) return;
+
+      // Table Header Row
+      const trHead = document.createElement('tr');
+      tableColumns.forEach(col => {
+        const th = document.createElement('th');
+        let indicator = '';
+        if (tableSortColumn === col) {
+          indicator = tableSortAsc ? ' ▲' : ' ▼';
+        }
+        th.innerHTML = `${col}${indicator}`;
+        th.onclick = () => sortTable(col);
+        trHead.appendChild(th);
+      });
+      thead.appendChild(trHead);
+
+      // Pagination slice
+      const total = filteredFeatures.length;
+      const startIdx = (tableCurrentPage - 1) * tablePageSize;
+      const endIdx = Math.min(startIdx + tablePageSize, total);
+      const pageRows = filteredFeatures.slice(startIdx, endIdx);
+
+      pageRows.forEach(row => {
+        const tr = document.createElement('tr');
+        tableColumns.forEach(col => {
+          const td = document.createElement('td');
+          const val = row.properties ? row.properties[col] : row[col];
+          td.innerHTML = val !== undefined && val !== null ? val : '—';
+          tr.appendChild(td);
+        });
+        tbody.appendChild(tr);
+      });
+
+      // Update Records Info
+      const startDisplay = total === 0 ? 0 : startIdx + 1;
+      const infoText = i18n[currentLang].showing_records
+        .replace('{start}', startDisplay)
+        .replace('{end}', endIdx)
+        .replace('{total}', total);
+      document.getElementById('table-records-info').textContent = infoText;
+
+      renderPagination(total);
+    }
+
+    // Render Table Pagination Controls
+    function renderPagination(total) {
+      const container = document.getElementById('table-pagination');
+      container.innerHTML = '';
+
+      const totalPages = Math.ceil(total / tablePageSize) || 1;
+
+      // Previous button
+      const prevBtn = document.createElement('button');
+      prevBtn.className = 'page-btn';
+      prevBtn.textContent = '‹ Prev';
+      prevBtn.disabled = tableCurrentPage === 1;
+      prevBtn.onclick = () => {
+        if (tableCurrentPage > 1) {
+          tableCurrentPage--;
+          renderTable();
+        }
+      };
+      container.appendChild(prevBtn);
+
+      // Page numbers (smart window of 5 pages)
+      let startP = Math.max(1, tableCurrentPage - 2);
+      let endP = Math.min(totalPages, startP + 4);
+      if (endP - startP < 4) startP = Math.max(1, endP - 4);
+
+      for (let p = startP; p <= endP; p++) {
+        const pBtn = document.createElement('button');
+        pBtn.className = `page-btn ${p === tableCurrentPage ? 'active' : ''}`;
+        pBtn.textContent = p;
+        pBtn.onclick = () => {
+          tableCurrentPage = p;
+          renderTable();
+        };
+        container.appendChild(pBtn);
+      }
+
+      // Next button
+      const nextBtn = document.createElement('button');
+      nextBtn.className = 'page-btn';
+      nextBtn.textContent = 'Next ›';
+      nextBtn.disabled = tableCurrentPage === totalPages;
+      nextBtn.onclick = () => {
+        if (tableCurrentPage < totalPages) {
+          tableCurrentPage++;
+          renderTable();
+        }
+      };
+      container.appendChild(nextBtn);
+    }
+
+    // Table Search Filter
+    function onTableSearch() {
+      const q = document.getElementById('txt-table-search').value.trim().toLowerCase();
+      if (!q) {
+        filteredFeatures = [...rawFeatures];
+      } else {
+        filteredFeatures = rawFeatures.filter(r => {
+          if (!r.properties) return false;
+          return Object.values(r.properties).some(val => 
+            String(val).toLowerCase().includes(q)
+          );
+        });
+      }
+      tableCurrentPage = 1;
+      renderTable();
+    }
+
+    // Page Size Change
+    function onPageSizeChange() {
+      tablePageSize = parseInt(document.getElementById('sel-page-size').value) || 15;
+      tableCurrentPage = 1;
+      renderTable();
+    }
+
+    // Sort Table by Column
+    function sortTable(column) {
+      if (tableSortColumn === column) {
+        tableSortAsc = !tableSortAsc;
+      } else {
+        tableSortColumn = column;
+        tableSortAsc = true;
+      }
+
+      filteredFeatures.sort((a, b) => {
+        const valA = a.properties ? a.properties[column] : a[column];
+        const valB = b.properties ? b.properties[column] : b[column];
+
+        if (valA === valB) return 0;
+        if (valA === null || valA === undefined) return 1;
+        if (valB === null || valB === undefined) return -1;
+
+        const numA = Number(valA);
+        const numB = Number(valB);
+        if (!isNaN(numA) && !isNaN(numB)) {
+          return tableSortAsc ? numA - numB : numB - numA;
+        }
+
+        return tableSortAsc 
+          ? String(valA).localeCompare(String(valB))
+          : String(valB).localeCompare(String(valA));
+      });
+
+      renderTable();
+    }
+
+    // Export Table Data to CSV
+    function exportTableCSV() {
+      if (filteredFeatures.length === 0 || tableColumns.length === 0) return;
+      let csvContent = "data:text/csv;charset=utf-8,";
+      
+      // Header
+      csvContent += tableColumns.map(c => `"${c}"`).join(",") + "\n";
+
+      // Rows
+      filteredFeatures.forEach(row => {
+        const line = tableColumns.map(c => {
+          const val = row.properties ? (row.properties[c] || '') : (row[c] || '');
+          const cleanVal = String(val).replace(/"/g, '""');
+          return `"${cleanVal}"`;
+        }).join(",");
+        csvContent += line + "\n";
+      });
+
+      const encodedUri = encodeURI(csvContent);
+      const link = document.createElement("a");
+      link.setAttribute("href", encodedUri);
+      link.setAttribute("download", `${datasetId}_data.csv`);
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    }
+
+    // Export Table Data to JSON
+    function exportTableJSON() {
+      if (filteredFeatures.length === 0) return;
+      const exportList = filteredFeatures.map(f => f.properties || f);
+      const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(exportList, null, 2));
+      const link = document.createElement("a");
+      link.setAttribute("href", dataStr);
+      link.setAttribute("download", `${datasetId}_data.json`);
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    }
+
+    // Toggle Language
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'hi' : 'en';
+      document.getElementById('lbl-lang').textContent = i18n[currentLang].lbl_lang;
+      document.getElementById('lbl-back').textContent = i18n[currentLang].lbl_back;
+      document.getElementById('lbl-tab-map').textContent = i18n[currentLang].lbl_tab_map;
+      document.getElementById('lbl-tab-table').textContent = i18n[currentLang].lbl_tab_table;
+      document.getElementById('lbl-map-controls').textContent = i18n[currentLang].lbl_map_controls;
+      document.getElementById('lbl-map-search').textContent = i18n[currentLang].lbl_map_search;
+      document.getElementById('lbl-inspector').textContent = i18n[currentLang].lbl_inspector;
+      document.getElementById('lbl-sources').textContent = i18n[currentLang].lbl_sources;
+      document.getElementById('lbl-reset-bounds').textContent = i18n[currentLang].lbl_reset_bounds;
+      document.getElementById('lbl-export-csv').textContent = i18n[currentLang].lbl_export_csv;
+      document.getElementById('lbl-export-json').textContent = i18n[currentLang].lbl_export_json;
+      document.getElementById('lbl-loading-text').textContent = i18n[currentLang].loading_text;
+
+      loadDatasetInfo();
+      renderTable();
+    }
+
+    // Startup on page load
+    window.addEventListener('DOMContentLoaded', init);
+  </script>
+</body>
+</html>
