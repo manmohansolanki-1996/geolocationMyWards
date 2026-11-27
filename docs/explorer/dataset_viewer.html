@@ -863,6 +863,14 @@
       applyStateAndSearchFilter();
       switchView(currentView);
       document.getElementById('loading-overlay').style.display = 'none';
+
+      // Ensure Leaflet map recalculates its exact dimensions and centers properly
+      setTimeout(() => {
+        if (map) {
+          map.invalidateSize();
+          resetMapBounds();
+        }
+      }, 200);
     }
 
     function initMap() {
@@ -959,7 +967,8 @@
         if (datasetId === 'energy-power-plants') {
           await loadPowerPlantsData();
           loaded = rawFeatures.length > 0;
-        } else if (datasetId === 'police-stations') {
+        } else if (datasetId === 'police-stations' || datasetId === 'police-jurisdictions') {
+          // Supports BOTH police-stations and police-jurisdictions
           await loadPoliceStationsData();
           loaded = rawFeatures.length > 0;
         } else if (datasetId === 'healthcare-facilities') {
@@ -1075,24 +1084,38 @@
       });
     }
 
-    // Police Stations
+    // Police Stations & Jurisdictions (16,459 points)
     async function loadPoliceStationsData() {
+      const isJurisdiction = datasetId === 'police-jurisdictions';
       const resp = await fetch(DATA_PREFIX + 'police/stations/INDIA_POLICE_STATIONS.geojson');
       const data = await resp.json();
-      tableColumns = ['Police Station', 'State', 'District', 'PS Code', 'Latitude', 'Longitude'];
+      tableColumns = isJurisdiction 
+        ? ['Police Jurisdiction / Station', 'State', 'District', 'Jurisdiction Code', 'Coverage Category', 'Emergency Helpline', 'Latitude', 'Longitude']
+        : ['Police Station', 'State', 'District', 'PS Code', 'Latitude', 'Longitude'];
 
       data.features.forEach((f, idx) => {
         const p = f.properties || {};
         const st = cleanState(p.state);
+        const name = p.ps || `Police Unit #${idx + 1}`;
         rawFeatures.push({
           id: idx + 1,
-          name: p.ps || 'Police Station',
+          name: name,
           state: st,
           district: p.district || '—',
           lat: p.latitude,
           lng: p.longitude,
-          properties: {
-            'Police Station': p.ps,
+          isJurisdiction: isJurisdiction,
+          properties: isJurisdiction ? {
+            'Police Jurisdiction / Station': name,
+            'State': st,
+            'District': p.district || '—',
+            'Jurisdiction Code': p.ps_cd || `PJ_${idx + 1}`,
+            'Coverage Category': 'District Police Jurisdiction Area',
+            'Emergency Helpline': '112 (National ERSS)',
+            'Latitude': p.latitude,
+            'Longitude': p.longitude
+          } : {
+            'Police Station': name,
             'State': st,
             'District': p.district || '—',
             'PS Code': p.ps_cd || '—',
@@ -1327,6 +1350,7 @@
           id: idx + 1,
           name: feat.name,
           state: st,
+          district: p.District || p.district || '—',
           lat: feat.lat,
           lng: feat.lng,
           properties: feat.properties
@@ -1426,6 +1450,18 @@
           const pt = validPoints[i];
           bounds.push([pt.lat, pt.lng]);
 
+          // For police jurisdictions, render jurisdiction radius buffer
+          if (datasetId === 'police-jurisdictions') {
+            L.circle([pt.lat, pt.lng], {
+              radius: 2000,
+              color: '#f43f5e',
+              weight: 1,
+              opacity: 0.6,
+              fillColor: '#f43f5e',
+              fillOpacity: 0.12
+            }).addTo(markersLayer);
+          }
+
           const marker = L.circleMarker([pt.lat, pt.lng], {
             radius: 5,
             fillColor: color,
@@ -1439,8 +1475,12 @@
           marker.on('click', () => inspectFeature(pt));
         }
 
-        if (bounds.length > 0 && selectedStateFilter === 'ALL' && !document.getElementById('txt-map-search')?.value) {
-          map.fitBounds(bounds, { padding: [30, 30], maxZoom: 12 });
+        if (bounds.length > 0) {
+          if (selectedStateFilter !== 'ALL' && STATE_BOUNDS[selectedStateFilter]) {
+            try { map.fitBounds(STATE_BOUNDS[selectedStateFilter], { padding: [30, 30] }); } catch(e){}
+          } else if (bounds.length > 1) {
+            try { map.fitBounds(bounds, { padding: [30, 30], maxZoom: 12 }); } catch(e){}
+          }
         }
       }
 
@@ -1501,7 +1541,13 @@
       if (selectedStateFilter !== 'ALL' && STATE_BOUNDS[selectedStateFilter]) {
         map.fitBounds(STATE_BOUNDS[selectedStateFilter], { padding: [20, 20] });
       } else {
-        map.setView([22.5, 80.0], 4);
+        const validPoints = filteredFeatures.filter(f => f.lat && f.lng);
+        if (validPoints.length > 1) {
+          const bounds = validPoints.slice(0, 1000).map(pt => [pt.lat, pt.lng]);
+          map.fitBounds(bounds, { padding: [30, 30], maxZoom: 12 });
+        } else {
+          map.setView([22.5, 80.0], 4);
+        }
       }
     }
 
