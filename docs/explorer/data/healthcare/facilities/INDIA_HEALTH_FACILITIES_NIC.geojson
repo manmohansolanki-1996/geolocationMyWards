@@ -1,0 +1,4806 @@
+{
+  "type": "FeatureCollection",
+  "name": "INDIA_HEALTH_FACILITIES_NIC",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "name": "AIIMS Mangalagiri",
+        "type": "AIIMS / Apex Tertiary",
+        "state": "Andhra Pradesh",
+        "district": "Guntur",
+        "beds": 960,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.5601,
+          16.4357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "name": "King George Hospital",
+        "type": "Government Medical College Hospital",
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "beds": 1250,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.3056,
+          17.7088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "name": "Government General Hospital Guntur",
+        "type": "District Hospital",
+        "state": "Andhra Pradesh",
+        "district": "Guntur",
+        "beds": 1177,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.4365,
+          16.3067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "name": "Tenali Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Andhra Pradesh",
+        "district": "Guntur",
+        "beds": 100,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.64,
+          16.2431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "name": "Mangalagiri Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Andhra Pradesh",
+        "district": "Guntur",
+        "beds": 30,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.5521,
+          16.4312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 6,
+        "name": "Tomo Riba Institute of Health & Medical Sciences (TRIHMS)",
+        "type": "Government Medical College Hospital",
+        "state": "Arunachal Pradesh",
+        "district": "Papum Pare",
+        "beds": 500,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.6192,
+          27.0984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7,
+        "name": "General Hospital Pasighat",
+        "type": "District Hospital",
+        "state": "Arunachal Pradesh",
+        "district": "East Siang",
+        "beds": 200,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          95.3262,
+          28.0664
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 8,
+        "name": "Tawang Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Arunachal Pradesh",
+        "district": "Tawang",
+        "beds": 60,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.8594,
+          27.5861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 9,
+        "name": "Ziro Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Arunachal Pradesh",
+        "district": "Lower Subansiri",
+        "beds": 20,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.8294,
+          27.5956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 10,
+        "name": "AIIMS Guwahati",
+        "type": "AIIMS / Apex Tertiary",
+        "state": "Assam",
+        "district": "Kamrup",
+        "beds": 750,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.6022,
+          26.2486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 11,
+        "name": "Gauhati Medical College and Hospital (GMCH)",
+        "type": "Government Medical College Hospital",
+        "state": "Assam",
+        "district": "Kamrup Metropolitan",
+        "beds": 2185,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.7766,
+          26.1558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 12,
+        "name": "Silchar Medical College and Hospital",
+        "type": "Government Medical College Hospital",
+        "state": "Assam",
+        "district": "Cachar",
+        "beds": 1000,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7936,
+          24.7892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 13,
+        "name": "Dispur Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Assam",
+        "district": "Kamrup Metropolitan",
+        "beds": 80,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.7898,
+          26.1433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 14,
+        "name": "Hajo Model Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Assam",
+        "district": "Kamrup",
+        "beds": 30,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.5283,
+          26.245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 15,
+        "name": "AIIMS Patna",
+        "type": "AIIMS / Apex Tertiary",
+        "state": "Bihar",
+        "district": "Patna",
+        "beds": 960,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.0444,
+          25.5613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 16,
+        "name": "Patna Medical College and Hospital (PMCH)",
+        "type": "Government Medical College Hospital",
+        "state": "Bihar",
+        "district": "Patna",
+        "beds": 1754,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.1581,
+          25.6206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 17,
+        "name": "Darbhanga Medical College and Hospital (DMCH)",
+        "type": "Government Medical College Hospital",
+        "state": "Bihar",
+        "district": "Darbhanga",
+        "beds": 1030,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8942,
+          26.1458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 18,
+        "name": "Gaya Sadar District Hospital",
+        "type": "District Hospital",
+        "state": "Bihar",
+        "district": "Gaya",
+        "beds": 350,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.0002,
+          24.7955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 19,
+        "name": "Danapur Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Bihar",
+        "district": "Patna",
+        "beds": 80,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.0411,
+          25.6322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 20,
+        "name": "Bodh Gaya Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Bihar",
+        "district": "Gaya",
+        "beds": 30,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9869,
+          24.6961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 21,
+        "name": "AIIMS Raipur",
+        "type": "AIIMS / Apex Tertiary",
+        "state": "Chhattisgarh",
+        "district": "Raipur",
+        "beds": 960,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.5794,
+          21.257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 22,
+        "name": "Pt. J.N.M. Medical College & Dr. BR Ambedkar Memorial Hospital",
+        "type": "Government Medical College Hospital",
+        "state": "Chhattisgarh",
+        "district": "Raipur",
+        "beds": 1050,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.6296,
+          21.2514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 23,
+        "name": "Bilaspur District Hospital",
+        "type": "District Hospital",
+        "state": "Chhattisgarh",
+        "district": "Bilaspur",
+        "beds": 400,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.1409,
+          22.0797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 24,
+        "name": "Abhanpur Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Chhattisgarh",
+        "district": "Raipur",
+        "beds": 60,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.75,
+          21.05
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 25,
+        "name": "Arang Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Chhattisgarh",
+        "district": "Raipur",
+        "beds": 30,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.9686,
+          21.1969
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 26,
+        "name": "Goa Medical College and Hospital (GMC Bambolim)",
+        "type": "Government Medical College Hospital",
+        "state": "Goa",
+        "district": "North Goa",
+        "beds": 1400,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8569,
+          15.4608
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 27,
+        "name": "North Goa District Hospital Mapusa",
+        "type": "District Hospital",
+        "state": "Goa",
+        "district": "North Goa",
+        "beds": 250,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8156,
+          15.5925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 28,
+        "name": "South Goa District Hospital Margao",
+        "type": "District Hospital",
+        "state": "Goa",
+        "district": "South Goa",
+        "beds": 500,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.9685,
+          15.2832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 29,
+        "name": "Ponda Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Goa",
+        "district": "North Goa",
+        "beds": 60,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.0152,
+          15.4026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 30,
+        "name": "Candolim Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Goa",
+        "district": "North Goa",
+        "beds": 25,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.7667,
+          15.5175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 31,
+        "name": "AIIMS Rajkot",
+        "type": "AIIMS / Apex Tertiary",
+        "state": "Gujarat",
+        "district": "Rajkot",
+        "beds": 750,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.7681,
+          22.3789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 32,
+        "name": "B.J. Medical College & Civil Hospital Ahmedabad",
+        "type": "Government Medical College Hospital",
+        "state": "Gujarat",
+        "district": "Ahmedabad",
+        "beds": 2800,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.6022,
+          23.0536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 33,
+        "name": "New Civil Hospital Surat",
+        "type": "Government Medical College Hospital",
+        "state": "Gujarat",
+        "district": "Surat",
+        "beds": 1250,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8311,
+          21.1702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 34,
+        "name": "Gandhinagar District Civil Hospital",
+        "type": "District Hospital",
+        "state": "Gujarat",
+        "district": "Gandhinagar",
+        "beds": 450,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.6369,
+          23.2156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 35,
+        "name": "Sanand Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Gujarat",
+        "district": "Ahmedabad",
+        "beds": 70,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.3833,
+          22.9833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 36,
+        "name": "Viramgam Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Gujarat",
+        "district": "Ahmedabad",
+        "beds": 30,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.03,
+          23.12
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 37,
+        "name": "Pt. B.D. Sharma PGIMS Rohtak",
+        "type": "Government Medical College Hospital",
+        "state": "Haryana",
+        "district": "Rohtak",
+        "beds": 1710,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6083,
+          28.8872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 38,
+        "name": "Civil Hospital Gurugram (Sector 10)",
+        "type": "District Hospital",
+        "state": "Haryana",
+        "district": "Gurugram",
+        "beds": 350,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0266,
+          28.4595
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 39,
+        "name": "BPS Government Medical College for Women Khanpur Kalan",
+        "type": "Government Medical College Hospital",
+        "state": "Haryana",
+        "district": "Sonipat",
+        "beds": 650,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8156,
+          29.1558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 40,
+        "name": "Sohna Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Haryana",
+        "district": "Gurugram",
+        "beds": 60,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0622,
+          28.2483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 41,
+        "name": "Farrukhnagar Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Haryana",
+        "district": "Gurugram",
+        "beds": 25,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.82,
+          28.45
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 42,
+        "name": "AIIMS Bilaspur",
+        "type": "AIIMS / Apex Tertiary",
+        "state": "Himachal Pradesh",
+        "district": "Bilaspur",
+        "beds": 750,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7558,
+          31.3322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 43,
+        "name": "Indira Gandhi Medical College (IGMC) Shimla",
+        "type": "Government Medical College Hospital",
+        "state": "Himachal Pradesh",
+        "district": "Shimla",
+        "beds": 872,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1822,
+          31.1075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 44,
+        "name": "Dr. Rajendra Prasad Govt Medical College Kangra (Tanda)",
+        "type": "Government Medical College Hospital",
+        "state": "Himachal Pradesh",
+        "district": "Kangra",
+        "beds": 700,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3056,
+          32.1006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 45,
+        "name": "Kullu District Hospital",
+        "type": "District Hospital",
+        "state": "Himachal Pradesh",
+        "district": "Kullu",
+        "beds": 200,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1094,
+          31.9578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 46,
+        "name": "Theog Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Himachal Pradesh",
+        "district": "Shimla",
+        "beds": 50,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.35,
+          31.12
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 47,
+        "name": "Kufri Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Himachal Pradesh",
+        "district": "Shimla",
+        "beds": 20,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2678,
+          31.0983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 48,
+        "name": "AIIMS Deoghar",
+        "type": "AIIMS / Apex Tertiary",
+        "state": "Jharkhand",
+        "district": "Deoghar",
+        "beds": 750,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.7003,
+          24.4828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 49,
+        "name": "Rajendra Institute of Medical Sciences (RIMS) Ranchi",
+        "type": "Government Medical College Hospital",
+        "state": "Jharkhand",
+        "district": "Ranchi",
+        "beds": 1500,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.3517,
+          23.3769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 50,
+        "name": "MGM Medical College and Hospital Jamshedpur",
+        "type": "Government Medical College Hospital",
+        "state": "Jharkhand",
+        "district": "East Singhbhum",
+        "beds": 650,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.2029,
+          22.8046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 51,
+        "name": "Dhanbad Sadar District Hospital",
+        "type": "District Hospital",
+        "state": "Jharkhand",
+        "district": "Dhanbad",
+        "beds": 300,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.4304,
+          23.7957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 52,
+        "name": "Kanke Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Jharkhand",
+        "district": "Ranchi",
+        "beds": 50,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.32,
+          23.43
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 53,
+        "name": "Namkum Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Jharkhand",
+        "district": "Ranchi",
+        "beds": 25,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.39,
+          23.33
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 54,
+        "name": "Bangalore Medical College & Victoria Hospital",
+        "type": "Government Medical College Hospital",
+        "state": "Karnataka",
+        "district": "Bengaluru Urban",
+        "beds": 1200,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5756,
+          12.9642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 55,
+        "name": "Bowring and Lady Curzon Hospital",
+        "type": "Government Medical College Hospital",
+        "state": "Karnataka",
+        "district": "Bengaluru Urban",
+        "beds": 686,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6067,
+          12.9839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 56,
+        "name": "Karnataka Institute of Medical Sciences (KIMS) Hubballi",
+        "type": "Government Medical College Hospital",
+        "state": "Karnataka",
+        "district": "Dharwad",
+        "beds": 1200,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.124,
+          15.3647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 57,
+        "name": "Mysuru District Hospital",
+        "type": "District Hospital",
+        "state": "Karnataka",
+        "district": "Mysuru",
+        "beds": 450,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6552,
+          12.3052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 58,
+        "name": "Yelahanka Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Karnataka",
+        "district": "Bengaluru Urban",
+        "beds": 60,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5963,
+          13.1007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 59,
+        "name": "Anekal Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Karnataka",
+        "district": "Bengaluru Urban",
+        "beds": 30,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7,
+          12.71
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 60,
+        "name": "Government Medical College Thiruvananthapuram",
+        "type": "Government Medical College Hospital",
+        "state": "Kerala",
+        "district": "Thiruvananthapuram",
+        "beds": 2400,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9236,
+          8.5241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 61,
+        "name": "Government Medical College Kozhikode",
+        "type": "Government Medical College Hospital",
+        "state": "Kerala",
+        "district": "Kozhikode",
+        "beds": 3000,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.8369,
+          11.2678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 62,
+        "name": "General Hospital Ernakulam",
+        "type": "District Hospital",
+        "state": "Kerala",
+        "district": "Ernakulam",
+        "beds": 783,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2799,
+          9.9816
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 63,
+        "name": "Nedumangad Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Kerala",
+        "district": "Thiruvananthapuram",
+        "beds": 100,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9989,
+          8.6019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 64,
+        "name": "Venganoor Family Health Centre (FHC/PHC)",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Kerala",
+        "district": "Thiruvananthapuram",
+        "beds": 30,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.01,
+          8.42
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 65,
+        "name": "AIIMS Bhopal",
+        "type": "AIIMS / Apex Tertiary",
+        "state": "Madhya Pradesh",
+        "district": "Bhopal",
+        "beds": 960,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4589,
+          23.2081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 66,
+        "name": "Gandhi Medical College & Hamidia Hospital Bhopal",
+        "type": "Government Medical College Hospital",
+        "state": "Madhya Pradesh",
+        "district": "Bhopal",
+        "beds": 1400,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.3972,
+          23.2642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 67,
+        "name": "Maharaja Yeshwantrao Hospital (MYH) Indore",
+        "type": "Government Medical College Hospital",
+        "state": "Madhya Pradesh",
+        "district": "Indore",
+        "beds": 1200,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.8577,
+          22.7196
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 68,
+        "name": "Gwalior Jayarogya Hospital",
+        "type": "Government Medical College Hospital",
+        "state": "Madhya Pradesh",
+        "district": "Gwalior",
+        "beds": 1100,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.1633,
+          26.2036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 69,
+        "name": "Berasia Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Madhya Pradesh",
+        "district": "Bhopal",
+        "beds": 60,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.43,
+          23.63
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 70,
+        "name": "Phanda Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Madhya Pradesh",
+        "district": "Bhopal",
+        "beds": 25,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.25,
+          23.25
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 71,
+        "name": "AIIMS Nagpur",
+        "type": "AIIMS / Apex Tertiary",
+        "state": "Maharashtra",
+        "district": "Nagpur",
+        "beds": 960,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0306,
+          21.0425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 72,
+        "name": "King Edward Memorial (KEM) Hospital & Seth GSMC Mumbai",
+        "type": "Government Medical College Hospital",
+        "state": "Maharashtra",
+        "district": "Mumbai",
+        "beds": 1800,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8428,
+          19.0028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 73,
+        "name": "Sir J.J. Group of Hospitals Mumbai",
+        "type": "Government Medical College Hospital",
+        "state": "Maharashtra",
+        "district": "Mumbai",
+        "beds": 1500,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8344,
+          18.9633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 74,
+        "name": "B.J. Government Medical College & Sassoon Hospital Pune",
+        "type": "Government Medical College Hospital",
+        "state": "Maharashtra",
+        "district": "Pune",
+        "beds": 1296,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8744,
+          18.5283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 75,
+        "name": "Thane Civil District Hospital",
+        "type": "District Hospital",
+        "state": "Maharashtra",
+        "district": "Thane",
+        "beds": 360,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9733,
+          19.1983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 76,
+        "name": "Baramati Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Maharashtra",
+        "district": "Pune",
+        "beds": 80,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.58,
+          18.15
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 77,
+        "name": "Junnar Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Maharashtra",
+        "district": "Pune",
+        "beds": 30,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.87,
+          19.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 78,
+        "name": "Regional Institute of Medical Sciences (RIMS) Imphal",
+        "type": "Government Medical College Hospital",
+        "state": "Manipur",
+        "district": "Imphal West",
+        "beds": 1074,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.9247,
+          24.8197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 79,
+        "name": "Jawaharlal Nehru Institute of Medical Sciences (JNIMS) Porompat",
+        "type": "Government Medical College Hospital",
+        "state": "Manipur",
+        "district": "Imphal East",
+        "beds": 650,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.9575,
+          24.8089
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 80,
+        "name": "Churachandpur District Hospital",
+        "type": "District Hospital",
+        "state": "Manipur",
+        "district": "Churachandpur",
+        "beds": 150,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.6833,
+          24.3333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 81,
+        "name": "Moirang Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Manipur",
+        "district": "Bishnupur",
+        "beds": 50,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.77,
+          24.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 82,
+        "name": "Wangoi Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Manipur",
+        "district": "Imphal West",
+        "beds": 25,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.9,
+          24.71
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 83,
+        "name": "North Eastern Indira Gandhi Regional Institute (NEIGRIHMS) Shillong",
+        "type": "AIIMS / Apex Tertiary",
+        "state": "Meghalaya",
+        "district": "East Khasi Hills",
+        "beds": 550,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.9361,
+          25.5897
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 84,
+        "name": "Civil Hospital Shillong",
+        "type": "District Hospital",
+        "state": "Meghalaya",
+        "district": "East Khasi Hills",
+        "beds": 400,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.8833,
+          25.5788
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 85,
+        "name": "Tura Civil Hospital",
+        "type": "District Hospital",
+        "state": "Meghalaya",
+        "district": "West Garo Hills",
+        "beds": 200,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.2208,
+          25.5139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 86,
+        "name": "Cherrapunjee (Sohra) Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Meghalaya",
+        "district": "East Khasi Hills",
+        "beds": 50,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.73,
+          25.27
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 87,
+        "name": "Mawsynram Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Meghalaya",
+        "district": "East Khasi Hills",
+        "beds": 20,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.58,
+          25.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 88,
+        "name": "Zoram Medical College (ZMC) Falkawn",
+        "type": "Government Medical College Hospital",
+        "state": "Mizoram",
+        "district": "Aizawl",
+        "beds": 500,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7092,
+          23.6425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 89,
+        "name": "Aizawl Civil Hospital",
+        "type": "District Hospital",
+        "state": "Mizoram",
+        "district": "Aizawl",
+        "beds": 350,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7176,
+          23.7271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 90,
+        "name": "Lunglei District Civil Hospital",
+        "type": "District Hospital",
+        "state": "Mizoram",
+        "district": "Lunglei",
+        "beds": 150,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.73,
+          22.88
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 91,
+        "name": "Champhai Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Mizoram",
+        "district": "Champhai",
+        "beds": 50,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.33,
+          23.47
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 92,
+        "name": "Kolasib Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Mizoram",
+        "district": "Kolasib",
+        "beds": 25,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.68,
+          24.22
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 93,
+        "name": "Naga Hospital Authority Kohima (NHAK)",
+        "type": "Government Medical College Hospital",
+        "state": "Nagaland",
+        "district": "Kohima",
+        "beds": 400,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.1077,
+          25.6701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 94,
+        "name": "Dimapur District Civil Hospital",
+        "type": "District Hospital",
+        "state": "Nagaland",
+        "district": "Dimapur",
+        "beds": 250,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.7266,
+          25.9094
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 95,
+        "name": "Mokokchung District Hospital",
+        "type": "District Hospital",
+        "state": "Nagaland",
+        "district": "Mokokchung",
+        "beds": 120,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.52,
+          26.32
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 96,
+        "name": "Chiephobozou Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Nagaland",
+        "district": "Kohima",
+        "beds": 40,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.17,
+          25.79
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 97,
+        "name": "Medziphema Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Nagaland",
+        "district": "Ch\u00fcmoukedima",
+        "beds": 20,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.86,
+          25.76
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 98,
+        "name": "AIIMS Bhubaneswar",
+        "type": "AIIMS / Apex Tertiary",
+        "state": "Odisha",
+        "district": "Khordha",
+        "beds": 960,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.7761,
+          20.2289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 99,
+        "name": "SCB Medical College & Hospital Cuttack",
+        "type": "Government Medical College Hospital",
+        "state": "Odisha",
+        "district": "Cuttack",
+        "beds": 2100,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8828,
+          20.4736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 100,
+        "name": "MKCG Medical College and Hospital Berhampur",
+        "type": "Government Medical College Hospital",
+        "state": "Odisha",
+        "district": "Ganjam",
+        "beds": 1150,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.7942,
+          19.3142
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 101,
+        "name": "Capital Hospital Bhubaneswar",
+        "type": "District Hospital",
+        "state": "Odisha",
+        "district": "Khordha",
+        "beds": 650,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8281,
+          20.2644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 102,
+        "name": "Jatni Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Odisha",
+        "district": "Khordha",
+        "beds": 60,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.7,
+          20.16
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 103,
+        "name": "Pipili Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Odisha",
+        "district": "Puri",
+        "beds": 30,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.83,
+          20.11
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 104,
+        "name": "AIIMS Bathinda",
+        "type": "AIIMS / Apex Tertiary",
+        "state": "Punjab",
+        "district": "Bathinda",
+        "beds": 750,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.9606,
+          30.1678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 105,
+        "name": "Government Medical College & Rajindra Hospital Patiala",
+        "type": "Government Medical College Hospital",
+        "state": "Punjab",
+        "district": "Patiala",
+        "beds": 1100,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3869,
+          30.3398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 106,
+        "name": "Government Medical College Amritsar",
+        "type": "Government Medical College Hospital",
+        "state": "Punjab",
+        "district": "Amritsar",
+        "beds": 1050,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8864,
+          31.6425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 107,
+        "name": "Civil Hospital Ludhiana",
+        "type": "District Hospital",
+        "state": "Punjab",
+        "district": "Ludhiana",
+        "beds": 350,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.8573,
+          30.901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 108,
+        "name": "Samana Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Punjab",
+        "district": "Patiala",
+        "beds": 60,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.19,
+          30.15
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 109,
+        "name": "Sanaur Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Punjab",
+        "district": "Patiala",
+        "beds": 25,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.45,
+          30.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 110,
+        "name": "AIIMS Jodhpur",
+        "type": "AIIMS / Apex Tertiary",
+        "state": "Rajasthan",
+        "district": "Jodhpur",
+        "beds": 960,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0039,
+          26.2483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 111,
+        "name": "Sawai Man Singh (SMS) Hospital & Medical College Jaipur",
+        "type": "Government Medical College Hospital",
+        "state": "Rajasthan",
+        "district": "Jaipur",
+        "beds": 3500,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.8156,
+          26.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 112,
+        "name": "Sardar Patel Medical College & PBM Hospital Bikaner",
+        "type": "Government Medical College Hospital",
+        "state": "Rajasthan",
+        "district": "Bikaner",
+        "beds": 1600,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.3119,
+          28.0229
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 113,
+        "name": "Rabindranath Tagore Medical College (RNTMC) Udaipur",
+        "type": "Government Medical College Hospital",
+        "state": "Rajasthan",
+        "district": "Udaipur",
+        "beds": 1400,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.7125,
+          24.5854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 114,
+        "name": "Govt RDBP Jaipuria Hospital Jaipur",
+        "type": "District Hospital",
+        "state": "Rajasthan",
+        "district": "Jaipur",
+        "beds": 500,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.8078,
+          26.8619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 115,
+        "name": "Amer Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Rajasthan",
+        "district": "Jaipur",
+        "beds": 80,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.8513,
+          26.9855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 116,
+        "name": "Sanganer Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Rajasthan",
+        "district": "Jaipur",
+        "beds": 30,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7667,
+          26.8167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 117,
+        "name": "Sir Thutob Namgyal Memorial (STNM) Multi-Speciality Hospital",
+        "type": "Government Medical College Hospital",
+        "state": "Sikkim",
+        "district": "East Sikkim",
+        "beds": 1000,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.5997,
+          27.3197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 118,
+        "name": "Gyalshing District Hospital",
+        "type": "District Hospital",
+        "state": "Sikkim",
+        "district": "West Sikkim",
+        "beds": 150,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.25,
+          27.2833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 119,
+        "name": "Namchi District Hospital",
+        "type": "District Hospital",
+        "state": "Sikkim",
+        "district": "South Sikkim",
+        "beds": 200,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.35,
+          27.1667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 120,
+        "name": "Singtam Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Sikkim",
+        "district": "East Sikkim",
+        "beds": 60,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.5,
+          27.2333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 121,
+        "name": "Rongli Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Sikkim",
+        "district": "East Sikkim",
+        "beds": 20,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.7,
+          27.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 122,
+        "name": "AIIMS Madurai",
+        "type": "AIIMS / Apex Tertiary",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "beds": 750,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.1198,
+          9.9252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 123,
+        "name": "Rajiv Gandhi Government General Hospital (RGGGH) Chennai",
+        "type": "Government Medical College Hospital",
+        "state": "Tamil Nadu",
+        "district": "Chennai",
+        "beds": 2722,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2792,
+          13.0808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 124,
+        "name": "Madurai Medical College & Govt Rajaji Hospital",
+        "type": "Government Medical College Hospital",
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "beds": 2400,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.1347,
+          9.9328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 125,
+        "name": "Coimbatore Medical College Hospital",
+        "type": "Government Medical College Hospital",
+        "state": "Tamil Nadu",
+        "district": "Coimbatore",
+        "beds": 1500,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9667,
+          11.0028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 126,
+        "name": "Tambaram Government Hospital",
+        "type": "District Hospital",
+        "state": "Tamil Nadu",
+        "district": "Chengalpattu",
+        "beds": 300,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1269,
+          12.9249
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 127,
+        "name": "Poonamallee Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Tamil Nadu",
+        "district": "Tiruvallur",
+        "beds": 80,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0906,
+          13.0489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 128,
+        "name": "Avadi Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Tamil Nadu",
+        "district": "Tiruvallur",
+        "beds": 30,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1006,
+          13.1147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 129,
+        "name": "AIIMS Bibinagar",
+        "type": "AIIMS / Apex Tertiary",
+        "state": "Telangana",
+        "district": "Yadadri Bhuvanagiri",
+        "beds": 750,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7889,
+          17.4722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 130,
+        "name": "Osmania General Hospital Hyderabad",
+        "type": "Government Medical College Hospital",
+        "state": "Telangana",
+        "district": "Hyderabad",
+        "beds": 1168,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4736,
+          17.3753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 131,
+        "name": "Gandhi Hospital & Medical College Secunderabad",
+        "type": "Government Medical College Hospital",
+        "state": "Telangana",
+        "district": "Hyderabad",
+        "beds": 1200,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5033,
+          17.4244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 132,
+        "name": "Warangal Mahatma Gandhi Memorial Hospital",
+        "type": "District Hospital",
+        "state": "Telangana",
+        "district": "Hanamkonda",
+        "beds": 1000,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.5941,
+          17.9784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 133,
+        "name": "Ghatkesar Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Telangana",
+        "district": "Medchal-Malkajgiri",
+        "beds": 60,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.68,
+          17.45
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 134,
+        "name": "Medchal Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Telangana",
+        "district": "Medchal-Malkajgiri",
+        "beds": 30,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.48,
+          17.63
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 135,
+        "name": "Agartala Government Medical College & GBP Hospital",
+        "type": "Government Medical College Hospital",
+        "state": "Tripura",
+        "district": "West Tripura",
+        "beds": 1020,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.2917,
+          23.8569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 136,
+        "name": "Tripura Medical College & Dr. BRAM Teaching Hospital Hapania",
+        "type": "Government Medical College Hospital",
+        "state": "Tripura",
+        "district": "West Tripura",
+        "beds": 650,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.2806,
+          23.7917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 137,
+        "name": "Dharmanagar North Tripura District Hospital",
+        "type": "District Hospital",
+        "state": "Tripura",
+        "district": "North Tripura",
+        "beds": 150,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.17,
+          24.38
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 138,
+        "name": "Bishalgarh Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Tripura",
+        "district": "Sepahijala",
+        "beds": 50,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.3,
+          23.68
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 139,
+        "name": "Mohanpur Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Tripura",
+        "district": "West Tripura",
+        "beds": 25,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.36,
+          23.97
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 140,
+        "name": "King George's Medical University (KGMU) Lucknow",
+        "type": "Apex University Medical Hospital",
+        "state": "Uttar Pradesh",
+        "district": "Lucknow",
+        "beds": 4500,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.9161,
+          26.8683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 141,
+        "name": "Sanjay Gandhi Postgraduate Institute of Medical Sciences (SGPGIMS) Lucknow",
+        "type": "Apex Autonomous Tertiary Institute",
+        "state": "Uttar Pradesh",
+        "district": "Lucknow",
+        "beds": 1600,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.9389,
+          26.7578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 142,
+        "name": "Dr. Ram Manohar Lohia Institute of Medical Sciences (RMLIMS) Lucknow",
+        "type": "Government Medical College Hospital",
+        "state": "Uttar Pradesh",
+        "district": "Lucknow",
+        "beds": 1100,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.9975,
+          26.8622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 143,
+        "name": "AIIMS Gorakhpur",
+        "type": "AIIMS / Apex Tertiary",
+        "state": "Uttar Pradesh",
+        "district": "Gorakhpur",
+        "beds": 960,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.4356,
+          26.7444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 144,
+        "name": "AIIMS Rae Bareli",
+        "type": "AIIMS / Apex Tertiary",
+        "state": "Uttar Pradesh",
+        "district": "Rae Bareli",
+        "beds": 750,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.2519,
+          26.2458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 145,
+        "name": "Institute of Medical Sciences BHU & Sir Sunderlal Hospital Varanasi",
+        "type": "Apex Central University Hospital",
+        "state": "Uttar Pradesh",
+        "district": "Varanasi",
+        "beds": 1500,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9997,
+          25.2758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 146,
+        "name": "G.S.V.M. Medical College & L.L.R. Hospital Kanpur",
+        "type": "Government Medical College Hospital",
+        "state": "Uttar Pradesh",
+        "district": "Kanpur Nagar",
+        "beds": 1800,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3061,
+          26.4817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 147,
+        "name": "S.N. Medical College & Hospital Agra",
+        "type": "Government Medical College Hospital",
+        "state": "Uttar Pradesh",
+        "district": "Agra",
+        "beds": 1050,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0089,
+          27.1822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 148,
+        "name": "Motilal Nehru Medical College & Swaroop Rani Nehru Hospital Prayagraj",
+        "type": "Government Medical College Hospital",
+        "state": "Uttar Pradesh",
+        "district": "Prayagraj",
+        "beds": 1200,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.8544,
+          25.4528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 149,
+        "name": "L.L.R.M. Medical College Meerut",
+        "type": "Government Medical College Hospital",
+        "state": "Uttar Pradesh",
+        "district": "Meerut",
+        "beds": 1050,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7478,
+          28.9839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 150,
+        "name": "B.R.D. Medical College Gorakhpur",
+        "type": "Government Medical College Hospital",
+        "state": "Uttar Pradesh",
+        "district": "Gorakhpur",
+        "beds": 950,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.3853,
+          26.7869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 151,
+        "name": "Maharani Laxmi Bai Medical College Jhansi",
+        "type": "Government Medical College Hospital",
+        "state": "Uttar Pradesh",
+        "district": "Jhansi",
+        "beds": 750,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5583,
+          25.4383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 152,
+        "name": "Government Institute of Medical Sciences (GIMS) Greater Noida",
+        "type": "Government Medical College Hospital",
+        "state": "Uttar Pradesh",
+        "district": "Gautam Buddha Nagar",
+        "beds": 650,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5028,
+          28.4736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 153,
+        "name": "District Hospital Ayodhya (Faizabad)",
+        "type": "District Hospital",
+        "state": "Uttar Pradesh",
+        "district": "Ayodhya",
+        "beds": 350,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.1436,
+          26.7758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 154,
+        "name": "District Male Hospital Bareilly",
+        "type": "District Hospital",
+        "state": "Uttar Pradesh",
+        "district": "Bareilly",
+        "beds": 400,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.4304,
+          28.367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 155,
+        "name": "Balkrampur Hospital Lucknow",
+        "type": "District Hospital",
+        "state": "Uttar Pradesh",
+        "district": "Lucknow",
+        "beds": 756,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.9233,
+          26.8533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 156,
+        "name": "Malihabad Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Uttar Pradesh",
+        "district": "Lucknow",
+        "beds": 60,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.71,
+          26.92
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 157,
+        "name": "BKT (Bakshi Ka Talab) Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Uttar Pradesh",
+        "district": "Lucknow",
+        "beds": 60,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.89,
+          27.01
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 158,
+        "name": "Kakori Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Uttar Pradesh",
+        "district": "Lucknow",
+        "beds": 30,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.79,
+          26.88
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 159,
+        "name": "Mohanlalganj Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Uttar Pradesh",
+        "district": "Lucknow",
+        "beds": 60,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.99,
+          26.68
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 160,
+        "name": "Gosainganj Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Uttar Pradesh",
+        "district": "Lucknow",
+        "beds": 25,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.12,
+          26.77
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 161,
+        "name": "Bilhaur Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Uttar Pradesh",
+        "district": "Kanpur Nagar",
+        "beds": 60,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.06,
+          26.85
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 162,
+        "name": "Fatehpur Sikri Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Uttar Pradesh",
+        "district": "Agra",
+        "beds": 60,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.67,
+          27.09
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 163,
+        "name": "AIIMS Rishikesh",
+        "type": "AIIMS / Apex Tertiary",
+        "state": "Uttarakhand",
+        "district": "Dehradun",
+        "beds": 960,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2883,
+          30.0767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 164,
+        "name": "Government Doon Medical College Hospital Dehradun",
+        "type": "Government Medical College Hospital",
+        "state": "Uttarakhand",
+        "district": "Dehradun",
+        "beds": 800,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0436,
+          30.3256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 165,
+        "name": "Veer Chandra Singh Garhwali GMC Srinagar Garhwal",
+        "type": "Government Medical College Hospital",
+        "state": "Uttarakhand",
+        "district": "Pauri Garhwal",
+        "beds": 500,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7844,
+          30.2217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 166,
+        "name": "Government Medical College Haldwani (Dr. Sushila Tiwari Hospital)",
+        "type": "Government Medical College Hospital",
+        "state": "Uttarakhand",
+        "district": "Nainital",
+        "beds": 850,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.5128,
+          29.2189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 167,
+        "name": "Soban Singh Jeena Government Institute of Medical Science Almora",
+        "type": "Government Medical College Hospital",
+        "state": "Uttarakhand",
+        "district": "Almora",
+        "beds": 400,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.6644,
+          29.6019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 168,
+        "name": "District Hospital Haridwar (Mela Hospital)",
+        "type": "District Hospital",
+        "state": "Uttarakhand",
+        "district": "Haridwar",
+        "beds": 300,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.1642,
+          29.9458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 169,
+        "name": "Pt. B.D. Pandey District Hospital Nainital",
+        "type": "District Hospital",
+        "state": "Uttarakhand",
+        "district": "Nainital",
+        "beds": 200,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.4542,
+          29.3917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 170,
+        "name": "B.D. Pandey District Hospital Pithoragarh",
+        "type": "District Hospital",
+        "state": "Uttarakhand",
+        "district": "Pithoragarh",
+        "beds": 180,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2181,
+          29.5828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 171,
+        "name": "District Hospital Gopeshwar Chamoli",
+        "type": "District Hospital",
+        "state": "Uttarakhand",
+        "district": "Chamoli",
+        "beds": 150,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.3247,
+          30.4072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 172,
+        "name": "District Hospital Uttarkashi",
+        "type": "District Hospital",
+        "state": "Uttarakhand",
+        "district": "Uttarkashi",
+        "beds": 150,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4356,
+          30.7267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 173,
+        "name": "District Hospital Rudraprayag",
+        "type": "District Hospital",
+        "state": "Uttarakhand",
+        "district": "Rudraprayag",
+        "beds": 100,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9819,
+          30.2858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 174,
+        "name": "District Hospital Bageshwar",
+        "type": "District Hospital",
+        "state": "Uttarakhand",
+        "district": "Bageshwar",
+        "beds": 120,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7719,
+          29.8406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 175,
+        "name": "District Hospital Champawat",
+        "type": "District Hospital",
+        "state": "Uttarakhand",
+        "district": "Champawat",
+        "beds": 100,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0911,
+          29.3353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 176,
+        "name": "Rishikesh Sub-District Hospital",
+        "type": "Sub-District Hospital",
+        "state": "Uttarakhand",
+        "district": "Dehradun",
+        "beds": 150,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2947,
+          30.1033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 177,
+        "name": "Vikasnagar Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Uttarakhand",
+        "district": "Dehradun",
+        "beds": 60,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.77,
+          30.49
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 178,
+        "name": "Mussoorie St. Mary's Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Uttarakhand",
+        "district": "Dehradun",
+        "beds": 50,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0644,
+          30.4598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 179,
+        "name": "Roorkee Civil Hospital / CHC",
+        "type": "Community Health Centre (CHC)",
+        "state": "Uttarakhand",
+        "district": "Haridwar",
+        "beds": 100,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.888,
+          29.8543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 180,
+        "name": "Ranikhet Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Uttarakhand",
+        "district": "Almora",
+        "beds": 60,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.42,
+          29.64
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 181,
+        "name": "Joshimath Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Uttarakhand",
+        "district": "Chamoli",
+        "beds": 40,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.56,
+          30.55
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 182,
+        "name": "Doiwala Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Uttarakhand",
+        "district": "Dehradun",
+        "beds": 25,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.12,
+          30.18
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 183,
+        "name": "Sahaspur Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Uttarakhand",
+        "district": "Dehradun",
+        "beds": 25,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.82,
+          30.38
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 184,
+        "name": "AIIMS Kalyani",
+        "type": "AIIMS / Apex Tertiary",
+        "state": "West Bengal",
+        "district": "Nadia",
+        "beds": 960,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.4344,
+          22.975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 185,
+        "name": "Medical College and Hospital Kolkata (Calcutta Medical College)",
+        "type": "Government Medical College Hospital",
+        "state": "West Bengal",
+        "district": "Kolkata",
+        "beds": 2000,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.3619,
+          22.5744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 186,
+        "name": "SSKM Hospital & IPGMER Kolkata",
+        "type": "Apex Autonomous Tertiary Institute",
+        "state": "West Bengal",
+        "district": "Kolkata",
+        "beds": 1850,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.3442,
+          22.5397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 187,
+        "name": "North Bengal Medical College and Hospital Siliguri",
+        "type": "Government Medical College Hospital",
+        "state": "West Bengal",
+        "district": "Darjeeling",
+        "beds": 1000,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.3847,
+          26.7028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 188,
+        "name": "Howrah District Hospital",
+        "type": "District Hospital",
+        "state": "West Bengal",
+        "district": "Howrah",
+        "beds": 600,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.2636,
+          22.5958
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 189,
+        "name": "Barasat Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "West Bengal",
+        "district": "North 24 Parganas",
+        "beds": 80,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.48,
+          22.72
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 190,
+        "name": "Sonarpur Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "West Bengal",
+        "district": "South 24 Parganas",
+        "beds": 30,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.42,
+          22.44
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 191,
+        "name": "G.B. Pant Hospital Port Blair",
+        "type": "Government Medical College Hospital / Apex",
+        "state": "Andaman & Nicobar Islands",
+        "district": "South Andaman",
+        "beds": 500,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7333,
+          11.6667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 192,
+        "name": "Bambooflat Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Andaman & Nicobar Islands",
+        "district": "South Andaman",
+        "beds": 60,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.71,
+          11.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 193,
+        "name": "Car Nicobar BJR District Hospital",
+        "type": "District Hospital",
+        "state": "Andaman & Nicobar Islands",
+        "district": "Nicobar",
+        "beds": 100,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.81,
+          9.15
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 194,
+        "name": "Havelock (Swaraj Dweep) Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Andaman & Nicobar Islands",
+        "district": "South Andaman",
+        "beds": 20,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.98,
+          11.98
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 195,
+        "name": "Postgraduate Institute of Medical Education and Research (PGIMER)",
+        "type": "Apex National Institute of Medical Sciences",
+        "state": "Chandigarh",
+        "district": "Chandigarh",
+        "beds": 2200,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7767,
+          30.7633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 196,
+        "name": "Government Medical College and Hospital (GMCH Sector 32)",
+        "type": "Government Medical College Hospital",
+        "state": "Chandigarh",
+        "district": "Chandigarh",
+        "beds": 950,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7758,
+          30.7092
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 197,
+        "name": "GMSH Sector 16 Multi-Speciality Hospital",
+        "type": "District Hospital",
+        "state": "Chandigarh",
+        "district": "Chandigarh",
+        "beds": 500,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7828,
+          30.7497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 198,
+        "name": "Mani Majra Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Chandigarh",
+        "district": "Chandigarh",
+        "beds": 60,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.84,
+          30.72
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 199,
+        "name": "Sector 22 Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Chandigarh",
+        "district": "Chandigarh",
+        "beds": 25,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.77,
+          30.73
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 200,
+        "name": "Shri Vinoba Bhave Civil Hospital Silvassa",
+        "type": "Government Medical College Hospital",
+        "state": "Dadra and Nagar Haveli and Daman and Diu",
+        "district": "Dadra and Nagar Haveli",
+        "beds": 650,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0083,
+          20.2763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 201,
+        "name": "Government Hospital Daman",
+        "type": "District Hospital",
+        "state": "Dadra and Nagar Haveli and Daman and Diu",
+        "district": "Daman",
+        "beds": 200,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8397,
+          20.4072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 202,
+        "name": "Government Hospital Diu",
+        "type": "District Hospital",
+        "state": "Dadra and Nagar Haveli and Daman and Diu",
+        "district": "Diu",
+        "beds": 100,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.9875,
+          20.7144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 203,
+        "name": "Khanvel Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Dadra and Nagar Haveli and Daman and Diu",
+        "district": "Dadra and Nagar Haveli",
+        "beds": 50,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.07,
+          20.15
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 204,
+        "name": "Dabhel Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Dadra and Nagar Haveli and Daman and Diu",
+        "district": "Daman",
+        "beds": 20,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.86,
+          20.42
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 205,
+        "name": "All India Institute of Medical Sciences (AIIMS New Delhi)",
+        "type": "AIIMS / Apex Tertiary",
+        "state": "Delhi",
+        "district": "New Delhi",
+        "beds": 2478,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.21,
+          28.5672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 206,
+        "name": "Safdarjung Hospital & VMMC",
+        "type": "Central Government Medical College Hospital",
+        "state": "Delhi",
+        "district": "New Delhi",
+        "beds": 2873,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2075,
+          28.57
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 207,
+        "name": "Lok Nayak Jai Prakash (LNJP) Hospital & MAMC",
+        "type": "Government Medical College Hospital",
+        "state": "Delhi",
+        "district": "Central Delhi",
+        "beds": 2050,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2417,
+          28.6367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 208,
+        "name": "Dr. Ram Manohar Lohia (RML) Hospital & ABVIMS",
+        "type": "Central Government Medical College Hospital",
+        "state": "Delhi",
+        "district": "New Delhi",
+        "beds": 1500,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2022,
+          28.6256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 209,
+        "name": "Guru Teg Bahadur (GTB) Hospital & UCMS",
+        "type": "Government Medical College Hospital",
+        "state": "Delhi",
+        "district": "Shahdara",
+        "beds": 1500,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.3117,
+          28.6833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 210,
+        "name": "Alipur Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Delhi",
+        "district": "North Delhi",
+        "beds": 60,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.13,
+          28.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 211,
+        "name": "Najafgarh Primary Health Centre / PHC",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Delhi",
+        "district": "South West Delhi",
+        "beds": 30,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.98,
+          28.61
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 212,
+        "name": "AIIMS Vijaypur (Jammu)",
+        "type": "AIIMS / Apex Tertiary",
+        "state": "Jammu & Kashmir",
+        "district": "Samba",
+        "beds": 750,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.0253,
+          32.5658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 213,
+        "name": "Sher-i-Kashmir Institute of Medical Sciences (SKIMS) Soura Srinagar",
+        "type": "Apex Autonomous Tertiary Institute",
+        "state": "Jammu & Kashmir",
+        "district": "Srinagar",
+        "beds": 1250,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8056,
+          34.1378
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 214,
+        "name": "Government Medical College (GMC) Srinagar & SMHS Hospital",
+        "type": "Government Medical College Hospital",
+        "state": "Jammu & Kashmir",
+        "district": "Srinagar",
+        "beds": 890,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8019,
+          34.0886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 215,
+        "name": "Government Medical College (GMC) Jammu",
+        "type": "Government Medical College Hospital",
+        "state": "Jammu & Kashmir",
+        "district": "Jammu",
+        "beds": 1100,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8622,
+          32.7358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 216,
+        "name": "Anantnag District Hospital",
+        "type": "District Hospital",
+        "state": "Jammu & Kashmir",
+        "district": "Anantnag",
+        "beds": 300,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.1489,
+          33.7311
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 217,
+        "name": "Pahalgam Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Jammu & Kashmir",
+        "district": "Anantnag",
+        "beds": 50,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.31,
+          34.01
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 218,
+        "name": "Ganderbal Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Jammu & Kashmir",
+        "district": "Ganderbal",
+        "beds": 25,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.78,
+          34.22
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 219,
+        "name": "SNM District Hospital Leh",
+        "type": "District Hospital / Tertiary",
+        "state": "Ladakh",
+        "district": "Leh",
+        "beds": 300,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5847,
+          34.1642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 220,
+        "name": "District Hospital Kargil",
+        "type": "District Hospital",
+        "state": "Ladakh",
+        "district": "Kargil",
+        "beds": 200,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.1347,
+          34.5539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 221,
+        "name": "Nubra (Diskit) Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Ladakh",
+        "district": "Leh",
+        "beds": 50,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5667,
+          34.5667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 222,
+        "name": "Drass Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Ladakh",
+        "district": "Kargil",
+        "beds": 40,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.75,
+          34.43
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 223,
+        "name": "Nyoma Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Ladakh",
+        "district": "Leh",
+        "beds": 20,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.65,
+          33.19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 224,
+        "name": "Indira Gandhi Hospital Kavaratti",
+        "type": "Apex Island Hospital / District Hospital",
+        "state": "Lakshadweep",
+        "district": "Lakshadweep District",
+        "beds": 100,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.642,
+          10.5669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 225,
+        "name": "Agatti Island Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Lakshadweep",
+        "district": "Lakshadweep District",
+        "beds": 50,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.1947,
+          10.8533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 226,
+        "name": "Minicoy Island Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Lakshadweep",
+        "district": "Lakshadweep District",
+        "beds": 50,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0489,
+          8.2706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 227,
+        "name": "Amini Island Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Lakshadweep",
+        "district": "Lakshadweep District",
+        "beds": 40,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7289,
+          11.1239
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 228,
+        "name": "Andrott Island Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Lakshadweep",
+        "district": "Lakshadweep District",
+        "beds": 40,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.68,
+          10.82
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 229,
+        "name": "Kalpeni Island Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Lakshadweep",
+        "district": "Lakshadweep District",
+        "beds": 25,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.63,
+          10.08
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 230,
+        "name": "Kadmat Island Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Lakshadweep",
+        "district": "Lakshadweep District",
+        "beds": 25,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.78,
+          11.23
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 231,
+        "name": "Kiltan Island Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Lakshadweep",
+        "district": "Lakshadweep District",
+        "beds": 20,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0,
+          11.48
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 232,
+        "name": "Chetlat Island Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Lakshadweep",
+        "district": "Lakshadweep District",
+        "beds": 15,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.71,
+          11.69
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 233,
+        "name": "Bitra Island Health Sub-Centre / PHC",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Lakshadweep",
+        "district": "Lakshadweep District",
+        "beds": 10,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.18,
+          11.55
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 234,
+        "name": "JIPMER Puducherry (Jawaharlal Institute)",
+        "type": "Apex Autonomous Tertiary Institute",
+        "state": "Puducherry",
+        "district": "Puducherry",
+        "beds": 2134,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8008,
+          11.9567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 235,
+        "name": "Indira Gandhi Medical College & Research Institute (IGMC&RI)",
+        "type": "Government Medical College Hospital",
+        "state": "Puducherry",
+        "district": "Puducherry",
+        "beds": 750,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7906,
+          11.9619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 236,
+        "name": "General Hospital Karaikal",
+        "type": "District Hospital",
+        "state": "Puducherry",
+        "district": "Karaikal",
+        "beds": 350,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.838,
+          10.9254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 237,
+        "name": "Government Hospital Mahe",
+        "type": "District Hospital",
+        "state": "Puducherry",
+        "district": "Mahe",
+        "beds": 150,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.53,
+          11.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 238,
+        "name": "Government Hospital Yanam",
+        "type": "District Hospital",
+        "state": "Puducherry",
+        "district": "Yanam",
+        "beds": 100,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.21,
+          16.73
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 239,
+        "name": "Villianur Community Health Centre",
+        "type": "Community Health Centre (CHC)",
+        "state": "Puducherry",
+        "district": "Puducherry",
+        "beds": 60,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7667,
+          11.9167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 240,
+        "name": "Bahour Primary Health Centre",
+        "type": "Primary Health Centre (PHC)",
+        "state": "Puducherry",
+        "district": "Puducherry",
+        "beds": 30,
+        "authority": "MoHFW / NHM / State Health Department",
+        "status": "Operational Government Facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.75,
+          11.8
+        ]
+      }
+    }
+  ]
+}
