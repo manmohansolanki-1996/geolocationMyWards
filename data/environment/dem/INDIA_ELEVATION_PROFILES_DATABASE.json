@@ -1,0 +1,132 @@
+[
+  {
+    "feature": "Kangchenjunga (Highest Peak in India - 8,586m)",
+    "region": "Eastern Himalayas",
+    "state": "Sikkim",
+    "district": "North Sikkim",
+    "elevation_m": 8586,
+    "zone": "Glacial / Alpine Permafrost",
+    "lat": 27.7025,
+    "lng": 88.1475
+  },
+  {
+    "feature": "Nanda Devi (Second Highest Peak in India - 7,816m)",
+    "region": "Garhwal Himalayas",
+    "state": "Uttarakhand",
+    "district": "Chamoli",
+    "elevation_m": 7816,
+    "zone": "Glacial Alpine Sanctuary",
+    "lat": 30.3758,
+    "lng": 79.9703
+  },
+  {
+    "feature": "Kamet Peak (7,756m)",
+    "region": "Zaskar Range",
+    "state": "Uttarakhand",
+    "district": "Chamoli",
+    "elevation_m": 7756,
+    "zone": "High Alpine Glacier",
+    "lat": 30.9317,
+    "lng": 79.6706
+  },
+  {
+    "feature": "Kedarnath Peak (6,940m)",
+    "region": "Gangotri Group",
+    "state": "Uttarakhand",
+    "district": "Rudraprayag / Uttarkashi",
+    "elevation_m": 6940,
+    "zone": "Snow & Ice Shield",
+    "lat": 30.796,
+    "lng": 79.033
+  },
+  {
+    "feature": "Anamudi (Highest Peak in South India - 2,695m)",
+    "region": "Western Ghats (Anaimalai Hills)",
+    "state": "Kerala",
+    "district": "Idukki",
+    "elevation_m": 2695,
+    "zone": "Montane Shola Grassland",
+    "lat": 10.17,
+    "lng": 77.06
+  },
+  {
+    "feature": "Doddabetta Peak (2,637m)",
+    "region": "Nilgiri Mountains",
+    "state": "Tamil Nadu",
+    "district": "Nilgiris (Ooty)",
+    "elevation_m": 2637,
+    "zone": "Subtropical Montane Shola",
+    "lat": 11.4011,
+    "lng": 76.7364
+  },
+  {
+    "feature": "Kalsubai Peak (Highest in Maharashtra - 1,646m)",
+    "region": "Sahyadri Western Ghats",
+    "state": "Maharashtra",
+    "district": "Ahmednagar",
+    "elevation_m": 1646,
+    "zone": "Deciduous Deccan Scarp",
+    "lat": 19.6,
+    "lng": 73.71
+  },
+  {
+    "feature": "Guru Shikhar (Highest in Aravalli Range - 1,722m)",
+    "region": "Aravalli Range",
+    "state": "Rajasthan",
+    "district": "Sirohi (Mount Abu)",
+    "elevation_m": 1722,
+    "zone": "Semi-Arid Montane Forest",
+    "lat": 24.65,
+    "lng": 72.78
+  },
+  {
+    "feature": "Dhupgarh (Highest in Satpura Range - 1,352m)",
+    "region": "Satpura Range (Pachmarhi)",
+    "state": "Madhya Pradesh",
+    "district": "Narmadapuram",
+    "elevation_m": 1352,
+    "zone": "Central Sal & Teak Forest",
+    "lat": 22.45,
+    "lng": 78.37
+  },
+  {
+    "feature": "Deomali Peak (Highest in Odisha - 1,672m)",
+    "region": "Eastern Ghats",
+    "state": "Odisha",
+    "district": "Koraput",
+    "elevation_m": 1672,
+    "zone": "Tropical Moist Deciduous",
+    "lat": 18.7,
+    "lng": 83.0
+  },
+  {
+    "feature": "Indo-Gangetic Doab Plateau (210m)",
+    "region": "Indo-Gangetic Alluvial Plain",
+    "state": "Uttar Pradesh",
+    "district": "Kanpur / Aligarh",
+    "elevation_m": 210,
+    "zone": "Intensive Fertile Cropland",
+    "lat": 27.0,
+    "lng": 79.5
+  },
+  {
+    "feature": "Thar Desert Dune Crest (Sam Dunes - 145m)",
+    "region": "Great Indian Desert (Thar)",
+    "state": "Rajasthan",
+    "district": "Jaisalmer",
+    "elevation_m": 145,
+    "zone": "Hyper-Arid Sand Dunes",
+    "lat": 26.83,
+    "lng": 70.5
+  },
+  {
+    "feature": "Kuttanad (Lowest Elevation in India: -2.2m below Sea Level)",
+    "region": "Rice Bowl of Kerala",
+    "state": "Kerala",
+    "district": "Alappuzha",
+    "elevation_m": -2,
+    "zone": "Below Sea-Level Farming (Farming under Sea Level)",
+    "lat": 9.35,
+    "lng": 76.4
+  }
+]

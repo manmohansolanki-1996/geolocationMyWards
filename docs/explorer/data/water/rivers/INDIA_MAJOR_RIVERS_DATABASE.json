@@ -1,0 +1,192 @@
+[
+  {
+    "river_name": "Ganga River (National River of India)",
+    "origin": "Gangotri Glacier (Bhagirathi), Uttarkashi, Uttarakhand",
+    "length_km": 2525,
+    "drainage_sqkm": 861404,
+    "basin_states": "Uttarakhand, Uttar Pradesh, Bihar, West Bengal",
+    "key_confluences": "Devprayag, Prayagraj (Triveni Sangam), Varanasi, Farakka",
+    "lat": 25.3176,
+    "lng": 83.0062
+  },
+  {
+    "river_name": "Yamuna River",
+    "origin": "Yamunotri Glacier, Uttarkashi, Uttarakhand",
+    "length_km": 1376,
+    "drainage_sqkm": 366223,
+    "basin_states": "Uttarakhand, Himachal Pradesh, Haryana, Delhi, Uttar Pradesh",
+    "key_confluences": "Paonta Sahib, Mathura, Agra, Confluence with Ganga at Prayagraj",
+    "lat": 27.1751,
+    "lng": 78.0421
+  },
+  {
+    "river_name": "Brahmaputra River (Tsangpo / Siang / Jamuna)",
+    "origin": "Angsi Glacier (Tibet), enters India at Gelling, Arunachal Pradesh",
+    "length_km": 2880,
+    "drainage_sqkm": 580000,
+    "basin_states": "Arunachal Pradesh, Assam, West Bengal",
+    "key_confluences": "Dibrugarh, Majuli Island, Guwahati, Dhubri",
+    "lat": 26.185,
+    "lng": 91.75
+  },
+  {
+    "river_name": "Godavari River (Dakshin Ganga)",
+    "origin": "Trimbakeshwar, Nashik, Maharashtra",
+    "length_km": 1465,
+    "drainage_sqkm": 312812,
+    "basin_states": "Maharashtra, Telangana, Andhra Pradesh, Chhattisgarh, Odisha",
+    "key_confluences": "Nashik, Nanded, Basar, Rajahmundry",
+    "lat": 17.0,
+    "lng": 81.8
+  },
+  {
+    "river_name": "Krishna River",
+    "origin": "Mahabaleshwar, Western Ghats, Maharashtra",
+    "length_km": 1400,
+    "drainage_sqkm": 258948,
+    "basin_states": "Maharashtra, Karnataka, Telangana, Andhra Pradesh",
+    "key_confluences": "Sangli, Almatti, Srisailam, Vijayawada Prakasham Barrage",
+    "lat": 16.5193,
+    "lng": 80.6305
+  },
+  {
+    "river_name": "Narmada River (Reva)",
+    "origin": "Amarkantak Plateau, Anuppur, Madhya Pradesh",
+    "length_km": 1312,
+    "drainage_sqkm": 98796,
+    "basin_states": "Madhya Pradesh, Maharashtra, Gujarat",
+    "key_confluences": "Dhuandhar Falls (Jabalpur), Omkareshwar, Sardar Sarovar, Bharuch",
+    "lat": 21.7,
+    "lng": 73.0
+  },
+  {
+    "river_name": "Tapi River (Tapti)",
+    "origin": "Multai, Betul, Madhya Pradesh",
+    "length_km": 724,
+    "drainage_sqkm": 65145,
+    "basin_states": "Madhya Pradesh, Maharashtra, Gujarat",
+    "key_confluences": "Burhanpur, Bhusawal, Ukai, Surat (Gulf of Khambhat)",
+    "lat": 21.1702,
+    "lng": 72.8311
+  },
+  {
+    "river_name": "Mahanadi River",
+    "origin": "Sihawa, Dhamtari, Chhattisgarh",
+    "length_km": 851,
+    "drainage_sqkm": 141600,
+    "basin_states": "Chhattisgarh, Odisha",
+    "key_confluences": "Gangrel, Sambalpur (Hirakud), Cuttack Delta",
+    "lat": 20.4625,
+    "lng": 85.883
+  },
+  {
+    "river_name": "Cauvery River (Kaveri)",
+    "origin": "Talakaveri, Kodagu (Coorg), Karnataka",
+    "length_km": 805,
+    "drainage_sqkm": 81155,
+    "basin_states": "Karnataka, Tamil Nadu, Kerala, Puducherry",
+    "key_confluences": "Shivanasamudra Falls, Hogenakkal, Mettur, Tiruchirappalli, Poompuhar",
+    "lat": 10.7905,
+    "lng": 78.7047
+  },
+  {
+    "river_name": "Sutlej River (Satluj)",
+    "origin": "Lake Rakshastal (Tibet), enters India at Shipki La, Kinnaur, HP",
+    "length_km": 1450,
+    "drainage_sqkm": 395000,
+    "basin_states": "Himachal Pradesh, Punjab",
+    "key_confluences": "Nathpa Jhakri, Bhakra Dam, Ropar, Harike Wetland (Confluence with Beas)",
+    "lat": 31.17,
+    "lng": 74.95
+  },
+  {
+    "river_name": "Chambal River",
+    "origin": "Janapav, near Mhow (Indore), Madhya Pradesh",
+    "length_km": 1024,
+    "drainage_sqkm": 143219,
+    "basin_states": "Madhya Pradesh, Rajasthan, Uttar Pradesh",
+    "key_confluences": "Gandhi Sagar, Kota Barrage, National Chambal Sanctuary, Confluence with Yamuna at Etawah",
+    "lat": 26.49,
+    "lng": 79.25
+  },
+  {
+    "river_name": "Betwa River (Vetravati)",
+    "origin": "Barkhera, Raisen, Madhya Pradesh",
+    "length_km": 590,
+    "drainage_sqkm": 46580,
+    "basin_states": "Madhya Pradesh, Uttar Pradesh",
+    "key_confluences": "Bhojpur, Vidisha, Orchha, Matatila Dam, Confluence with Yamuna at Hamirpur",
+    "lat": 25.95,
+    "lng": 80.15
+  },
+  {
+    "river_name": "Gomti River",
+    "origin": "Gomat Taal (Fulhar Jheel), Madhotanda, Pilibhit, Uttar Pradesh",
+    "length_km": 960,
+    "drainage_sqkm": 30437,
+    "basin_states": "Uttar Pradesh",
+    "key_confluences": "Mohammadi, Lakhimpur, Lucknow Riverfront, Sultanpur, Jaunpur, Confluence with Ganga at Saidpur (Ghazipur)",
+    "lat": 26.85,
+    "lng": 80.95
+  },
+  {
+    "river_name": "Ghaghara River (Karnali / Saryu)",
+    "origin": "Mapchachungo Glacier (Tibet), enters India through Nepal",
+    "length_km": 1080,
+    "drainage_sqkm": 127950,
+    "basin_states": "Uttar Pradesh, Bihar",
+    "key_confluences": "Katarniaghat, Ayodhya (Saryu Ghats), Barabanki, Chhapra (Confluence with Ganga)",
+    "lat": 26.79,
+    "lng": 82.2
+  },
+  {
+    "river_name": "Son River",
+    "origin": "Amarkantak, Anuppur, Madhya Pradesh",
+    "length_km": 784,
+    "drainage_sqkm": 71259,
+    "basin_states": "Madhya Pradesh, Uttar Pradesh, Jharkhand, Bihar",
+    "key_confluences": "Bansagar Dam, Chopan, Dehri on Sone, Confluence with Ganga near Patna",
+    "lat": 25.55,
+    "lng": 84.8
+  },
+  {
+    "river_name": "Teesta River",
+    "origin": "Pahunri Glacier (Tso Lhamo Lake), North Sikkim",
+    "length_km": 414,
+    "drainage_sqkm": 12540,
+    "basin_states": "Sikkim, West Bengal",
+    "key_confluences": "Singtam, Rangpo, Kalimpong, Jalpaiguri, Joins Brahmaputra in Bangladesh",
+    "lat": 26.52,
+    "lng": 88.72
+  },
+  {
+    "river_name": "Damodar River (Sorrow of Bengal, now Tamed by DVC)",
+    "origin": "Chota Nagpur Plateau, Palamu, Jharkhand",
+    "length_km": 592,
+    "drainage_sqkm": 25820,
+    "basin_states": "Jharkhand, West Bengal",
+    "key_confluences": "Bokaro, Panchet, Durgapur Barrage, Joins Hooghly River",
+    "lat": 23.48,
+    "lng": 87.31
+  },
+  {
+    "river_name": "Sabarmati River",
+    "origin": "Aravalli Range, Udaipur, Rajasthan",
+    "length_km": 371,
+    "drainage_sqkm": 21674,
+    "basin_states": "Rajasthan, Gujarat",
+    "key_confluences": "Dharoi Dam, Gandhinagar, Sabarmati Riverfront (Ahmedabad), Gulf of Khambhat",
+    "lat": 23.03,
+    "lng": 72.58
+  },
+  {
+    "river_name": "Periyar River (Lifeline of Kerala)",
+    "origin": "Sivagiri Hills, Sundaramala, Western Ghats, Tamil Nadu border",
+    "length_km": 244,
+    "drainage_sqkm": 5398,
+    "basin_states": "Kerala",
+    "key_confluences": "Periyar Tiger Reserve, Idukki Arch Dam, Aluva, Arabian Sea",
+    "lat": 10.11,
+    "lng": 76.35
+  }
+]

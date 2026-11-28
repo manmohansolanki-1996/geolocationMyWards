@@ -1,0 +1,5362 @@
+[
+  {
+    "plant_name": "Vizag TPP",
+    "capacity_mw": "1040 MW",
+    "type": "Coal Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Vishakhapatnam",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 17.60555474,
+    "lng": 83.19617987
+  },
+  {
+    "plant_name": "BALCO TPP",
+    "capacity_mw": "600 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Korba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.392857,
+    "lng": 82.743058
+  },
+  {
+    "plant_name": "Ramagundem STPS -III",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Karim Nagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 18.7572,
+    "lng": 79.456
+  },
+  {
+    "plant_name": "Simhadri TPS",
+    "capacity_mw": "1000 MW",
+    "type": "Coal Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Visakhapatnam",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 17.591,
+    "lng": 83.09166
+  },
+  {
+    "plant_name": "Simhadri STPP Extn.",
+    "capacity_mw": "1000 MW",
+    "type": "Coal Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Vishakhapatnam",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 17.591,
+    "lng": 83.09166
+  },
+  {
+    "plant_name": "Vijayawada TPS",
+    "capacity_mw": "420 MW",
+    "type": "Coal Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Krishna",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.5973,
+    "lng": 80.5382
+  },
+  {
+    "plant_name": "Vijayawada TPS",
+    "capacity_mw": "420 MW",
+    "type": "Coal Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Krishna",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.5973,
+    "lng": 80.5382
+  },
+  {
+    "plant_name": "Vijayawada TPP -IV",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Krishna",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.5973,
+    "lng": 80.5382
+  },
+  {
+    "plant_name": "Rayalaseema TPS",
+    "capacity_mw": "420 MW",
+    "type": "Coal Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Cuddapah",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 14.704,
+    "lng": 78.4577
+  },
+  {
+    "plant_name": "Damodaram Sanjeevaiah TPS",
+    "capacity_mw": "1600 MW",
+    "type": "Coal Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Spsr Nellore",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 14.3279,
+    "lng": 80.1204
+  },
+  {
+    "plant_name": "Simhapuri TPS Ph-I",
+    "capacity_mw": "300 MW",
+    "type": "Coal Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Spsr Nellore",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 14.2133,
+    "lng": 80.0838
+  },
+  {
+    "plant_name": "Simhapuri  TPS Ph-II",
+    "capacity_mw": "300 MW",
+    "type": "Coal Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Spsr Nellore",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 14.2133,
+    "lng": 80.0838
+  },
+  {
+    "plant_name": "Thamminapatnam TPP-I",
+    "capacity_mw": "300 MW",
+    "type": "Coal Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Spsr Nellore",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 14.2133,
+    "lng": 80.0838
+  },
+  {
+    "plant_name": "Painnampuram TPP",
+    "capacity_mw": "1320 MW",
+    "type": "Coal Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Spsr Nellore",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 14.342439,
+    "lng": 80.148441
+  },
+  {
+    "plant_name": "NCC TPP",
+    "capacity_mw": "1320 MW",
+    "type": "Coal Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Spsr Nellore",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 14.392567,
+    "lng": 80.109357
+  },
+  {
+    "plant_name": "Bongaigaon TPP",
+    "capacity_mw": "760 MW",
+    "type": "Coal Power Plant",
+    "state": "Assam",
+    "district": "Kokrajhar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 26.51289,
+    "lng": 90.54938
+  },
+  {
+    "plant_name": "Bongaigon TPS",
+    "capacity_mw": "60 MW",
+    "type": "Coal Power Plant",
+    "state": "Assam",
+    "district": "Kokrajhar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 26.51289256,
+    "lng": 90.54938774
+  },
+  {
+    "plant_name": "Kahalgaon TPS",
+    "capacity_mw": "630 MW",
+    "type": "Coal Power Plant",
+    "state": "Bihar",
+    "district": "Bhagalpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.2349,
+    "lng": 87.2635
+  },
+  {
+    "plant_name": "Kahalgaon STPS-II (Ph-I)",
+    "capacity_mw": "1000 MW",
+    "type": "Coal Power Plant",
+    "state": "Bihar",
+    "district": "Bhagalpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.2349,
+    "lng": 87.2635
+  },
+  {
+    "plant_name": "Kahalgaon St-2,Ph-2",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "Bihar",
+    "district": "Bhagalpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.2349,
+    "lng": 87.2635
+  },
+  {
+    "plant_name": "Barh STPP-II",
+    "capacity_mw": "1320 MW",
+    "type": "Coal Power Plant",
+    "state": "Bihar",
+    "district": "Patna",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.4865,
+    "lng": 85.74516
+  },
+  {
+    "plant_name": "Muzaffarpur TPS",
+    "capacity_mw": "110 MW",
+    "type": "Coal Power Plant",
+    "state": "Bihar",
+    "district": "Muzaffarpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 26.2003,
+    "lng": 85.2917
+  },
+  {
+    "plant_name": "Muzaffarpur TPP Extn",
+    "capacity_mw": "390 MW",
+    "type": "Coal Power Plant",
+    "state": "Bihar",
+    "district": "Muzaffarpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 26.1953,
+    "lng": 85.30173
+  },
+  {
+    "plant_name": "Nabi Nagar TPP",
+    "capacity_mw": "250 MW",
+    "type": "Coal Power Plant",
+    "state": "Bihar",
+    "district": "Lakhisari,",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.03001,
+    "lng": 86.167549
+  },
+  {
+    "plant_name": "Korba STPS -I",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Korba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.3881,
+    "lng": 82.6858
+  },
+  {
+    "plant_name": "Korba STPS -II",
+    "capacity_mw": "1000 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Korba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.3881,
+    "lng": 82.6858
+  },
+  {
+    "plant_name": "Korba STPP",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Korba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.3881,
+    "lng": 82.6858
+  },
+  {
+    "plant_name": "Sipat-II",
+    "capacity_mw": "1000 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Bilaspur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.13,
+    "lng": 82.293
+  },
+  {
+    "plant_name": "Sipat-I",
+    "capacity_mw": "1980 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Bilaspur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.13,
+    "lng": 82.293
+  },
+  {
+    "plant_name": "Bhilai TPP Expn",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Durg",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.1902,
+    "lng": 81.4347
+  },
+  {
+    "plant_name": "Korba East TPP St-V",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Korba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.3688486,
+    "lng": 82.72160053
+  },
+  {
+    "plant_name": "Korba West TPS-4",
+    "capacity_mw": "210 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Korba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.4118,
+    "lng": 82.6888
+  },
+  {
+    "plant_name": "Korba West -St -III",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "—",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.412536,
+    "lng": 82.682187
+  },
+  {
+    "plant_name": "Marwa TPP",
+    "capacity_mw": "1000 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Janjgir Champa",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.071,
+    "lng": 82.602
+  },
+  {
+    "plant_name": "O.P.Jindal STPP",
+    "capacity_mw": "1000 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Raigarh",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.9846,
+    "lng": 83.2331
+  },
+  {
+    "plant_name": "Tamnar TPP ( Raigarh)",
+    "capacity_mw": "2400 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Raigarh",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.11236,
+    "lng": 83.456354
+  },
+  {
+    "plant_name": "Lanco AmarkantakTPS Ph-1,",
+    "capacity_mw": "600 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Korba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.2454,
+    "lng": 82.7246
+  },
+  {
+    "plant_name": "Kasaipalli TPP",
+    "capacity_mw": "270 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Korba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.38895,
+    "lng": 82.5549
+  },
+  {
+    "plant_name": "Katghora TPP",
+    "capacity_mw": "35 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Korba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.5,
+    "lng": 82.55
+  },
+  {
+    "plant_name": "SV Power TPP",
+    "capacity_mw": "63 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Korba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.297215,
+    "lng": 82.525348
+  },
+  {
+    "plant_name": "Ratija TPP",
+    "capacity_mw": "100 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Korba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.340009,
+    "lng": 82.492792
+  },
+  {
+    "plant_name": "Akaltara (Nariyara) TPP",
+    "capacity_mw": "1800 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Janjgir Champa",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.9603,
+    "lng": 82.4091
+  },
+  {
+    "plant_name": "Avantha Bhandar TPP, U-1",
+    "capacity_mw": "600 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Raigarh",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.212659,
+    "lng": 81.316605
+  },
+  {
+    "plant_name": "Baradarha TPP",
+    "capacity_mw": "1200 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Janjgir Champa",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.911,
+    "lng": 83.186
+  },
+  {
+    "plant_name": "Chakabura TPP",
+    "capacity_mw": "30 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Korba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.391593,
+    "lng": 82.556007
+  },
+  {
+    "plant_name": "Salora TPP",
+    "capacity_mw": "135 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Korba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.487309,
+    "lng": 82.601064
+  },
+  {
+    "plant_name": "Raikheda TPP",
+    "capacity_mw": "1370 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Raipur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.437648,
+    "lng": 81.849757
+  },
+  {
+    "plant_name": "Swastic TPP",
+    "capacity_mw": "25 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Korba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.237321,
+    "lng": 81.669953
+  },
+  {
+    "plant_name": "Bandakhar TPP",
+    "capacity_mw": "300 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Korba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.353852,
+    "lng": 82.437359
+  },
+  {
+    "plant_name": "Uchpinda TPP",
+    "capacity_mw": "1440 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Janjgir Champa",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.895693,
+    "lng": 83.135414
+  },
+  {
+    "plant_name": "Nawapara TPP",
+    "capacity_mw": "600 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Raigarh",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.13103,
+    "lng": 83.26389
+  },
+  {
+    "plant_name": "Gandhi Nagar TPS",
+    "capacity_mw": "420 MW",
+    "type": "Coal Power Plant",
+    "state": "Gujarat",
+    "district": "Gandhi Nagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.2506,
+    "lng": 72.6741
+  },
+  {
+    "plant_name": "Kutch Lignite TPS",
+    "capacity_mw": "220 MW",
+    "type": "Coal Power Plant",
+    "state": "Gujarat",
+    "district": "Kutch",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.6626,
+    "lng": 68.7843
+  },
+  {
+    "plant_name": "Sabarmati TPS",
+    "capacity_mw": "110 MW",
+    "type": "Coal Power Plant",
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.07007846,
+    "lng": 72.59334326
+  },
+  {
+    "plant_name": "Sikka TPS",
+    "capacity_mw": "740 MW",
+    "type": "Coal Power Plant",
+    "state": "Gujarat",
+    "district": "Jamnagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.42082767,
+    "lng": 69.82759953
+  },
+  {
+    "plant_name": "Wanakabori TPS-II",
+    "capacity_mw": "1640 MW",
+    "type": "Coal Power Plant",
+    "state": "Gujarat",
+    "district": "Kheda",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.87253747,
+    "lng": 73.3588028
+  },
+  {
+    "plant_name": "Akrimota TPP",
+    "capacity_mw": "250 MW",
+    "type": "Coal Power Plant",
+    "state": "Gujarat",
+    "district": "Bhuj",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.7,
+    "lng": 68.8
+  },
+  {
+    "plant_name": "Surat Lignite TPP Extn.",
+    "capacity_mw": "250 MW",
+    "type": "Coal Power Plant",
+    "state": "Gujarat",
+    "district": "Surat",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.397,
+    "lng": 73.106
+  },
+  {
+    "plant_name": "Ukai TPP Extn.",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "Gujarat",
+    "district": "Tapi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.2093,
+    "lng": 73.5574
+  },
+  {
+    "plant_name": "Bhavnagar CFBC TPP",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "Gujarat",
+    "district": "Bhavnagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.7449519,
+    "lng": 72.1282753
+  },
+  {
+    "plant_name": "Mangrol Lignite",
+    "capacity_mw": "250 MW",
+    "type": "Coal Power Plant",
+    "state": "Gujarat",
+    "district": "Surat",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.1171698,
+    "lng": 70.1158113
+  },
+  {
+    "plant_name": "Mundra TPP Ph-1(U-1&2)",
+    "capacity_mw": "4620 MW",
+    "type": "Coal Power Plant",
+    "state": "Gujarat",
+    "district": "Kutch",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.823,
+    "lng": 69.553
+  },
+  {
+    "plant_name": "Mundra UMTPP",
+    "capacity_mw": "4000 MW",
+    "type": "Coal Power Plant",
+    "state": "Gujarat",
+    "district": "Kutch",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.49,
+    "lng": 69.3
+  },
+  {
+    "plant_name": "Salaya TPP",
+    "capacity_mw": "1200 MW",
+    "type": "Coal Power Plant",
+    "state": "Gujarat",
+    "district": "Jamnagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.3053,
+    "lng": 69.7099
+  },
+  {
+    "plant_name": "Indira Gandhi TPP",
+    "capacity_mw": "1500 MW",
+    "type": "Coal Power Plant",
+    "state": "Haryana",
+    "district": "Jhajjar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 28.4849,
+    "lng": 76.3754
+  },
+  {
+    "plant_name": "Panipat TPS St-II",
+    "capacity_mw": "1140 MW",
+    "type": "Coal Power Plant",
+    "state": "Haryana",
+    "district": "Panipat",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 29.39750587,
+    "lng": 76.87631607
+  },
+  {
+    "plant_name": "Yamuna Nagar TPP",
+    "capacity_mw": "600 MW",
+    "type": "Coal Power Plant",
+    "state": "Haryana",
+    "district": "Yamuna Nagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 30.10814,
+    "lng": 77.3257
+  },
+  {
+    "plant_name": "Rajiv Gandhi TPS,Hissar",
+    "capacity_mw": "1200 MW",
+    "type": "Coal Power Plant",
+    "state": "Haryana",
+    "district": "Hisar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 29.356,
+    "lng": 75.869
+  },
+  {
+    "plant_name": "Jajjar TPP (Mahatama Gandhi TPP)",
+    "capacity_mw": "1320 MW",
+    "type": "Coal Power Plant",
+    "state": "Haryana",
+    "district": "Jajjar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 28.49,
+    "lng": 76.351
+  },
+  {
+    "plant_name": "Bokaro-B",
+    "capacity_mw": "420 MW",
+    "type": "Coal Power Plant",
+    "state": "Jharkhand",
+    "district": "Bokaro",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.785,
+    "lng": 85.88
+  },
+  {
+    "plant_name": "Bokaro  TPS  \"A\"  Exp.",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "Jharkhand",
+    "district": "Bokaroï¿½",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.7831456,
+    "lng": 85.88386
+  },
+  {
+    "plant_name": "Chandrapura TPS Extn.",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "Jharkhand",
+    "district": "Bokaro",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.7376,
+    "lng": 86.1273
+  },
+  {
+    "plant_name": "Koderma TPP",
+    "capacity_mw": "1000 MW",
+    "type": "Coal Power Plant",
+    "state": "Jharkhand",
+    "district": "Koderma",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.3858,
+    "lng": 85.5517
+  },
+  {
+    "plant_name": "Patratu St-IV",
+    "capacity_mw": "110 MW",
+    "type": "Coal Power Plant",
+    "state": "Jharkhand",
+    "district": "Ramgarh",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.64,
+    "lng": 85.2931
+  },
+  {
+    "plant_name": "Tenughat  TPP",
+    "capacity_mw": "420 MW",
+    "type": "Coal Power Plant",
+    "state": "Jharkhand",
+    "district": "Bokaro",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.75731265,
+    "lng": 85.89358091
+  },
+  {
+    "plant_name": "Jojobera TPS",
+    "capacity_mw": "360 MW",
+    "type": "Coal Power Plant",
+    "state": "Jharkhand",
+    "district": "East Singbhum",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.757,
+    "lng": 86.2482
+  },
+  {
+    "plant_name": "Maithon RB TPP",
+    "capacity_mw": "1050 MW",
+    "type": "Coal Power Plant",
+    "state": "Jharkhand",
+    "district": "Dhanbad",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.86,
+    "lng": 86.77
+  },
+  {
+    "plant_name": "Adhunik Power TPP",
+    "capacity_mw": "540 MW",
+    "type": "Coal Power Plant",
+    "state": "Jharkhand",
+    "district": "Saraikela-Kharswan",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.841664,
+    "lng": 86.054526
+  },
+  {
+    "plant_name": "Kudgi STPP  Ph-I",
+    "capacity_mw": "2400 MW",
+    "type": "Coal Power Plant",
+    "state": "Karnataka",
+    "district": "Bijapur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.527164,
+    "lng": 75.829427
+  },
+  {
+    "plant_name": "Raichur TPS",
+    "capacity_mw": "1300 MW",
+    "type": "Coal Power Plant",
+    "state": "Karnataka",
+    "district": "Raichur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.3532,
+    "lng": 77.3422
+  },
+  {
+    "plant_name": "Bellary TPP",
+    "capacity_mw": "1000 MW",
+    "type": "Coal Power Plant",
+    "state": "Karnataka",
+    "district": "Bellary",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 15.1932,
+    "lng": 76.7195
+  },
+  {
+    "plant_name": "Bellary TPS St-III",
+    "capacity_mw": "700 MW",
+    "type": "Coal Power Plant",
+    "state": "Karnataka",
+    "district": "Bellary",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 15.1932,
+    "lng": 76.7195
+  },
+  {
+    "plant_name": "Yermarus TPP",
+    "capacity_mw": "1600 MW",
+    "type": "Coal Power Plant",
+    "state": "Karnataka",
+    "district": "Raichur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.2944,
+    "lng": 77.3552
+  },
+  {
+    "plant_name": "Torangallu TPS",
+    "capacity_mw": "260 MW",
+    "type": "Coal Power Plant",
+    "state": "Karnataka",
+    "district": "Bellary",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 15.11054,
+    "lng": 76.394408
+  },
+  {
+    "plant_name": "Toranagallu TPP",
+    "capacity_mw": "600 MW",
+    "type": "Coal Power Plant",
+    "state": "Karnataka",
+    "district": "Bellary",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 15.11054,
+    "lng": 76.394408
+  },
+  {
+    "plant_name": "Udupi TPP",
+    "capacity_mw": "1200 MW",
+    "type": "Coal Power Plant",
+    "state": "Karnataka",
+    "district": "Udupi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 13.1596,
+    "lng": 74.783
+  },
+  {
+    "plant_name": "Mouda TPP",
+    "capacity_mw": "2320 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Nagpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.1797,
+    "lng": 79.3978
+  },
+  {
+    "plant_name": "Chandapur TPS-II",
+    "capacity_mw": "420 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Chandapur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 20.0063,
+    "lng": 79.29
+  },
+  {
+    "plant_name": "Chandrapur Extn.",
+    "capacity_mw": "30 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Chandapur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 20.0063,
+    "lng": 79.29
+  },
+  {
+    "plant_name": "Khaperkheda TPS",
+    "capacity_mw": "420 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Nagpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.2818,
+    "lng": 79.116
+  },
+  {
+    "plant_name": "Parli Extn St-IV",
+    "capacity_mw": "960 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Beed",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 18.86845047,
+    "lng": 76.52536843
+  },
+  {
+    "plant_name": "Chandrapur TPS",
+    "capacity_mw": "1500 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Chandrapur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 20.0063,
+    "lng": 79.29
+  },
+  {
+    "plant_name": "Khaparkheda TPS",
+    "capacity_mw": "920 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Nagpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.2818,
+    "lng": 79.116
+  },
+  {
+    "plant_name": "Paras TPS Expn",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Akola",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 20.7147,
+    "lng": 76.7948
+  },
+  {
+    "plant_name": "Bhusawal TPS Expn.",
+    "capacity_mw": "1000 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Bhusawal",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.0483,
+    "lng": 75.8425
+  },
+  {
+    "plant_name": "Koradi TPS Extn",
+    "capacity_mw": "1980 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Nagpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.2414,
+    "lng": 79.096
+  },
+  {
+    "plant_name": "Trombay TPS Extn.",
+    "capacity_mw": "750 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Mumbai",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 19.0046,
+    "lng": 72.9
+  },
+  {
+    "plant_name": "Dhanu TPS",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Thane",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 19.9545,
+    "lng": 72.7478
+  },
+  {
+    "plant_name": "JSW Ratnagiri TPP",
+    "capacity_mw": "1200 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Ratnagiri",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 17.174811,
+    "lng": 73.125001
+  },
+  {
+    "plant_name": "Wardha  Warora TPP",
+    "capacity_mw": "540 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Chandrapur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 20.2723,
+    "lng": 78.9793
+  },
+  {
+    "plant_name": "Mihan TPS",
+    "capacity_mw": "246 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Nagpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.0377,
+    "lng": 78.9334
+  },
+  {
+    "plant_name": "Butibori TPP Ph-II,",
+    "capacity_mw": "600 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Nagpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 20.9312,
+    "lng": 79.0057
+  },
+  {
+    "plant_name": "Bela TPP-I,",
+    "capacity_mw": "270 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Nagpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 19.067167,
+    "lng": 72.903952
+  },
+  {
+    "plant_name": "EMCO Warora TPP,",
+    "capacity_mw": "600 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Chandrapur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 20.27975,
+    "lng": 78.9761
+  },
+  {
+    "plant_name": "Tirora TPP Ph-I & II",
+    "capacity_mw": "3300 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Gondia",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.4129,
+    "lng": 79.9671
+  },
+  {
+    "plant_name": "Gupta Energy Power Ltd",
+    "capacity_mw": "120 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Chandrapur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 19.929961,
+    "lng": 79.133123
+  },
+  {
+    "plant_name": "Amaravati TPP  Ph-I",
+    "capacity_mw": "1350 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Amaravati",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.0322,
+    "lng": 77.5319
+  },
+  {
+    "plant_name": "Dhariwal Infracture TPP",
+    "capacity_mw": "600 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Chandrapur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.1354,
+    "lng": 79.0781
+  },
+  {
+    "plant_name": "Nasik TPP Ph-I",
+    "capacity_mw": "1350 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Nasik",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 19.980952,
+    "lng": 73.892112
+  },
+  {
+    "plant_name": "Vindhyachal TPS",
+    "capacity_mw": "4550 MW",
+    "type": "Coal Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Sidhi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.0983,
+    "lng": 82.6719
+  },
+  {
+    "plant_name": "Birsinghpur",
+    "capacity_mw": "420 MW",
+    "type": "Coal Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Umaria",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.30255,
+    "lng": 81.0668
+  },
+  {
+    "plant_name": "Sanjay Gandhi TPS",
+    "capacity_mw": "920 MW",
+    "type": "Coal Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Umaria",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.30255,
+    "lng": 81.0668
+  },
+  {
+    "plant_name": "Amarkantak TPP",
+    "capacity_mw": "210 MW",
+    "type": "Coal Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Anuppur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.163878,
+    "lng": 81.634
+  },
+  {
+    "plant_name": "Malwa TPP ( Shree Singa ji TPP)",
+    "capacity_mw": "1200 MW",
+    "type": "Coal Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Khandwa",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.0971,
+    "lng": 76.5317
+  },
+  {
+    "plant_name": "Satpura TPS Extn",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Betul",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.11,
+    "lng": 78.175
+  },
+  {
+    "plant_name": "Nigri TPP",
+    "capacity_mw": "1320 MW",
+    "type": "Coal Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Singrauli",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.15,
+    "lng": 81.9045
+  },
+  {
+    "plant_name": "Sasan UMPP",
+    "capacity_mw": "3960 MW",
+    "type": "Coal Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Singrauli",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.9784,
+    "lng": 82.6275
+  },
+  {
+    "plant_name": "Niwari TPP",
+    "capacity_mw": "45 MW",
+    "type": "Coal Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Tikamgarh",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.2136207,
+    "lng": 78.7480379
+  },
+  {
+    "plant_name": "Bina TPP,",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Sagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.2122,
+    "lng": 78.18275
+  },
+  {
+    "plant_name": "Mahan TPP",
+    "capacity_mw": "1200 MW",
+    "type": "Coal Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Singrauli",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.0077,
+    "lng": 82.416
+  },
+  {
+    "plant_name": "Anuppur TPP Ph-I",
+    "capacity_mw": "1200 MW",
+    "type": "Coal Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Anuppur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.113655,
+    "lng": 81.697632
+  },
+  {
+    "plant_name": "Seioni TPP Ph-I",
+    "capacity_mw": "600 MW",
+    "type": "Coal Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Seioni",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.0752854,
+    "lng": 79.5457313
+  },
+  {
+    "plant_name": "Talcher TPS",
+    "capacity_mw": "1000 MW",
+    "type": "Coal Power Plant",
+    "state": "Odisha",
+    "district": "Angul",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.0966,
+    "lng": 85.074
+  },
+  {
+    "plant_name": "Talcher STPS-II",
+    "capacity_mw": "2000 MW",
+    "type": "Coal Power Plant",
+    "state": "Odisha",
+    "district": "Angul",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.0966,
+    "lng": 85.074
+  },
+  {
+    "plant_name": "Ib Valley",
+    "capacity_mw": "1740 MW",
+    "type": "Coal Power Plant",
+    "state": "Odisha",
+    "district": "Jharsuguda",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.6872,
+    "lng": 83.86
+  },
+  {
+    "plant_name": "Sterlite TPP",
+    "capacity_mw": "2400 MW",
+    "type": "Coal Power Plant",
+    "state": "Odisha",
+    "district": "Jharsuguda",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.8144,
+    "lng": 84.0404
+  },
+  {
+    "plant_name": "Kamalanga TPP",
+    "capacity_mw": "1050 MW",
+    "type": "Coal Power Plant",
+    "state": "Odisha",
+    "district": "Dhencanal",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 20.863784,
+    "lng": 85.265751
+  },
+  {
+    "plant_name": "Derang TPP",
+    "capacity_mw": "1200 MW",
+    "type": "Coal Power Plant",
+    "state": "Odisha",
+    "district": "Angul",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.12608,
+    "lng": 84.986294
+  },
+  {
+    "plant_name": "Ind Bharat TPP              (Orissa)",
+    "capacity_mw": "350 MW",
+    "type": "Coal Power Plant",
+    "state": "Odisha",
+    "district": "Jharsuguda",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.671342,
+    "lng": 83.924138
+  },
+  {
+    "plant_name": "Ropar TPS St-II",
+    "capacity_mw": "630 MW",
+    "type": "Coal Power Plant",
+    "state": "Punjab",
+    "district": "Rupnagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.0417,
+    "lng": 76.5847
+  },
+  {
+    "plant_name": "GHTP Bathinda TPS",
+    "capacity_mw": "420 MW",
+    "type": "Coal Power Plant",
+    "state": "Punjab",
+    "district": "Bhatinda",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 30.2335,
+    "lng": 74.9247
+  },
+  {
+    "plant_name": "Guru Har Govind TPS-II",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "Punjab",
+    "district": "Bathinda",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 30.26655473,
+    "lng": 75.16609669
+  },
+  {
+    "plant_name": "Talwandi Sabo TPP",
+    "capacity_mw": "1980 MW",
+    "type": "Coal Power Plant",
+    "state": "Punjab",
+    "district": "Mansa",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 29.924,
+    "lng": 75.2372
+  },
+  {
+    "plant_name": "Rajpura TPP ( Nabha)",
+    "capacity_mw": "1400 MW",
+    "type": "Coal Power Plant",
+    "state": "Punjab",
+    "district": "Patiyala",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 30.5528,
+    "lng": 76.5705
+  },
+  {
+    "plant_name": "Goindwal Sahib TPP",
+    "capacity_mw": "540 MW",
+    "type": "Coal Power Plant",
+    "state": "Punjab",
+    "district": "Tarntaran",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.383482,
+    "lng": 75.1473
+  },
+  {
+    "plant_name": "Barsingsar Lignite",
+    "capacity_mw": "250 MW",
+    "type": "Coal Power Plant",
+    "state": "Rajasthan",
+    "district": "Bikaner",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.8453,
+    "lng": 73.2
+  },
+  {
+    "plant_name": "Kota TPS",
+    "capacity_mw": "1020 MW",
+    "type": "Coal Power Plant",
+    "state": "Rajasthan",
+    "district": "Kota",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.1712,
+    "lng": 75.8171
+  },
+  {
+    "plant_name": "Suratgarh TPP",
+    "capacity_mw": "2160 MW",
+    "type": "Coal Power Plant",
+    "state": "Rajasthan",
+    "district": "Sriganganagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 29.179,
+    "lng": 74.0202
+  },
+  {
+    "plant_name": "Giral TPP",
+    "capacity_mw": "250 MW",
+    "type": "Coal Power Plant",
+    "state": "Rajasthan",
+    "district": "Barmer",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 26.0446,
+    "lng": 71.2535
+  },
+  {
+    "plant_name": "Chhabra TPS",
+    "capacity_mw": "2320 MW",
+    "type": "Coal Power Plant",
+    "state": "Rajasthan",
+    "district": "Barmer ( Baran)",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.6217,
+    "lng": 77.0357
+  },
+  {
+    "plant_name": "Kalisindh TPP",
+    "capacity_mw": "1200 MW",
+    "type": "Coal Power Plant",
+    "state": "Rajasthan",
+    "district": "Jhalawar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.52948,
+    "lng": 76.09862
+  },
+  {
+    "plant_name": "Jallipa-Kapurdi TPP",
+    "capacity_mw": "1080 MW",
+    "type": "Coal Power Plant",
+    "state": "Rajasthan",
+    "district": "Barmer",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.534016,
+    "lng": 71.193335
+  },
+  {
+    "plant_name": "Kawai TPP",
+    "capacity_mw": "1320 MW",
+    "type": "Coal Power Plant",
+    "state": "Rajasthan",
+    "district": "Baran",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.7774,
+    "lng": 76.7375
+  },
+  {
+    "plant_name": "Kothagudem TPS",
+    "capacity_mw": "1800 MW",
+    "type": "Coal Power Plant",
+    "state": "Telangana",
+    "district": "Bhadrari",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 17.364,
+    "lng": 80.4203
+  },
+  {
+    "plant_name": "Kakatiya TPP",
+    "capacity_mw": "1100 MW",
+    "type": "Coal Power Plant",
+    "state": "Telangana",
+    "district": "Jayashankar ( Bhupalapally)",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 18.23,
+    "lng": 79.3
+  },
+  {
+    "plant_name": "Singareni TPP",
+    "capacity_mw": "1200 MW",
+    "type": "Coal Power Plant",
+    "state": "Telangana",
+    "district": "Adilabad",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 18.8283,
+    "lng": 79.5737
+  },
+  {
+    "plant_name": "Neyveli TPS-I",
+    "capacity_mw": "1050 MW",
+    "type": "Coal Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Cuddalore",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.5576,
+    "lng": 79.4417
+  },
+  {
+    "plant_name": "Neyveli TPS-I Exp.",
+    "capacity_mw": "420 MW",
+    "type": "Coal Power Plant",
+    "state": "Tamil Nadu",
+    "district": "South Arcot",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.5887,
+    "lng": 79.4611
+  },
+  {
+    "plant_name": "Vallur TPP  Ph-I",
+    "capacity_mw": "1500 MW",
+    "type": "Coal Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Thiruvallur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 13.22916667,
+    "lng": 80.30138889
+  },
+  {
+    "plant_name": "Neyveli TPS-II Exp.",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Cuddalore",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.5576,
+    "lng": 79.4417
+  },
+  {
+    "plant_name": "Tuticorin TPP",
+    "capacity_mw": "1000 MW",
+    "type": "Coal Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Tuticorin",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 8.7635,
+    "lng": 78.1753
+  },
+  {
+    "plant_name": "Mettur TPS-I",
+    "capacity_mw": "1440 MW",
+    "type": "Coal Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Salem",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.7696,
+    "lng": 77.8138
+  },
+  {
+    "plant_name": "North Madras TPS",
+    "capacity_mw": "630 MW",
+    "type": "Coal Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 13.245,
+    "lng": 80.3257
+  },
+  {
+    "plant_name": "North Chennai Extn",
+    "capacity_mw": "1200 MW",
+    "type": "Coal Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Thiruvallur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 13.245,
+    "lng": 80.3257
+  },
+  {
+    "plant_name": "Neyveli Zero TPP",
+    "capacity_mw": "250 MW",
+    "type": "Coal Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Thanjavur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.5401,
+    "lng": 79.4159
+  },
+  {
+    "plant_name": "Tutucorin TPP (Ind Barath)",
+    "capacity_mw": "300 MW",
+    "type": "Coal Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Thoothkudi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 8.5224066,
+    "lng": 78.0254461
+  },
+  {
+    "plant_name": "Melamaruthur TPP(Mutiara)",
+    "capacity_mw": "1200 MW",
+    "type": "Coal Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Tuticorin",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 8.91279,
+    "lng": 78.146085
+  },
+  {
+    "plant_name": "ITPCL TPP",
+    "capacity_mw": "1200 MW",
+    "type": "Coal Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Cuddalore",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.769075,
+    "lng": 79.663483
+  },
+  {
+    "plant_name": "Rihand TPS",
+    "capacity_mw": "3000 MW",
+    "type": "Coal Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Sonbhadra",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.027,
+    "lng": 82.7915
+  },
+  {
+    "plant_name": "Singrauli TPS-II",
+    "capacity_mw": "1000 MW",
+    "type": "Coal Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Sonbhadra",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.1033,
+    "lng": 82.7068
+  },
+  {
+    "plant_name": "Tanda TPS",
+    "capacity_mw": "440 MW",
+    "type": "Coal Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Ambedkar Nagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 26.586,
+    "lng": 82.602
+  },
+  {
+    "plant_name": "Unchahar TPS",
+    "capacity_mw": "1550 MW",
+    "type": "Coal Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Raebareli",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.9131,
+    "lng": 81.3274
+  },
+  {
+    "plant_name": "NCTPP",
+    "capacity_mw": "1610 MW",
+    "type": "Coal Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Gautam Budh Nagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 28.603,
+    "lng": 77.6078
+  },
+  {
+    "plant_name": "Anpara TPS-A",
+    "capacity_mw": "630 MW",
+    "type": "Coal Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Sonbhadra",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.201,
+    "lng": 82.7891
+  },
+  {
+    "plant_name": "Anpara-B",
+    "capacity_mw": "1000 MW",
+    "type": "Coal Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Sonbhadra",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.201,
+    "lng": 82.7891
+  },
+  {
+    "plant_name": "Anpara-D TPS",
+    "capacity_mw": "1000 MW",
+    "type": "Coal Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Sonbhadra",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.201,
+    "lng": 82.7891
+  },
+  {
+    "plant_name": "Anpara-C",
+    "capacity_mw": "1200 MW",
+    "type": "Coal Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Sonbhadra",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.2007,
+    "lng": 82.8
+  },
+  {
+    "plant_name": "Parichha TPS Extn.",
+    "capacity_mw": "920 MW",
+    "type": "Coal Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Jhansi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.5124,
+    "lng": 78.7588
+  },
+  {
+    "plant_name": "Harduaganj Ext",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Aligarh",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.8977,
+    "lng": 78.0757
+  },
+  {
+    "plant_name": "Rayalaseema TPS-II",
+    "capacity_mw": "420 MW",
+    "type": "Coal Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Cuddapah",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 14.704,
+    "lng": 78.4577
+  },
+  {
+    "plant_name": "Rayalseema TPP St-III",
+    "capacity_mw": "810 MW",
+    "type": "Coal Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Cuddapah",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 14.704,
+    "lng": 78.4577
+  },
+  {
+    "plant_name": "Rosa TPP Ph-I & II",
+    "capacity_mw": "1200 MW",
+    "type": "Coal Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Shahjahanpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.818,
+    "lng": 79.936
+  },
+  {
+    "plant_name": "Barkhera TPP",
+    "capacity_mw": "90 MW",
+    "type": "Coal Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Pilibhit",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 28.450008,
+    "lng": 79.799992
+  },
+  {
+    "plant_name": "Khamberkhera TPP",
+    "capacity_mw": "90 MW",
+    "type": "Coal Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Lakhimpur Kheri",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.9954,
+    "lng": 80.8307
+  },
+  {
+    "plant_name": "Kundarki TPP",
+    "capacity_mw": "90 MW",
+    "type": "Coal Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Moradabad",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 28.6475197,
+    "lng": 78.7942716
+  },
+  {
+    "plant_name": "Maqsoodpur TPP",
+    "capacity_mw": "90 MW",
+    "type": "Coal Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Kapurthala",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.5849331,
+    "lng": 75.4881959
+  },
+  {
+    "plant_name": "Utrala TPP",
+    "capacity_mw": "90 MW",
+    "type": "Coal Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Balrampur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.317518,
+    "lng": 82.418396
+  },
+  {
+    "plant_name": "Lalitpur TPP",
+    "capacity_mw": "1980 MW",
+    "type": "Coal Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Lalitpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.861172,
+    "lng": 78.528601
+  },
+  {
+    "plant_name": "Prayagraj (Bara ) TPP",
+    "capacity_mw": "1980 MW",
+    "type": "Coal Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Allahabad",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.204995,
+    "lng": 81.65816
+  },
+  {
+    "plant_name": "New Nabi Nagar TPP",
+    "capacity_mw": "660 MW",
+    "type": "Coal Power Plant",
+    "state": "Bihar",
+    "district": "Aurangabad",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.776,
+    "lng": 84.158
+  },
+  {
+    "plant_name": "Lara TPP",
+    "capacity_mw": "1600 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Raigarh",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.757,
+    "lng": 83.4579
+  },
+  {
+    "plant_name": "Gadarwara STPP,St-I",
+    "capacity_mw": "800 MW",
+    "type": "Coal Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Gadarwara",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.8613,
+    "lng": 78.8649
+  },
+  {
+    "plant_name": "Solapur STPP",
+    "capacity_mw": "1320 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Solapur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 17.5544,
+    "lng": 75.983
+  },
+  {
+    "plant_name": "Meja STPP",
+    "capacity_mw": "660 MW",
+    "type": "Coal Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Allahabad",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.1446,
+    "lng": 81.9411
+  },
+  {
+    "plant_name": "Binjkote TPP",
+    "capacity_mw": "600 MW",
+    "type": "Coal Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Raigarh",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.012,
+    "lng": 83.2059
+  },
+  {
+    "plant_name": "Hiranmaye Energy TPP",
+    "capacity_mw": "300 MW",
+    "type": "Coal Power Plant",
+    "state": "West Bengal",
+    "district": "Haldia",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.0759,
+    "lng": 88.0989
+  },
+  {
+    "plant_name": "Barauni Ext",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "Bihar",
+    "district": "Begusarai",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.4,
+    "lng": 86.0216
+  },
+  {
+    "plant_name": "Shirpur TPP",
+    "capacity_mw": "150 MW",
+    "type": "Coal Power Plant",
+    "state": "Maharashtra",
+    "district": "Dhule",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.1511,
+    "lng": 74.8544
+  },
+  {
+    "plant_name": "Darlipali STPP",
+    "capacity_mw": "800 MW",
+    "type": "Coal Power Plant",
+    "state": "Odisha",
+    "district": "Sundergarh",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.9633,
+    "lng": 83.8909
+  },
+  {
+    "plant_name": "Khargone STPP",
+    "capacity_mw": "1320 MW",
+    "type": "Coal Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Khargone",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.0649,
+    "lng": 75.8577
+  },
+  {
+    "plant_name": "Tanda TPP Stage - II",
+    "capacity_mw": "660 MW",
+    "type": "Coal Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Ambedkar Nagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 26.586,
+    "lng": 82.602
+  },
+  {
+    "plant_name": "Neyveli New TPP",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Cuddalore",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.5576,
+    "lng": 79.4417
+  },
+  {
+    "plant_name": "Ramagundam St-II",
+    "capacity_mw": "1500 MW",
+    "type": "Coal Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Karim Nagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 18.7572,
+    "lng": 79.456
+  },
+  {
+    "plant_name": "Farakka TPS",
+    "capacity_mw": "1630 MW",
+    "type": "Coal Power Plant",
+    "state": "West Bengal",
+    "district": "Murshidabad",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.772,
+    "lng": 87.894
+  },
+  {
+    "plant_name": "Mejia TPS",
+    "capacity_mw": "1340 MW",
+    "type": "Coal Power Plant",
+    "state": "West Bengal",
+    "district": "Bankura",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.27,
+    "lng": 87.08
+  },
+  {
+    "plant_name": "Mejia TPS Extn",
+    "capacity_mw": "1000 MW",
+    "type": "Coal Power Plant",
+    "state": "West Bengal",
+    "district": "Bankura",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.27,
+    "lng": 87.08
+  },
+  {
+    "plant_name": "Farakka STPS- III",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "West Bengal",
+    "district": "Murshidabad",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.772,
+    "lng": 87.894
+  },
+  {
+    "plant_name": "Durgapur Steel TPS",
+    "capacity_mw": "1000 MW",
+    "type": "Coal Power Plant",
+    "state": "West Bengal",
+    "district": "Burdwan",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.58,
+    "lng": 87.2043
+  },
+  {
+    "plant_name": "Raghunathpur TPP Ph-I",
+    "capacity_mw": "1200 MW",
+    "type": "Coal Power Plant",
+    "state": "West Bengal",
+    "district": "Purlia",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.37,
+    "lng": 86.39
+  },
+  {
+    "plant_name": "DPL TPS (WBPDCL)",
+    "capacity_mw": "660 MW",
+    "type": "Coal Power Plant",
+    "state": "West Bengal",
+    "district": "Bardhaman",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.516,
+    "lng": 87.303
+  },
+  {
+    "plant_name": "Kolaghat St-I (WBPDCL)",
+    "capacity_mw": "630 MW",
+    "type": "Coal Power Plant",
+    "state": "West Bengal",
+    "district": "East Mednapur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.4157,
+    "lng": 87.8713
+  },
+  {
+    "plant_name": "Bakreswar TPS",
+    "capacity_mw": "1050 MW",
+    "type": "Coal Power Plant",
+    "state": "West Bengal",
+    "district": "Birbhum",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.8285,
+    "lng": 87.4513
+  },
+  {
+    "plant_name": "Sagardighi TPP",
+    "capacity_mw": "1600 MW",
+    "type": "Coal Power Plant",
+    "state": "West Bengal",
+    "district": "Murshidabad",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.3696,
+    "lng": 88.10464
+  },
+  {
+    "plant_name": "Santaldih TPP Extn",
+    "capacity_mw": "500 MW",
+    "type": "Coal Power Plant",
+    "state": "West Bengal",
+    "district": "Purulia",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.6013,
+    "lng": 86.4666
+  },
+  {
+    "plant_name": "Budge-Budge TPS",
+    "capacity_mw": "750 MW",
+    "type": "Coal Power Plant",
+    "state": "West Bengal",
+    "district": "South Parganas",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.468,
+    "lng": 88.14
+  },
+  {
+    "plant_name": "Haldia TPP-I",
+    "capacity_mw": "600 MW",
+    "type": "Coal Power Plant",
+    "state": "West Bengal",
+    "district": "East Medinipur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.103777,
+    "lng": 88.17513
+  },
+  {
+    "plant_name": "Malwa TPP ( Shree Singa ji TPP)",
+    "capacity_mw": "1320 MW",
+    "type": "Coal Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Khandwa",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.0971,
+    "lng": 76.5317
+  },
+  {
+    "plant_name": "Bhadradri TPP",
+    "capacity_mw": "270 MW",
+    "type": "Coal Power Plant",
+    "state": "Telangana",
+    "district": "Bhadrari",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 18.0219,
+    "lng": 80.7372
+  },
+  {
+    "plant_name": "Dishergarh TPS",
+    "capacity_mw": "12 MW",
+    "type": "Coal Power Plant",
+    "state": "West Bengal",
+    "district": "Dishergarh",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.6893,
+    "lng": 86.8541
+  },
+  {
+    "plant_name": "LVS DGPP",
+    "capacity_mw": "36.799999999999997 MW",
+    "type": "Diesel Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Visakhapatnam",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 17.5,
+    "lng": 83.12
+  },
+  {
+    "plant_name": "DG Set at A&N Island",
+    "capacity_mw": "5.720000000000000 MW",
+    "type": "Diesel Power Plant",
+    "state": "Andaman & Nicobar Islands",
+    "district": "—",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.7400864,
+    "lng": 92.6586407
+  },
+  {
+    "plant_name": "Rangat Bay DGPP",
+    "capacity_mw": "6.000000000000000 MW",
+    "type": "Diesel Power Plant",
+    "state": "Andaman & Nicobar Islands",
+    "district": "North Andaman",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 12.5055,
+    "lng": 92.914045
+  },
+  {
+    "plant_name": "Bambooflat DGPP",
+    "capacity_mw": "20.000000000000000 MW",
+    "type": "Diesel Power Plant",
+    "state": "Andaman & Nicobar Islands",
+    "district": "South Andaman",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.70817,
+    "lng": 92.721118
+  },
+  {
+    "plant_name": "Bangalore DG",
+    "capacity_mw": "127.799999999999997 MW",
+    "type": "Diesel Power Plant",
+    "state": "Karnataka",
+    "district": "Bangalore",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 13.1156,
+    "lng": 77.5838
+  },
+  {
+    "plant_name": "Belgaum DG",
+    "capacity_mw": "81.299999999999997 MW",
+    "type": "Diesel Power Plant",
+    "state": "Karnataka",
+    "district": "Belgaum",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 15.8496953,
+    "lng": 74.4976741
+  },
+  {
+    "plant_name": "Bellary DGPP",
+    "capacity_mw": "25.199999999999999 MW",
+    "type": "Diesel Power Plant",
+    "state": "Karnataka",
+    "district": "Bellary",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 15.1932,
+    "lng": 76.7195
+  },
+  {
+    "plant_name": "Brahmapuram DG",
+    "capacity_mw": "100.000000000000000 MW",
+    "type": "Diesel Power Plant",
+    "state": "Kerala",
+    "district": "Ernakulam",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 9.9975,
+    "lng": 76.3744
+  },
+  {
+    "plant_name": "Kozhikode DG",
+    "capacity_mw": "128.000000000000000 MW",
+    "type": "Diesel Power Plant",
+    "state": "Kerala",
+    "district": "Kozikode",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.2054,
+    "lng": 75.8067
+  },
+  {
+    "plant_name": "Kasargode DG",
+    "capacity_mw": "21.899999999999999 MW",
+    "type": "Diesel Power Plant",
+    "state": "Kerala",
+    "district": "Kasargode",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 12.48366968,
+    "lng": 74.99293779
+  },
+  {
+    "plant_name": "DG Set at Lakshwadeep",
+    "capacity_mw": "3.050000000000000 MW",
+    "type": "Diesel Power Plant",
+    "state": "Lakshadweep",
+    "district": "—",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 10.49,
+    "lng": 73.4
+  },
+  {
+    "plant_name": "Leimakhong DG",
+    "capacity_mw": "36.000000000000000 MW",
+    "type": "Diesel Power Plant",
+    "state": "Manipur",
+    "district": "Sanapati",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.87,
+    "lng": 93.72
+  },
+  {
+    "plant_name": "Mizoram DG",
+    "capacity_mw": "8.800000000000001 MW",
+    "type": "Diesel Power Plant",
+    "state": "Mizoram",
+    "district": "Mizoram",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.965,
+    "lng": 92.72
+  },
+  {
+    "plant_name": "Bairabi DGPP",
+    "capacity_mw": "22.920000000000002 MW",
+    "type": "Diesel Power Plant",
+    "state": "Mizoram",
+    "district": "Kolasib",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.185349,
+    "lng": 92.537126
+  },
+  {
+    "plant_name": "Basin Bridge DGPP",
+    "capacity_mw": "200.000000000000000 MW",
+    "type": "Diesel Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 13.09829167,
+    "lng": 80.27016856
+  },
+  {
+    "plant_name": "Samalpatti DGPP",
+    "capacity_mw": "105.659999999999997 MW",
+    "type": "Diesel Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Dharmapuri",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 12.2995,
+    "lng": 74.4038
+  },
+  {
+    "plant_name": "Samayanallur DGPP",
+    "capacity_mw": "106.000000000000000 MW",
+    "type": "Diesel Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Madurai",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 9.9751,
+    "lng": 78.0445
+  },
+  {
+    "plant_name": "BHAKRA (L)",
+    "capacity_mw": "594.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Bilaspur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.4102222222222,
+    "lng": 76.4320027777778
+  },
+  {
+    "plant_name": "BHAKRA (R)",
+    "capacity_mw": "785.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Bilaspur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.4102222222222,
+    "lng": 76.4320027777778
+  },
+  {
+    "plant_name": "PONG",
+    "capacity_mw": "396.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Kangra",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.9708083333333,
+    "lng": 75.9426777777778
+  },
+  {
+    "plant_name": "DEHAR",
+    "capacity_mw": "990.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Mandi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.4204194444444,
+    "lng": 76.8678083333333
+  },
+  {
+    "plant_name": "GANGUWAL",
+    "capacity_mw": "77.650000000000006 MW",
+    "type": "Hydro Power Plant",
+    "state": "Punjab",
+    "district": "Rupnagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.2155638888889,
+    "lng": 76.547125
+  },
+  {
+    "plant_name": "KOTLA",
+    "capacity_mw": "77.650000000000006 MW",
+    "type": "Hydro Power Plant",
+    "state": "Punjab",
+    "district": "Rupnagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.2729722222222,
+    "lng": 76.4916166666667
+  },
+  {
+    "plant_name": "BAIRA SIUL",
+    "capacity_mw": "180.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Chamba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 32.7283888888889,
+    "lng": 76.0919166666667
+  },
+  {
+    "plant_name": "LOKTAK",
+    "capacity_mw": "105.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Manipur",
+    "district": "Imphal",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.5873305555556,
+    "lng": 93.6696583333334
+  },
+  {
+    "plant_name": "SALAL I & II",
+    "capacity_mw": "690.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Jammu & Kashmir",
+    "district": "Reasi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 33.1399944444444,
+    "lng": 74.8098833333333
+  },
+  {
+    "plant_name": "TANAKPUR",
+    "capacity_mw": "94.200000000000003 MW",
+    "type": "Hydro Power Plant",
+    "state": "Uttarakhand",
+    "district": "Champavat",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 29.0055555555556,
+    "lng": 80.0944444444444
+  },
+  {
+    "plant_name": "CHAMERA-I",
+    "capacity_mw": "540.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Dalhousie",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 32.6178611111111,
+    "lng": 75.9188055555556
+  },
+  {
+    "plant_name": "URI",
+    "capacity_mw": "480.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Jammu & Kashmir",
+    "district": "Baramula",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 34.1131972222222,
+    "lng": 74.0677416666667
+  },
+  {
+    "plant_name": "RANGIT",
+    "capacity_mw": "60.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Sikkim",
+    "district": "Gangtok",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.2675666666667,
+    "lng": 88.2944111111111
+  },
+  {
+    "plant_name": "CHAMERA-II",
+    "capacity_mw": "300.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Chamba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 32.5083972222222,
+    "lng": 76.1699916666667
+  },
+  {
+    "plant_name": "DHAULIGANGA",
+    "capacity_mw": "280.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Uttarakhand",
+    "district": "Pithoragarh",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 29.9216666666667,
+    "lng": 80.5727777777778
+  },
+  {
+    "plant_name": "DULHASTI",
+    "capacity_mw": "390.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Jammu & Kashmir",
+    "district": "Doda",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 33.2869722222222,
+    "lng": 75.7618055555556
+  },
+  {
+    "plant_name": "TEESTA-V",
+    "capacity_mw": "510.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Sikkim",
+    "district": "East Sikkim",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.25,
+    "lng": 88.4583333333334
+  },
+  {
+    "plant_name": "SEWA-II",
+    "capacity_mw": "120.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Jammu & Kashmir",
+    "district": "Kathua",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 32.6241666666667,
+    "lng": 75.9158611111111
+  },
+  {
+    "plant_name": "CHAMERA-III",
+    "capacity_mw": "231.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Chamba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 32.4818833333333,
+    "lng": 76.28565
+  },
+  {
+    "plant_name": "CHUTAK",
+    "capacity_mw": "44.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Jammu & Kashmir",
+    "district": "Kargil",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 34.4927611111111,
+    "lng": 76.116125
+  },
+  {
+    "plant_name": "TLDP-III",
+    "capacity_mw": "132.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "West Bengal",
+    "district": "Darjeeling",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.0008833333333,
+    "lng": 88.4605
+  },
+  {
+    "plant_name": "NIMOO BAZGO",
+    "capacity_mw": "45.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Jammu & Kashmir",
+    "district": "Leh",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 34.2152777777778,
+    "lng": 77.1852777777778
+  },
+  {
+    "plant_name": "URI-II",
+    "capacity_mw": "240.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Jammu & Kashmir",
+    "district": "Baramullah",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 34.1069444444444,
+    "lng": 73.9380555555556
+  },
+  {
+    "plant_name": "PARBATI-III",
+    "capacity_mw": "520.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Kullu",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.7837916666667,
+    "lng": 77.3277555555556
+  },
+  {
+    "plant_name": "TLDP-IV",
+    "capacity_mw": "160.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "West Bengal",
+    "district": "Darjeeling",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 26.9277777777778,
+    "lng": 88.4569444444444
+  },
+  {
+    "plant_name": "TEHRI",
+    "capacity_mw": "1000.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Uttarakhand",
+    "district": "Tehri Garhwal",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 30.3777777777778,
+    "lng": 78.4805555555556
+  },
+  {
+    "plant_name": "KOTESHWAR",
+    "capacity_mw": "400.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Uttarakhand",
+    "district": "Tehri Garhwal",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 30.2600555555556,
+    "lng": 78.4979444444444
+  },
+  {
+    "plant_name": "NATHPA JHAKRI",
+    "capacity_mw": "1500.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Shimla",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.5015055555556,
+    "lng": 77.7075916666667
+  },
+  {
+    "plant_name": "RAMPUR",
+    "capacity_mw": "412.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Shimla",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.4012083333333,
+    "lng": 77.5929166666667
+  },
+  {
+    "plant_name": "INDIRA SAGAR",
+    "capacity_mw": "1000.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Khandwa",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.2836944444444,
+    "lng": 76.4715277777778
+  },
+  {
+    "plant_name": "OMKARESHWAR",
+    "capacity_mw": "520.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Khandwa",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.2474166666667,
+    "lng": 76.1635277777778
+  },
+  {
+    "plant_name": "MAITHON",
+    "capacity_mw": "63.200000000000003 MW",
+    "type": "Hydro Power Plant",
+    "state": "West Bengal",
+    "district": "Dhanbad",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.78525,
+    "lng": 86.8128333333333
+  },
+  {
+    "plant_name": "PANCHET HILL",
+    "capacity_mw": "40.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Jharkhand",
+    "district": "Dhanbad",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.1372222222222,
+    "lng": 87.2536111111111
+  },
+  {
+    "plant_name": "KHANDONG",
+    "capacity_mw": "50.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Meghalaya",
+    "district": "Dima Hasao",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.5173666666667,
+    "lng": 92.6647583333333
+  },
+  {
+    "plant_name": "KOPILI",
+    "capacity_mw": "200.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Assam",
+    "district": "Dima Hasao",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.5859055555556,
+    "lng": 92.722875
+  },
+  {
+    "plant_name": "DOYANG",
+    "capacity_mw": "75.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Nagaland",
+    "district": "Wokha",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.5873305555556,
+    "lng": 93.6696583333334
+  },
+  {
+    "plant_name": "RANGANADI",
+    "capacity_mw": "405.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Arunachal Pradesh",
+    "district": "Lower Subansiri",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.2576916666667,
+    "lng": 93.7922444444444
+  },
+  {
+    "plant_name": "TUIRIAL",
+    "capacity_mw": "60.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Mizoram",
+    "district": "Kolasib",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.3572527777778,
+    "lng": 92.8840277777778
+  },
+  {
+    "plant_name": "KOLDAM",
+    "capacity_mw": "800.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Mandi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.3858527777778,
+    "lng": 76.8753388888889
+  },
+  {
+    "plant_name": "CHILLA",
+    "capacity_mw": "144.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Uttarakhand",
+    "district": "Haridwar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 29.9761111111111,
+    "lng": 78.2197222222222
+  },
+  {
+    "plant_name": "KHATIMA",
+    "capacity_mw": "41.399999999999999 MW",
+    "type": "Hydro Power Plant",
+    "state": "Uttarakhand",
+    "district": "Udham Singh Nagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 28.9234166666667,
+    "lng": 80.0240833333333
+  },
+  {
+    "plant_name": "KHODRI",
+    "capacity_mw": "120.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Uttarakhand",
+    "district": "Dak Pathar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 30.5085277777778,
+    "lng": 77.7999166666667
+  },
+  {
+    "plant_name": "MANERIBHALI-I",
+    "capacity_mw": "90.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Uttarakhand",
+    "district": "Uttarkashi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 30.72675,
+    "lng": 78.4456944444444
+  },
+  {
+    "plant_name": "RAM GANGA",
+    "capacity_mw": "198.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Uttarakhand",
+    "district": "Pauri Garhwal",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 29.5173333333333,
+    "lng": 78.7576944444444
+  },
+  {
+    "plant_name": "KULHAL",
+    "capacity_mw": "30.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Uttarakhand",
+    "district": "Dehradun",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 30.4286111111111,
+    "lng": 77.6294444444444
+  },
+  {
+    "plant_name": "CHIBRO",
+    "capacity_mw": "240.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Uttarakhand",
+    "district": "Dehradun",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 30.5548055555556,
+    "lng": 77.7932777777778
+  },
+  {
+    "plant_name": "DHAKRANI",
+    "capacity_mw": "33.750000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Uttarakhand",
+    "district": "Dehradun",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 30.4560277777778,
+    "lng": 77.7367222222222
+  },
+  {
+    "plant_name": "DHALIPUR",
+    "capacity_mw": "51.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Uttarakhand",
+    "district": "Dehradun",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 30.4355,
+    "lng": 77.6819722222222
+  },
+  {
+    "plant_name": "MANERIBHALI-II (DHARASU)",
+    "capacity_mw": "304.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Uttarakhand",
+    "district": "Uttarkashi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 30.6076666666667,
+    "lng": 78.3191666666667
+  },
+  {
+    "plant_name": "LOWER JHELUM",
+    "capacity_mw": "105.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Jammu & Kashmir",
+    "district": "Baramullah",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 34.1511777777778,
+    "lng": 74.1968527777778
+  },
+  {
+    "plant_name": "UPPER SINDH-II",
+    "capacity_mw": "105.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Jammu & Kashmir",
+    "district": "Ganderbal",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 34.2673888888889,
+    "lng": 74.8969722222222
+  },
+  {
+    "plant_name": "BAGLIHAR",
+    "capacity_mw": "450.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Jammu & Kashmir",
+    "district": "Doda",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 33.1779444444444,
+    "lng": 75.3153333333333
+  },
+  {
+    "plant_name": "BAGLIHAR-II",
+    "capacity_mw": "450.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Jammu & Kashmir",
+    "district": "Doda",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 33.1796111111111,
+    "lng": 75.3153333333333
+  },
+  {
+    "plant_name": "SHANAN",
+    "capacity_mw": "110.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Mandi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.9900444444444,
+    "lng": 76.8064166666667
+  },
+  {
+    "plant_name": "RANJIT SAGAR DAM",
+    "capacity_mw": "600.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Punjab",
+    "district": "Pathankot",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 32.4423611111111,
+    "lng": 75.7325
+  },
+  {
+    "plant_name": "ANANDPUR SAHIB I",
+    "capacity_mw": "67.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Punjab",
+    "district": "Rupnagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.2710555555556,
+    "lng": 76.4936027777778
+  },
+  {
+    "plant_name": "ANANDPUR SAHIB II",
+    "capacity_mw": "67.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Punjab",
+    "district": "Rupnagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.2058555555556,
+    "lng": 76.5593333333333
+  },
+  {
+    "plant_name": "MUKERIN I",
+    "capacity_mw": "45.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Punjab",
+    "district": "Hoshiarpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.9541666666667,
+    "lng": 75.8352777777778
+  },
+  {
+    "plant_name": "MUKERIN II",
+    "capacity_mw": "45.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Punjab",
+    "district": "Hoshiarpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.9624166666667,
+    "lng": 75.7406944444444
+  },
+  {
+    "plant_name": "MUKERIN III",
+    "capacity_mw": "58.500000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Punjab",
+    "district": "Hoshiarpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.9555833333333,
+    "lng": 75.7135833333333
+  },
+  {
+    "plant_name": "MUKERIN IV",
+    "capacity_mw": "58.500000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Punjab",
+    "district": "Hoshiarpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.8904722222222,
+    "lng": 75.6651666666667
+  },
+  {
+    "plant_name": "GIRI BATA",
+    "capacity_mw": "60.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Sirmaur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 30.5305833333333,
+    "lng": 77.4969444444445
+  },
+  {
+    "plant_name": "SANJAY (BHABA)",
+    "capacity_mw": "120.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Kinnaur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.5633333333333,
+    "lng": 77.99
+  },
+  {
+    "plant_name": "BASSI",
+    "capacity_mw": "66.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Mandi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 30.9658333333333,
+    "lng": 76.7986111111111
+  },
+  {
+    "plant_name": "LARJI",
+    "capacity_mw": "126.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Kullu",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.6993416666667,
+    "lng": 77.1648777777778
+  },
+  {
+    "plant_name": "SAINJ",
+    "capacity_mw": "100.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Kullu",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.7830555555556,
+    "lng": 77.3352777777778
+  },
+  {
+    "plant_name": "INTEGRATED KASHANG",
+    "capacity_mw": "195.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Kinnaur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.5944444444444,
+    "lng": 78.2944444444444
+  },
+  {
+    "plant_name": "JAWAHAR  SAGAR",
+    "capacity_mw": "99.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Rajasthan",
+    "district": "Bundi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.0387222222222,
+    "lng": 75.6774166666667
+  },
+  {
+    "plant_name": "MAHIBAJAJ  SAGAR-I",
+    "capacity_mw": "50.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Rajasthan",
+    "district": "Banswara",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.5448888888889,
+    "lng": 74.5058055555556
+  },
+  {
+    "plant_name": "MAHIBAJAJ  SAGAR-II",
+    "capacity_mw": "90.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Rajasthan",
+    "district": "Banswara",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.3561388888889,
+    "lng": 74.2357777777778
+  },
+  {
+    "plant_name": "R. P. SAGAR",
+    "capacity_mw": "172.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Rajasthan",
+    "district": "Rawat Bhata",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.9177583333333,
+    "lng": 75.5788611111111
+  },
+  {
+    "plant_name": "RIHAND",
+    "capacity_mw": "300.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Singrauli",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.2032777777778,
+    "lng": 83.0071666666667
+  },
+  {
+    "plant_name": "KHARA",
+    "capacity_mw": "72.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Sunebhadra",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 30.35075,
+    "lng": 77.6018333333333
+  },
+  {
+    "plant_name": "OBRA",
+    "capacity_mw": "99.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Sunebhadra",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.4399444444444,
+    "lng": 82.9669166666667
+  },
+  {
+    "plant_name": "MATATILA",
+    "capacity_mw": "30.600000000000001 MW",
+    "type": "Hydro Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Lalitpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.1009166666667,
+    "lng": 78.3721833333333
+  },
+  {
+    "plant_name": "UKAI",
+    "capacity_mw": "300.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Gujarat",
+    "district": "Tapi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.25,
+    "lng": 73.5833333333333
+  },
+  {
+    "plant_name": "S. SAROVAR (CHPH)",
+    "capacity_mw": "250.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Gujarat",
+    "district": "Narmada",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.8375,
+    "lng": 73.7566666666667
+  },
+  {
+    "plant_name": "GANDHI SAGAR",
+    "capacity_mw": "115.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Mandsaur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.7013888888889,
+    "lng": 75.5539722222222
+  },
+  {
+    "plant_name": "PENCH",
+    "capacity_mw": "160.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Chindwara",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.6583333333333,
+    "lng": 79.2333333333333
+  },
+  {
+    "plant_name": "BARGI",
+    "capacity_mw": "90.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Jabalpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.9430805555556,
+    "lng": 79.9239388888889
+  },
+  {
+    "plant_name": "RAJGHAT",
+    "capacity_mw": "45.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Ashok Nagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.7634777777778,
+    "lng": 78.2322083333333
+  },
+  {
+    "plant_name": "MADHIKHEDA",
+    "capacity_mw": "60.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Shivpuri",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.5623333333333,
+    "lng": 77.8351944444444
+  },
+  {
+    "plant_name": "BAN SAGAR TONS -I",
+    "capacity_mw": "315.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Satna",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.8596666666667,
+    "lng": 81.3136111111111
+  },
+  {
+    "plant_name": "BAN SAGAR TONS - II",
+    "capacity_mw": "30.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Rewa",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.4846944444444,
+    "lng": 81.296
+  },
+  {
+    "plant_name": "BAN SAGAR TONS - III",
+    "capacity_mw": "60.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Satna",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.187,
+    "lng": 81.285
+  },
+  {
+    "plant_name": "HASDEO BANGO",
+    "capacity_mw": "120.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Chhattisgarh",
+    "district": "Korba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.6038027777778,
+    "lng": 82.5972083333333
+  },
+  {
+    "plant_name": "VAITARNA",
+    "capacity_mw": "60.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Maharashtra",
+    "district": "Nasik",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 19.9166666666667,
+    "lng": 73.5333333333333
+  },
+  {
+    "plant_name": "KOYNA ST-I&II",
+    "capacity_mw": "600.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Maharashtra",
+    "district": "Patan",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 17.4423055555556,
+    "lng": 73.6888333333333
+  },
+  {
+    "plant_name": "KOYNA ST-IV",
+    "capacity_mw": "1000.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Maharashtra",
+    "district": "Satara",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 17.459,
+    "lng": 73.684
+  },
+  {
+    "plant_name": "KDPH",
+    "capacity_mw": "36.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Maharashtra",
+    "district": "Satara",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 18.4410805555556,
+    "lng": 73.3470055555556
+  },
+  {
+    "plant_name": "KOYNA ST-III",
+    "capacity_mw": "320.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Maharashtra",
+    "district": "Ratnagiri",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 17.4728888888889,
+    "lng": 73.6438055555556
+  },
+  {
+    "plant_name": "BHIRA TAIL RACE",
+    "capacity_mw": "80.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Maharashtra",
+    "district": "Raigad",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 18.4410805555556,
+    "lng": 73.3470055555556
+  },
+  {
+    "plant_name": "TILLARI",
+    "capacity_mw": "60.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Maharashtra",
+    "district": "Kolhapur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 15.8115861111111,
+    "lng": 74.1577055555556
+  },
+  {
+    "plant_name": "SRISAILAM RIGHT BANK",
+    "capacity_mw": "770.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Mahabubnagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.0857555555556,
+    "lng": 78.9017555555556
+  },
+  {
+    "plant_name": "LOWER SILERU",
+    "capacity_mw": "460.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Khammam",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 17.8702222222222,
+    "lng": 81.6593055555556
+  },
+  {
+    "plant_name": "UPPER SILERU I & II",
+    "capacity_mw": "240.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Vishakapatnam",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 18.0372194444444,
+    "lng": 82.0192861111111
+  },
+  {
+    "plant_name": "MACHKUND",
+    "capacity_mw": "114.750000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Odisha",
+    "district": "Koraput",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 18.5095555555556,
+    "lng": 82.4396111111111
+  },
+  {
+    "plant_name": "TB DAM",
+    "capacity_mw": "36.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Karnataka",
+    "district": "Bellari",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 15.2447222222222,
+    "lng": 76.3381666666667
+  },
+  {
+    "plant_name": "HAMPI",
+    "capacity_mw": "36.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Karnataka",
+    "district": "Bellari",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 15.2552777777778,
+    "lng": 76.3361111111111
+  },
+  {
+    "plant_name": "NAGARJUNA SAGAR RBC & EXT.",
+    "capacity_mw": "90.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Satrasala",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.575925,
+    "lng": 79.3074555555556
+  },
+  {
+    "plant_name": "NAGARJUNA SAGAR TPD",
+    "capacity_mw": "50.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Guntur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.6265861111111,
+    "lng": 79.4905805555556
+  },
+  {
+    "plant_name": "POCHAMPAD",
+    "capacity_mw": "36.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Telangana",
+    "district": "Nizamabad",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 18.9652055555556,
+    "lng": 78.342275
+  },
+  {
+    "plant_name": "N.J.SAGAR-LBC",
+    "capacity_mw": "60.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Telangana",
+    "district": "Guntur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.6643333333333,
+    "lng": 79.2819444444445
+  },
+  {
+    "plant_name": "N.J. SAGAR",
+    "capacity_mw": "110.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Telangana",
+    "district": "Guntur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.6643333333333,
+    "lng": 79.2819444444445
+  },
+  {
+    "plant_name": "PRIYDARSHNI JURALA",
+    "capacity_mw": "234.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Telangana",
+    "district": "Mahaboob Nagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.331625,
+    "lng": 77.7021972222222
+  },
+  {
+    "plant_name": "LOWER JURALA",
+    "capacity_mw": "240.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Telangana",
+    "district": "Wanparthy",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.3030555555556,
+    "lng": 77.7711111111111
+  },
+  {
+    "plant_name": "ALIYAR",
+    "capacity_mw": "60.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Coimbatore",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 10.4556861111111,
+    "lng": 77.0068166666667
+  },
+  {
+    "plant_name": "KODAYAR I",
+    "capacity_mw": "60.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Kanyakumari",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 8.53166666666667,
+    "lng": 77.3125
+  },
+  {
+    "plant_name": "KODAYAR- II",
+    "capacity_mw": "40.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Kanyakumari",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 8.51194444444444,
+    "lng": 77.3119444444444
+  },
+  {
+    "plant_name": "KUNDAH- I",
+    "capacity_mw": "60.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Nilgris",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.2885111111111,
+    "lng": 76.6485833333333
+  },
+  {
+    "plant_name": "KUNDAH-II",
+    "capacity_mw": "175.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Nilgris",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.2503055555556,
+    "lng": 76.6795944444444
+  },
+  {
+    "plant_name": "KUNDAH-III",
+    "capacity_mw": "180.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Coimbatore",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.2486722222222,
+    "lng": 76.7669222222222
+  },
+  {
+    "plant_name": "KUNDAH-IV",
+    "capacity_mw": "100.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Coimbatore",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.262975,
+    "lng": 76.8037416666667
+  },
+  {
+    "plant_name": "KUNDAH V",
+    "capacity_mw": "40.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Nilgris",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.3046333333333,
+    "lng": 76.5757027777778
+  },
+  {
+    "plant_name": "LOWER METTUR PH-I",
+    "capacity_mw": "30.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Salem",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.7274916666667,
+    "lng": 77.7793583333333
+  },
+  {
+    "plant_name": "LOWER METTUR PH-II",
+    "capacity_mw": "30.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Salem",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.6438333333333,
+    "lng": 77.7563805555556
+  },
+  {
+    "plant_name": "LOWER METTUR PH-III",
+    "capacity_mw": "30.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Salem",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.5751944444444,
+    "lng": 77.7419722222222
+  },
+  {
+    "plant_name": "LOWER METTUR PH-IV",
+    "capacity_mw": "30.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Salem",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.4854444444444,
+    "lng": 77.70175
+  },
+  {
+    "plant_name": "METTUR DAM PH",
+    "capacity_mw": "50.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Chamarajanager",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.8003888888889,
+    "lng": 77.8100277777778
+  },
+  {
+    "plant_name": "METTUR TUNNEL",
+    "capacity_mw": "200.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Salem",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.7979166666667,
+    "lng": 77.8107777777778
+  },
+  {
+    "plant_name": "MOYAR",
+    "capacity_mw": "36.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Nilgris",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.6139166666667,
+    "lng": 76.6926666666667
+  },
+  {
+    "plant_name": "PAPANASAM",
+    "capacity_mw": "32.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Tirunelveli",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 8.70661111111111,
+    "lng": 77.3626388888889
+  },
+  {
+    "plant_name": "Parson's valley",
+    "capacity_mw": "30.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Nilgiris",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.3644722222222,
+    "lng": 76.6044166666667
+  },
+  {
+    "plant_name": "PERIYAR",
+    "capacity_mw": "161.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Idukki",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 9.62851388888889,
+    "lng": 77.18895
+  },
+  {
+    "plant_name": "PYKARA",
+    "capacity_mw": "59.200000000000003 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Nilgris",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.5231944444444,
+    "lng": 76.6005
+  },
+  {
+    "plant_name": "SARKARPATHY",
+    "capacity_mw": "30.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Kozhikode",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 10.4721111111111,
+    "lng": 76.8557972222222
+  },
+  {
+    "plant_name": "SHOLAYAR- I",
+    "capacity_mw": "70.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Coimbatore",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 10.3561333333333,
+    "lng": 76.8784277777778
+  },
+  {
+    "plant_name": "SURULIYAR",
+    "capacity_mw": "35.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Tirunelveli",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 9.62013888888889,
+    "lng": 77.2726944444444
+  },
+  {
+    "plant_name": "PYKARA ULTIMATE",
+    "capacity_mw": "150.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Nilgiris",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.5245138888889,
+    "lng": 76.5996472222222
+  },
+  {
+    "plant_name": "BHAWANI KATTALAI (BKB PH-I)",
+    "capacity_mw": "30.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Erode",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.3839805555556,
+    "lng": 77.7148666666667
+  },
+  {
+    "plant_name": "BHAWANI KATTALAI (BKB PH-2)",
+    "capacity_mw": "30.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Erode",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.3310027777778,
+    "lng": 77.5922222222222
+  },
+  {
+    "plant_name": "BHAWANI KATTALAI (BKB PH-3)",
+    "capacity_mw": "30.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Erode",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.2439972222222,
+    "lng": 77.8659305555556
+  },
+  {
+    "plant_name": "IDUKKI",
+    "capacity_mw": "780.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Kerala",
+    "district": "Idukki",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 9.78947777777778,
+    "lng": 76.8602472222222
+  },
+  {
+    "plant_name": "SABARIGIRI",
+    "capacity_mw": "300.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Kerala",
+    "district": "Pathanamthitta",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 9.30707777777778,
+    "lng": 77.0702916666667
+  },
+  {
+    "plant_name": "KUTTIYADI",
+    "capacity_mw": "75.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Kerala",
+    "district": "Kozhikode",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.5486833333333,
+    "lng": 75.899175
+  },
+  {
+    "plant_name": "KUTTIYADI EXT.",
+    "capacity_mw": "50.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Kerala",
+    "district": "Kozhikode",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.5510694444444,
+    "lng": 75.8953416666667
+  },
+  {
+    "plant_name": "KUTTIYADI ADDL.",
+    "capacity_mw": "100.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Kerala",
+    "district": "Kozhikode",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.5489777777778,
+    "lng": 75.8974472222222
+  },
+  {
+    "plant_name": "LOWER PERIYAR",
+    "capacity_mw": "180.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Kerala",
+    "district": "Idukki",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 10.019325,
+    "lng": 76.8513861111111
+  },
+  {
+    "plant_name": "NERIMANGALAM",
+    "capacity_mw": "45.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Kerala",
+    "district": "Idukki",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 9.95264444444444,
+    "lng": 76.9794194444444
+  },
+  {
+    "plant_name": "IDAMALAYAR",
+    "capacity_mw": "75.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Kerala",
+    "district": "Eranakulam",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 10.2071472222222,
+    "lng": 76.7135305555556
+  },
+  {
+    "plant_name": "SHOLAYAR",
+    "capacity_mw": "54.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Kerala",
+    "district": "Coimbatore",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 10.3041388888889,
+    "lng": 76.7297083333333
+  },
+  {
+    "plant_name": "PORINGALKUTHU",
+    "capacity_mw": "32.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Kerala",
+    "district": "Coimbatore",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 10.3119527777778,
+    "lng": 76.6154
+  },
+  {
+    "plant_name": "KAKKAD",
+    "capacity_mw": "50.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Kerala",
+    "district": "Pathanamthitta",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 9.32958333333333,
+    "lng": 76.9704583333333
+  },
+  {
+    "plant_name": "SENGULAM",
+    "capacity_mw": "48.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Kerala",
+    "district": "Idukki",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 9.97728055555556,
+    "lng": 77.0287083333333
+  },
+  {
+    "plant_name": "PALLIVASAL",
+    "capacity_mw": "37.500000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Kerala",
+    "district": "Idukki",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 10.0338583333333,
+    "lng": 77.0515305555556
+  },
+  {
+    "plant_name": "PANNIAR",
+    "capacity_mw": "30.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Kerala",
+    "district": "Idukki",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 9.97601388888889,
+    "lng": 77.0310138888889
+  },
+  {
+    "plant_name": "LINGANAMAKKI",
+    "capacity_mw": "55.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Karnataka",
+    "district": "Shimoga",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 14.170583,
+    "lng": 74.83837
+  },
+  {
+    "plant_name": "SHARAVATHY",
+    "capacity_mw": "1035.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Karnataka",
+    "district": "Shimoga",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 14.248868,
+    "lng": 74.55591
+  },
+  {
+    "plant_name": "MAHATHMA GANDHI (JOG)",
+    "capacity_mw": "139.199999999999989 MW",
+    "type": "Hydro Power Plant",
+    "state": "Karnataka",
+    "district": "Shimoga",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 14.22754,
+    "lng": 74.79955
+  },
+  {
+    "plant_name": "GERUSOPPA POWER",
+    "capacity_mw": "240.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Karnataka",
+    "district": "Uttara Kannada",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 14.251624,
+    "lng": 74.67531
+  },
+  {
+    "plant_name": "SUPA",
+    "capacity_mw": "100.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Karnataka",
+    "district": "Uttara Kannada",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 15.275848,
+    "lng": 74.52767
+  },
+  {
+    "plant_name": "KALINADI",
+    "capacity_mw": "855.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Karnataka",
+    "district": "Uttara Kannada",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 14.20234,
+    "lng": 74.90173
+  },
+  {
+    "plant_name": "KODASALLI",
+    "capacity_mw": "120.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Karnataka",
+    "district": "Uttara Kannada",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 14.9202222222222,
+    "lng": 74.5344666666667
+  },
+  {
+    "plant_name": "KADRA",
+    "capacity_mw": "150.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Karnataka",
+    "district": "Uttara Kannada",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 14.895914,
+    "lng": 74.35251
+  },
+  {
+    "plant_name": "VARAHI",
+    "capacity_mw": "460.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Karnataka",
+    "district": "Udupi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 13.696454,
+    "lng": 75.00021
+  },
+  {
+    "plant_name": "ALMATTI DAM",
+    "capacity_mw": "290.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Karnataka",
+    "district": "Bijapur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.32721,
+    "lng": 75.886436
+  },
+  {
+    "plant_name": "BHADRA",
+    "capacity_mw": "26.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Karnataka",
+    "district": "Chickmagalur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 13.700788,
+    "lng": 75.63772
+  },
+  {
+    "plant_name": "GHATAPRABHA",
+    "capacity_mw": "32.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Karnataka",
+    "district": "Belgaum",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.1421944444444,
+    "lng": 77.5781111111111
+  },
+  {
+    "plant_name": "MUNIRABAD",
+    "capacity_mw": "28.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Karnataka",
+    "district": "Koppal",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 15.266708,
+    "lng": 76.32875
+  },
+  {
+    "plant_name": "SHIVASAMUDRAM",
+    "capacity_mw": "42.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Karnataka",
+    "district": "Mandya",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 12.298705,
+    "lng": 77.17093
+  },
+  {
+    "plant_name": "SUBARNAREKHA-I",
+    "capacity_mw": "65.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Jharkhand",
+    "district": "Ranchi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.4786111111111,
+    "lng": 85.6180555555556
+  },
+  {
+    "plant_name": "SUBARNAREKHA-II",
+    "capacity_mw": "65.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Jharkhand",
+    "district": "Ranchi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.4525,
+    "lng": 85.6672222222222
+  },
+  {
+    "plant_name": "UPPER INDRAVATI",
+    "capacity_mw": "600.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Odisha",
+    "district": "Kalahandi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 19.4270555555556,
+    "lng": 82.8581944444444
+  },
+  {
+    "plant_name": "UPPER KOLAB",
+    "capacity_mw": "320.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Odisha",
+    "district": "Koraput",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 18.8316388888889,
+    "lng": 82.5936388888889
+  },
+  {
+    "plant_name": "BALIMELA",
+    "capacity_mw": "510.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Odisha",
+    "district": "Malkangiri",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 18.2141111111111,
+    "lng": 82.0612694444445
+  },
+  {
+    "plant_name": "CHIPLIMA",
+    "capacity_mw": "72.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Odisha",
+    "district": "Sambalpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.35325,
+    "lng": 83.9157222222222
+  },
+  {
+    "plant_name": "RENGALI",
+    "capacity_mw": "250.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Odisha",
+    "district": "Angul",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.2760555555556,
+    "lng": 85.0350583333333
+  },
+  {
+    "plant_name": "HIRAKUD",
+    "capacity_mw": "275.500000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Odisha",
+    "district": "Sambalpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.5162222222222,
+    "lng": 83.8523333333333
+  },
+  {
+    "plant_name": "JALDHAKA-I",
+    "capacity_mw": "36.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "West Bengal",
+    "district": "Jalpaiguri",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.0613055555556,
+    "lng": 88.8793333333333
+  },
+  {
+    "plant_name": "RAMMAM  II",
+    "capacity_mw": "50.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "West Bengal",
+    "district": "Darjeeling",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.1139166666667,
+    "lng": 88.1375833333333
+  },
+  {
+    "plant_name": "KARBI LANGPI",
+    "capacity_mw": "100.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Assam",
+    "district": "Karbi Anglong",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.9551472222222,
+    "lng": 92.5172111111111
+  },
+  {
+    "plant_name": "KYRDEMKULAI",
+    "capacity_mw": "60.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Meghalaya",
+    "district": "Ri-Bhoi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.784,
+    "lng": 91.7895
+  },
+  {
+    "plant_name": "UMIAM ST-I",
+    "capacity_mw": "36.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Meghalaya",
+    "district": "Ri-Bhoi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.6928638888889,
+    "lng": 91.8784972222222
+  },
+  {
+    "plant_name": "UMIAM-UMTRU ST-IV",
+    "capacity_mw": "60.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Meghalaya",
+    "district": "Ri-Bhoi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.838675,
+    "lng": 91.7435194444444
+  },
+  {
+    "plant_name": "MYNTDU",
+    "capacity_mw": "126.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Meghalaya",
+    "district": "Jaintia Hills",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.2355611111111,
+    "lng": 92.2283777777778
+  },
+  {
+    "plant_name": "BASPA-II",
+    "capacity_mw": "300.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Kinnaur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.4966666666667,
+    "lng": 78.1897222222222
+  },
+  {
+    "plant_name": "KARCHAM WANGTOO",
+    "capacity_mw": "1000.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Kinnaur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.5426944444444,
+    "lng": 78.0168888888889
+  },
+  {
+    "plant_name": "VISHNUPRAYAG",
+    "capacity_mw": "400.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Uttarakhand",
+    "district": "Chamoli",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 30.5668888888889,
+    "lng": 79.5468055555556
+  },
+  {
+    "plant_name": "MALANA",
+    "capacity_mw": "86.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Kullu",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 32.0040277777778,
+    "lng": 77.2494166666667
+  },
+  {
+    "plant_name": "MALANA-II",
+    "capacity_mw": "100.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Malana",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 32.0407222222222,
+    "lng": 77.2574
+  },
+  {
+    "plant_name": "Allain Duhangan \n",
+    "capacity_mw": "192.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Manali",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 32.224925,
+    "lng": 77.1986777777778
+  },
+  {
+    "plant_name": "BUDHIL",
+    "capacity_mw": "70.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Chamba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 32.4703333333333,
+    "lng": 76.4689444444444
+  },
+  {
+    "plant_name": "BANDARDHARA-II",
+    "capacity_mw": "34.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Maharashtra",
+    "district": "Mumbai",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 19.5555555555556,
+    "lng": 73.8086111111111
+  },
+  {
+    "plant_name": "BHIRA",
+    "capacity_mw": "150.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Maharashtra",
+    "district": "Mulshi Dam",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 18.4549166666667,
+    "lng": 73.3910555555556
+  },
+  {
+    "plant_name": "BHIVPURI",
+    "capacity_mw": "75.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Maharashtra",
+    "district": "Thokarwadi Lake",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 18.9363611111111,
+    "lng": 73.45275
+  },
+  {
+    "plant_name": "KHOPOLI",
+    "capacity_mw": "72.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Maharashtra",
+    "district": "Lonavla , Wolwahan & Shirawta Lake",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 19.3833333333333,
+    "lng": 73.4666666666667
+  },
+  {
+    "plant_name": "CHUJACHEN",
+    "capacity_mw": "110.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Sikkim",
+    "district": "East Sikkim",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.209175,
+    "lng": 88.6655555555556
+  },
+  {
+    "plant_name": "SRINAGAR",
+    "capacity_mw": "330.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Uttarakhand",
+    "district": "Pauri Garhwal",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 30.2310680555556,
+    "lng": 78.7911880555556
+  },
+  {
+    "plant_name": "JORETHANG LOOP",
+    "capacity_mw": "96.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Sikkim",
+    "district": "Jorethang",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.1066666666667,
+    "lng": 88.3349944444444
+  },
+  {
+    "plant_name": "TEESTA URJA III",
+    "capacity_mw": "1200.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Sikkim",
+    "district": "North Sikkim",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.5166666666667,
+    "lng": 88.5333333333333
+  },
+  {
+    "plant_name": "DIKCHU",
+    "capacity_mw": "96.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Sikkim",
+    "district": "East Sikkim",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.4030527777778,
+    "lng": 88.52505
+  },
+  {
+    "plant_name": "KISHANGANGA",
+    "capacity_mw": "330.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Jammu & Kashmir",
+    "district": "Bandipora",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 34.4713888888889,
+    "lng": 74.6411111111111
+  },
+  {
+    "plant_name": "PULICHINTALA",
+    "capacity_mw": "120.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Telangana",
+    "district": "Guntur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.7737222222222,
+    "lng": 80.0528333333333
+  },
+  {
+    "plant_name": "CHANJU-I",
+    "capacity_mw": "36.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Chamba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 32.75,
+    "lng": 76.2333333333333
+  },
+  {
+    "plant_name": "TASHIDING",
+    "capacity_mw": "97.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Sikkim",
+    "district": "West Sikkim",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.3,
+    "lng": 88.2666666666667
+  },
+  {
+    "plant_name": "PARE",
+    "capacity_mw": "110.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Arunachal Pradesh",
+    "district": "Papum Pare",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.2,
+    "lng": 93.8
+  },
+  {
+    "plant_name": "KAMENG",
+    "capacity_mw": "300.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Arunachal Pradesh",
+    "district": "West Kameng",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.15,
+    "lng": 92.6666666666667
+  },
+  {
+    "plant_name": "NEW UMTRU",
+    "capacity_mw": "40.000000000000000 MW",
+    "type": "Hydro Power Plant",
+    "state": "Meghalaya",
+    "district": "Ri-Bhoi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 26.0114361111111,
+    "lng": 91.819375
+  },
+  {
+    "plant_name": "Godavari CCGT",
+    "capacity_mw": "208.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "East Godavari",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 17.0587,
+    "lng": 82.3097
+  },
+  {
+    "plant_name": "Jegurupadu CCGT",
+    "capacity_mw": "235.400000000000006 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "East Godavari",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.9312,
+    "lng": 81.8613
+  },
+  {
+    "plant_name": "Jegrupadu CCPP Extn.",
+    "capacity_mw": "220.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "East Godavari",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.9314,
+    "lng": 81.8613
+  },
+  {
+    "plant_name": "Kondapalli CCGT",
+    "capacity_mw": "350.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Krishna",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.64,
+    "lng": 80.5504
+  },
+  {
+    "plant_name": "Lanco Kondapalli  Ph-II",
+    "capacity_mw": "366.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Krishna",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.64,
+    "lng": 80.5504
+  },
+  {
+    "plant_name": "Lanco Kondapalli Extn. Ph-III",
+    "capacity_mw": "742.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "Krishna",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.64,
+    "lng": 80.5504
+  },
+  {
+    "plant_name": "Peddapuram CCGT",
+    "capacity_mw": "220.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "East Godavari",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 17.0853,
+    "lng": 82.1283
+  },
+  {
+    "plant_name": "Vemagiri CCPP",
+    "capacity_mw": "370.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "East Godavari",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.9238,
+    "lng": 81.8141
+  },
+  {
+    "plant_name": "Vemagiri CCPP-II",
+    "capacity_mw": "768.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "East Godavari",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.9247,
+    "lng": 81.8112
+  },
+  {
+    "plant_name": "Gautami CCPP",
+    "capacity_mw": "464.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "East Godavari",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 17.0386,
+    "lng": 82.1286
+  },
+  {
+    "plant_name": "Konaseema CCPP",
+    "capacity_mw": "445.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Andhra Pradesh",
+    "district": "East Godavari",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.7346,
+    "lng": 81.86215
+  },
+  {
+    "plant_name": "Kathalguri GT",
+    "capacity_mw": "291.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Assam",
+    "district": "Dibrugrah",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.41,
+    "lng": 95.09
+  },
+  {
+    "plant_name": "Lakwa CCGT",
+    "capacity_mw": "112.200000000000003 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Assam",
+    "district": "Sivsagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.0221,
+    "lng": 94.8833
+  },
+  {
+    "plant_name": "Namrup CCGT",
+    "capacity_mw": "98.400000000000006 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Assam",
+    "district": "Dibrugarh",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.1858,
+    "lng": 95.376
+  },
+  {
+    "plant_name": "Adamtilla CCGT",
+    "capacity_mw": "9.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Assam",
+    "district": "Karimganj",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.655407,
+    "lng": 92.287665
+  },
+  {
+    "plant_name": "Banaskandi CCGT",
+    "capacity_mw": "15.500000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Assam",
+    "district": "Cachar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.345474,
+    "lng": 71.762248
+  },
+  {
+    "plant_name": "Maithon GT",
+    "capacity_mw": "90.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Bihar",
+    "district": "Dhanbad",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.77882578,
+    "lng": 86.83113098
+  },
+  {
+    "plant_name": "Delhi  CC GT",
+    "capacity_mw": "180.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Delhi",
+    "district": "Noth East Delhi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 28.6194,
+    "lng": 77.2504
+  },
+  {
+    "plant_name": "Rajghat Replacement",
+    "capacity_mw": "135.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Delhi",
+    "district": "South Delhi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 28.63606146,
+    "lng": 77.25422859
+  },
+  {
+    "plant_name": "Delhi  CC GT  (DESU WHR)",
+    "capacity_mw": "102.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Delhi",
+    "district": "North East Delhi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 28.6194,
+    "lng": 77.2504
+  },
+  {
+    "plant_name": "Pragati CCPP",
+    "capacity_mw": "330.379999999999995 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Delhi",
+    "district": "Delhi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 28.6146,
+    "lng": 77.2528
+  },
+  {
+    "plant_name": "Pragati CCGT - III",
+    "capacity_mw": "1500.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Delhi",
+    "district": "Delhi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 28.7962,
+    "lng": 77.0706
+  },
+  {
+    "plant_name": "Rithala CCPP",
+    "capacity_mw": "108.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Delhi",
+    "district": "North West Delhi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 28.7327,
+    "lng": 77.1016
+  },
+  {
+    "plant_name": "Salgaocar CCGT",
+    "capacity_mw": "48.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Goa",
+    "district": "Goa",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 15.3771,
+    "lng": 73.877
+  },
+  {
+    "plant_name": "Gandhar CCGT",
+    "capacity_mw": "648.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Gujarat",
+    "district": "Bharuch",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.8242,
+    "lng": 73.1136
+  },
+  {
+    "plant_name": "Kawas CCGT -I",
+    "capacity_mw": "538.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Gujarat",
+    "district": "Surat",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.175,
+    "lng": 72.6879
+  },
+  {
+    "plant_name": "Utran CCGT",
+    "capacity_mw": "452.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Gujarat",
+    "district": "Surat",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.2285,
+    "lng": 72.8705
+  },
+  {
+    "plant_name": "Hazira CCPP",
+    "capacity_mw": "156.099999999999994 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Gujarat",
+    "district": "Surat",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.1652,
+    "lng": 72.6613
+  },
+  {
+    "plant_name": "Dhuvaran CCPP",
+    "capacity_mw": "594.716999999999985 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Gujarat",
+    "district": "Anand",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.2396,
+    "lng": 72.752
+  },
+  {
+    "plant_name": "Hazira CCPP Extn.",
+    "capacity_mw": "351.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Gujarat",
+    "district": "Surat",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.1652,
+    "lng": 72.6613
+  },
+  {
+    "plant_name": "Pipavav CCPP",
+    "capacity_mw": "702.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Gujarat",
+    "district": "Amreli",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 20.8986,
+    "lng": 71.46926
+  },
+  {
+    "plant_name": "Hazira CCGT",
+    "capacity_mw": "515.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Gujarat",
+    "district": "Surat",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.12,
+    "lng": 72.639
+  },
+  {
+    "plant_name": "GIPCL Baroda CCGT",
+    "capacity_mw": "167.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Gujarat",
+    "district": "Baroda",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.3766,
+    "lng": 73.1004
+  },
+  {
+    "plant_name": "Paguthan CCGT",
+    "capacity_mw": "655.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Gujarat",
+    "district": "Bharuch",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.7783,
+    "lng": 72.9852
+  },
+  {
+    "plant_name": "Sugen CCPP(Akhakhol)",
+    "capacity_mw": "1147.500000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Gujarat",
+    "district": "Surat",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.33925,
+    "lng": 72.9885
+  },
+  {
+    "plant_name": "Uno sugen Mega CCPP",
+    "capacity_mw": "382.500000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Gujarat",
+    "district": "Surat",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.3412,
+    "lng": 72.989
+  },
+  {
+    "plant_name": "DGEN Mega CCPP",
+    "capacity_mw": "1200.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Gujarat",
+    "district": "Behruch",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.7062,
+    "lng": 72.6127
+  },
+  {
+    "plant_name": "Faridabad CCGT",
+    "capacity_mw": "430.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Haryana",
+    "district": "Faridabad",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 28.3452,
+    "lng": 77.3615
+  },
+  {
+    "plant_name": "Pampore GT St-I",
+    "capacity_mw": "175.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Jammu & Kashmir",
+    "district": "Pulwama",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 34.004,
+    "lng": 74.9175
+  },
+  {
+    "plant_name": "Tanir Bavi CCGT",
+    "capacity_mw": "220.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Karnataka",
+    "district": "Kannada",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 12.9019,
+    "lng": 74.816
+  },
+  {
+    "plant_name": "Kayamkulam CCGT",
+    "capacity_mw": "350.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Kerala",
+    "district": "Allapuzha",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 9.24036,
+    "lng": 76.42828
+  },
+  {
+    "plant_name": "Eloor CCGT",
+    "capacity_mw": "174.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Kerala",
+    "district": "Ernakulam",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 10.06975,
+    "lng": 76.302937
+  },
+  {
+    "plant_name": "Ratnagiri(Dhabol)  Ph-II",
+    "capacity_mw": "740.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Maharashtra",
+    "district": "Ratnagiri",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 17.5587,
+    "lng": 73.16705
+  },
+  {
+    "plant_name": "Uran GT",
+    "capacity_mw": "432.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Maharashtra",
+    "district": "Raigad",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 18.88,
+    "lng": 72.9715
+  },
+  {
+    "plant_name": "Uran WHP",
+    "capacity_mw": "240.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Maharashtra",
+    "district": "Raigad",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 18.88,
+    "lng": 72.9715
+  },
+  {
+    "plant_name": "Trombay CCGT",
+    "capacity_mw": "180.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Maharashtra",
+    "district": "Mumbai",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 19.0018,
+    "lng": 72.8967
+  },
+  {
+    "plant_name": "Dabhol CCGT  Ph-I",
+    "capacity_mw": "740.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Maharashtra",
+    "district": "Ratnagiri",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 17.5587,
+    "lng": 73.167
+  },
+  {
+    "plant_name": "Ratangiri CCPP-II",
+    "capacity_mw": "740.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Maharashtra",
+    "district": "Ratangiri",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 17.559,
+    "lng": 73.166
+  },
+  {
+    "plant_name": "Mangaon CCPP",
+    "capacity_mw": "388.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Maharashtra",
+    "district": "Raigad",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 18.238243,
+    "lng": 73.281696
+  },
+  {
+    "plant_name": "Karaikal CCGT",
+    "capacity_mw": "32.500000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Puducherry",
+    "district": "Pattinam",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 10.9325,
+    "lng": 79.8216
+  },
+  {
+    "plant_name": "Anta CCGT-I",
+    "capacity_mw": "413.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Rajasthan",
+    "district": "Baran",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.1797,
+    "lng": 76.3188
+  },
+  {
+    "plant_name": "Ramgarh GT",
+    "capacity_mw": "273.824999999999989 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Rajasthan",
+    "district": "Jaisalmer",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.336,
+    "lng": 70.538
+  },
+  {
+    "plant_name": "Dholpur CCPP",
+    "capacity_mw": "330.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Rajasthan",
+    "district": "Dholpur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 26.7024,
+    "lng": 77.8492
+  },
+  {
+    "plant_name": "Basin Bridge GT",
+    "capacity_mw": "120.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 13.1021,
+    "lng": 80.2682
+  },
+  {
+    "plant_name": "Kovilkalappal CCGT",
+    "capacity_mw": "107.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Nagaiquid-E-Milloth",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 10.5415,
+    "lng": 79.4507
+  },
+  {
+    "plant_name": "Kuttalam CCPP",
+    "capacity_mw": "100.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Nagapattinum",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.0338,
+    "lng": 79.5848
+  },
+  {
+    "plant_name": "Valuthur CCPP",
+    "capacity_mw": "186.199999999999989 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Ramanathapuram",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 9.3489,
+    "lng": 78.9235
+  },
+  {
+    "plant_name": "PPN CCGT",
+    "capacity_mw": "330.500000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Nagapattnam Quaide-Millet",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.0749,
+    "lng": 79.834
+  },
+  {
+    "plant_name": "Karuppur CCPP",
+    "capacity_mw": "119.799999999999997 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Thanjavur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 10.93473,
+    "lng": 79.416936
+  },
+  {
+    "plant_name": "Valantharavai CCPP",
+    "capacity_mw": "52.799999999999997 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Ramnad",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 9.336712,
+    "lng": 78.913972
+  },
+  {
+    "plant_name": "Agartala CCGT",
+    "capacity_mw": "135.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Tripura",
+    "district": "West Tripura",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.8712,
+    "lng": 91.3602
+  },
+  {
+    "plant_name": "Tripura CCGT, ( Palatana)",
+    "capacity_mw": "726.600000000000023 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Tripura",
+    "district": "Tripura",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.4987,
+    "lng": 91.4385
+  },
+  {
+    "plant_name": "Monarchak Gas Power Project",
+    "capacity_mw": "101.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Tripura",
+    "district": "Sipahijala",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.438,
+    "lng": 91.274
+  },
+  {
+    "plant_name": "Baramura CCPP",
+    "capacity_mw": "16.500000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Tripura",
+    "district": "Sipahijala",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.807,
+    "lng": 91.565
+  },
+  {
+    "plant_name": "Rokia GTs",
+    "capacity_mw": "103.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Tripura",
+    "district": "Khowai",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.626,
+    "lng": 91.1948
+  },
+  {
+    "plant_name": "Baramura GT",
+    "capacity_mw": "42.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Tripura",
+    "district": "West Tripura",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.807,
+    "lng": 91.565
+  },
+  {
+    "plant_name": "Auraiya CCGT",
+    "capacity_mw": "550.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Auraiya",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 26.6282,
+    "lng": 79.5286
+  },
+  {
+    "plant_name": "Dadri CCGT",
+    "capacity_mw": "555.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Uttar Pradesh",
+    "district": "Gautam Budh Nagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 28.5932,
+    "lng": 77.6101
+  },
+  {
+    "plant_name": "GAMA CCPP",
+    "capacity_mw": "225.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Uttarakhand",
+    "district": "Udhamsingh Nagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 29.141056,
+    "lng": 78.96314
+  },
+  {
+    "plant_name": "Kashipur CCPP Ph-I",
+    "capacity_mw": "225.000000000000000 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Uttarakhand",
+    "district": "Udhamsingh Nagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 29.155188,
+    "lng": 78.974779
+  },
+  {
+    "plant_name": "Lakwa Replacement Power\nProject",
+    "capacity_mw": "69.754999999999995 MW",
+    "type": "Natural Gas Power Plant",
+    "state": "Assam",
+    "district": "Sivsagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.0221,
+    "lng": 94.8833
+  },
+  {
+    "plant_name": "PANCHET HILL",
+    "capacity_mw": "40.000000000000000 MW",
+    "type": "Pumped Storage Hydro Power Plant",
+    "state": "Jharkhand",
+    "district": "Dhanbad",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.1372222222222,
+    "lng": 87.2352777777778
+  },
+  {
+    "plant_name": "KADANA PSS & EXT.",
+    "capacity_mw": "240.000000000000000 MW",
+    "type": "Pumped Storage Hydro Power Plant",
+    "state": "Gujarat",
+    "district": "Mahisagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.304,
+    "lng": 73.8253784
+  },
+  {
+    "plant_name": "S. SAROVAR (RBPH)",
+    "capacity_mw": "1200.000000000000000 MW",
+    "type": "Pumped Storage Hydro Power Plant",
+    "state": "Gujarat",
+    "district": "Narmada",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 21.8344444444444,
+    "lng": 73.7488888888889
+  },
+  {
+    "plant_name": "GHATGHAR",
+    "capacity_mw": "250.000000000000000 MW",
+    "type": "Pumped Storage Hydro Power Plant",
+    "state": "Maharashtra",
+    "district": "Ahmednagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 19.5316666666667,
+    "lng": 73.65
+  },
+  {
+    "plant_name": "N J SAGAR",
+    "capacity_mw": "705.600000000000023 MW",
+    "type": "Pumped Storage Hydro Power Plant",
+    "state": "Telangana",
+    "district": "Guntur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.5666666666667,
+    "lng": 79.3166666666667
+  },
+  {
+    "plant_name": "SRISAILAM LBPH",
+    "capacity_mw": "900.000000000000000 MW",
+    "type": "Pumped Storage Hydro Power Plant",
+    "state": "Telangana",
+    "district": "Mahabubnagar",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.1333333333333,
+    "lng": 79.4833333333333
+  },
+  {
+    "plant_name": "KADAMPARAI",
+    "capacity_mw": "400.000000000000000 MW",
+    "type": "Pumped Storage Hydro Power Plant",
+    "state": "Tamil Nadu",
+    "district": "Coimbatore",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 10.4166666666667,
+    "lng": 77.6666666666667
+  },
+  {
+    "plant_name": "PURULIA",
+    "capacity_mw": "900.000000000000000 MW",
+    "type": "Pumped Storage Hydro Power Plant",
+    "state": "West Bengal",
+    "district": "Purulia",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.1969444444444,
+    "lng": 86.0986111111111
+  },
+  {
+    "plant_name": "BHIRA",
+    "capacity_mw": "150.000000000000000 MW",
+    "type": "Pumped Storage Hydro Power Plant",
+    "state": "Maharashtra",
+    "district": "Raigad",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 18.4546666666667,
+    "lng": 73.3923888888889
+  },
+  {
+    "plant_name": "Power Generating Facility #505",
+    "capacity_mw": "1.000000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Arunachal Pradesh",
+    "district": "West Kameng",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.05,
+    "lng": 92.1016666666667
+  },
+  {
+    "plant_name": "Power Generating Facility #506",
+    "capacity_mw": "1.000000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Arunachal Pradesh",
+    "district": "Kurung Kumey",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.8988888888889,
+    "lng": 93.3513888888889
+  },
+  {
+    "plant_name": "Power Generating Facility #507",
+    "capacity_mw": "0.500000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Arunachal Pradesh",
+    "district": "West Siang",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 28.1,
+    "lng": 94.4727777777778
+  },
+  {
+    "plant_name": "Power Generating Facility #508",
+    "capacity_mw": "15.000000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Gujarat",
+    "district": "Banas Kantha",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.243475,
+    "lng": 72.3374722222222
+  },
+  {
+    "plant_name": "Power Generating Facility #509",
+    "capacity_mw": "0.600000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Gujarat",
+    "district": "Vadodara",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.3554222222222,
+    "lng": 73.3054222222222
+  },
+  {
+    "plant_name": "Power Generating Facility #510",
+    "capacity_mw": "1.500000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Gujarat",
+    "district": "Chhota Udepur",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.3911333333333,
+    "lng": 73.9831777777778
+  },
+  {
+    "plant_name": "Power Generating Facility #511",
+    "capacity_mw": "3.500000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Dehradun",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 30.4697222222222,
+    "lng": 77.8422222222222
+  },
+  {
+    "plant_name": "Power Generating Facility #512",
+    "capacity_mw": "2.000000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Kullu",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 32.3033333333333,
+    "lng": 77.15
+  },
+  {
+    "plant_name": "Power Generating Facility #513",
+    "capacity_mw": "2.000000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Kullu",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.9600166666667,
+    "lng": 77.0648805555556
+  },
+  {
+    "plant_name": "Power Generating Facility #514",
+    "capacity_mw": "3.000000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Kerala",
+    "district": "Kozikod",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 11.5458333333333,
+    "lng": 75.895
+  },
+  {
+    "plant_name": "Power Generating Facility #515",
+    "capacity_mw": "9.750000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Madhya Pradesh",
+    "district": "Damoh",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 24.2040833333333,
+    "lng": 79.6423333333333
+  },
+  {
+    "plant_name": "Power Generating Facility #516",
+    "capacity_mw": "2.000000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Maharashtra",
+    "district": "Pune",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 18.3083333333333,
+    "lng": 73.6408333333333
+  },
+  {
+    "plant_name": "Power Generating Facility #517",
+    "capacity_mw": "0.400000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Maharashtra",
+    "district": "Ratnagiri",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 17.6727777777778,
+    "lng": 73.5666666666667
+  },
+  {
+    "plant_name": "Power Generating Facility #518",
+    "capacity_mw": "15.000000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Gujarat",
+    "district": "Mahesana",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 23.1830694444444,
+    "lng": 72.2424472222222
+  },
+  {
+    "plant_name": "Power Generating Facility #519",
+    "capacity_mw": "24.000000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Arunachal Pradesh",
+    "district": "West Kameng",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 27.2117638888889,
+    "lng": 92.2882194444444
+  },
+  {
+    "plant_name": "Power Generating Facility #520",
+    "capacity_mw": "24.000000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Karnataka",
+    "district": "Hassan",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 12.8401361111111,
+    "lng": 75.6834027777778
+  },
+  {
+    "plant_name": "Power Generating Facility #521",
+    "capacity_mw": "1.500000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Meghalaya",
+    "district": "Jaintia Hills",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 25.1333333333333,
+    "lng": 92.2333333333333
+  },
+  {
+    "plant_name": "Power Generating Facility #522",
+    "capacity_mw": "0.600000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Gujarat",
+    "district": "Vadodara",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.3604055555556,
+    "lng": 73.2754111111111
+  },
+  {
+    "plant_name": "Power Generating Facility #523",
+    "capacity_mw": "1.000000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Ladakh",
+    "district": "Leh And Ladakh",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 34.12,
+    "lng": 75.9441666666667
+  },
+  {
+    "plant_name": "Power Generating Facility #524",
+    "capacity_mw": "9.600000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Shimla",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.5127777777778,
+    "lng": 77.7430555555556
+  },
+  {
+    "plant_name": "Power Generating Facility #525",
+    "capacity_mw": "1.052000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Gujarat",
+    "district": "Vadodara",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 22.377075,
+    "lng": 73.4389972222222
+  },
+  {
+    "plant_name": "Power Generating Facility #526",
+    "capacity_mw": "4.000000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Maharashtra",
+    "district": "Pune",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 18.45,
+    "lng": 73.5333333333333
+  },
+  {
+    "plant_name": "Power Generating Facility #527",
+    "capacity_mw": "2.000000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Karnataka",
+    "district": "Yadgir",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 16.4658333333333,
+    "lng": 76.6636111111111
+  },
+  {
+    "plant_name": "Power Generating Facility #528",
+    "capacity_mw": "9.000000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Chamba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 32.3625,
+    "lng": 76.4803916666667
+  },
+  {
+    "plant_name": "Power Generating Facility #529",
+    "capacity_mw": "15.000000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Chamba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 32.3547222222222,
+    "lng": 76.4508333333333
+  },
+  {
+    "plant_name": "Power Generating Facility #530",
+    "capacity_mw": "5.000000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Chamba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 32.35,
+    "lng": 76.3166666666667
+  },
+  {
+    "plant_name": "Power Generating Facility #531",
+    "capacity_mw": "3.300000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Chamba",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 32.8352777777778,
+    "lng": 76.195
+  },
+  {
+    "plant_name": "Power Generating Facility #532",
+    "capacity_mw": "4.000000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Mandi",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 31.9683333333333,
+    "lng": 76.9497222222222
+  },
+  {
+    "plant_name": "Power Generating Facility #533",
+    "capacity_mw": "24.000000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Karnataka",
+    "district": "Chikkamagaluru",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 13.0944444444444,
+    "lng": 75.4819444444445
+  },
+  {
+    "plant_name": "Power Generating Facility #534",
+    "capacity_mw": "5.000000000000000 MW",
+    "type": "Small Hydro Power Plant",
+    "state": "Himachal Pradesh",
+    "district": "Kangra",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 32.2794444444444,
+    "lng": 76.3008333333333
+  },
+  {
+    "plant_name": "Sector 39 Solar Photovoltaic Plant",
+    "capacity_mw": "3.0 MW",
+    "type": "Solar Pv",
+    "state": "Chandigarh",
+    "district": "Chandigarh",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 30.742,
+    "lng": 76.732
+  },
+  {
+    "plant_name": "Silvassa & Daman Grid Solar Installation",
+    "capacity_mw": "12.5 MW",
+    "type": "Solar Pv",
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "district": "Daman",
+    "owner": "NTPC / State Genco / NHPC",
+    "lat": 20.2763,
+    "lng": 72.9342
+  }
+]

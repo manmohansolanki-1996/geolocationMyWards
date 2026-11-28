@@ -1,0 +1,211 @@
+[
+  {
+    "name": "Chilika Lake (Asia's Largest Brackish Water Lagoon)",
+    "type": "Coastal Lagoon & Ramsar Wetland",
+    "state": "Odisha",
+    "district": "Puri / Khordha / Ganjam",
+    "area_sqkm": 1165.0,
+    "salinity": "Brackish Water",
+    "key_feature": "Irrawaddy Dolphins, Nalaban Bird Sanctuary, Kalijai Temple",
+    "lat": 19.7167,
+    "lng": 85.3167
+  },
+  {
+    "name": "Wular Lake (One of Asia's Largest Freshwater Lakes)",
+    "type": "Tectonic Freshwater Lake & Ramsar Site",
+    "state": "Jammu & Kashmir",
+    "district": "Bandipora",
+    "area_sqkm": 189.0,
+    "salinity": "Freshwater",
+    "key_feature": "Jhelum River Basin, Water Chestnut & Fish Production",
+    "lat": 34.35,
+    "lng": 74.55
+  },
+  {
+    "name": "Dal Lake (Jewel in the Crown of Kashmir)",
+    "type": "Urban Himalayan Freshwater Lake",
+    "state": "Jammu & Kashmir",
+    "district": "Srinagar",
+    "area_sqkm": 21.1,
+    "salinity": "Freshwater",
+    "key_feature": "Houseboats, Shikara Rides, Floating Vegetable Gardens, Mughal Gardens",
+    "lat": 34.11,
+    "lng": 74.87
+  },
+  {
+    "name": "Pangong Tso (High Altitude Endorheic Salt Lake)",
+    "type": "High-Altitude Endorheic Lake (4,225m MSL)",
+    "state": "Ladakh",
+    "district": "Leh Ladakh",
+    "area_sqkm": 699.0,
+    "salinity": "Saline / Brackish",
+    "key_feature": "Changes Color (Blue to Red), Indo-China Border (Line of Actual Control)",
+    "lat": 33.7595,
+    "lng": 78.6674
+  },
+  {
+    "name": "Tso Moriri (Mountain Lake Ramsar Site)",
+    "type": "High-Altitude Freshwater to Brackish Wetland",
+    "state": "Ladakh",
+    "district": "Leh Ladakh (Changthang)",
+    "area_sqkm": 120.0,
+    "salinity": "Brackish",
+    "key_feature": "Black-Necked Crane Breeding Ground, Bar-Headed Goose",
+    "lat": 32.9,
+    "lng": 78.31
+  },
+  {
+    "name": "Loktak Lake (World's Only Floating Lake)",
+    "type": "Freshwater Lake & Ramsar Site",
+    "state": "Manipur",
+    "district": "Bishnupur",
+    "area_sqkm": 287.0,
+    "salinity": "Freshwater",
+    "key_feature": "Heterogeneous mass of vegetation (Phumdis), Keibul Lamjao National Park",
+    "lat": 24.55,
+    "lng": 93.8
+  },
+  {
+    "name": "Vembanad Lake (Longest Lake in India - 96.5 km)",
+    "type": "Estuarine Wetland Lagoon & Ramsar Site",
+    "state": "Kerala",
+    "district": "Alappuzha / Kottayam / Ernakulam",
+    "area_sqkm": 2033.0,
+    "salinity": "Freshwater / Brackish",
+    "key_feature": "Nehru Trophy Boat Race (Vallam Kali), Kumarakom Bird Sanctuary",
+    "lat": 9.6,
+    "lng": 76.4
+  },
+  {
+    "name": "Sambhar Salt Lake (India's Largest Inland Salt Lake)",
+    "type": "Saline Playa Lake & Ramsar Site",
+    "state": "Rajasthan",
+    "district": "Jaipur / Nagaur / Ajmer",
+    "area_sqkm": 230.0,
+    "salinity": "Hypersaline",
+    "key_feature": "Major Salt Producing Centre (9% of India's Salt), Flamingo Sanctuary",
+    "lat": 26.9,
+    "lng": 75.0
+  },
+  {
+    "name": "Lonar Lake (Meteorite Impact Crater Lake)",
+    "type": "Hyper-Alkaline Geo-Heritage Crater Lake",
+    "state": "Maharashtra",
+    "district": "Buldhana",
+    "area_sqkm": 1.13,
+    "salinity": "Saline & Alkaline",
+    "key_feature": "Formed 52,000 Years Ago by Meteorite Impact, Pink Color Phenomenon",
+    "lat": 19.975,
+    "lng": 76.505
+  },
+  {
+    "name": "Nainital Lake (Naini Tal - Eye-Shaped Natural Lake)",
+    "type": "Kumaon Himalayan Freshwater Lake",
+    "state": "Uttarakhand",
+    "district": "Nainital",
+    "area_sqkm": 0.48,
+    "salinity": "Freshwater",
+    "key_feature": "Surrounded by 7 Hills (Ayarpata, Naina Peak), Naina Devi Temple, Yachting",
+    "lat": 29.39,
+    "lng": 79.45
+  },
+  {
+    "name": "Bhimtal Lake",
+    "type": "Himalayan C-Shaped Freshwater Lake (Largest in Kumaon)",
+    "state": "Uttarakhand",
+    "district": "Nainital",
+    "area_sqkm": 0.47,
+    "salinity": "Freshwater",
+    "key_feature": "Island with Victorian Aquarium in Center, Masonry Dam Built in 1883",
+    "lat": 29.35,
+    "lng": 79.56
+  },
+  {
+    "name": "Nauku Chiatal (Nine-Cornered Lake)",
+    "type": "Deepest Lake in Nainital District (40.3m)",
+    "state": "Uttarakhand",
+    "district": "Nainital",
+    "area_sqkm": 0.35,
+    "salinity": "Freshwater",
+    "key_feature": "Nine Angles, Rare Lotus Flowers, Migratory Birds & Kayaking",
+    "lat": 29.319,
+    "lng": 79.584
+  },
+  {
+    "name": "Upper Lake (Bhojtal - Raja Bhoj 11th Century Lake)",
+    "type": "Man-Made Freshwater Lake & Ramsar Site",
+    "state": "Madhya Pradesh",
+    "district": "Bhopal",
+    "area_sqkm": 31.0,
+    "salinity": "Freshwater",
+    "key_feature": "Oldest Man-Made Lake in Central India, Provides 40% of Bhopal's Drinking Water",
+    "lat": 23.25,
+    "lng": 77.35
+  },
+  {
+    "name": "Hussain Sagar Lake",
+    "type": "Heart-Shaped Artificial Lake (Built 1563)",
+    "state": "Telangana",
+    "district": "Hyderabad",
+    "area_sqkm": 5.7,
+    "salinity": "Freshwater",
+    "key_feature": "Monolithic 18m Buddha Statue on Gibraltar Rock, Necklace Road",
+    "lat": 17.4239,
+    "lng": 78.4738
+  },
+  {
+    "name": "Pulicat Lake (Second Largest Brackish Lagoon in India)",
+    "type": "Coastal Lagoon & Bird Sanctuary",
+    "state": "Andhra Pradesh / Tamil Nadu",
+    "district": "Tirupati / Tiruvallur",
+    "area_sqkm": 450.0,
+    "salinity": "Brackish",
+    "key_feature": "Separated from Bay of Bengal by Sriharikota Barrier Island (ISRO)",
+    "lat": 13.67,
+    "lng": 80.2
+  },
+  {
+    "name": "Keetham Lake (Sur Sarovar Bird Sanctuary)",
+    "type": "Wetland Bird Sanctuary & Bear Rescue Facility",
+    "state": "Uttar Pradesh",
+    "district": "Agra",
+    "area_sqkm": 7.13,
+    "salinity": "Freshwater",
+    "key_feature": "Ramsar Site, Largest Sloth Bear Rescue Centre, Migratory Waterfowl",
+    "lat": 27.25,
+    "lng": 77.85
+  },
+  {
+    "name": "Ramgarh Tal",
+    "type": "Natural Oxbow Lake & Tourism Hub",
+    "state": "Uttar Pradesh",
+    "district": "Gorakhpur",
+    "area_sqkm": 7.23,
+    "salinity": "Freshwater",
+    "key_feature": "Gorakhpur Waterfront Development, Boating, Migratory Birds",
+    "lat": 26.74,
+    "lng": 83.41
+  },
+  {
+    "name": "Barua Sagar Tal",
+    "type": "Historic 260-Year-Old Artificial Lake",
+    "state": "Uttar Pradesh",
+    "district": "Jhansi",
+    "area_sqkm": 2.5,
+    "salinity": "Freshwater",
+    "key_feature": "Built by Raja Udit Singh of Orchha, Historic Bundela Fort Overlook",
+    "lat": 25.37,
+    "lng": 78.73
+  },
+  {
+    "name": "Bela Taal (Jaitpur)",
+    "type": "Historic Chandel-Era Lake (Built 8th Century)",
+    "state": "Uttar Pradesh",
+    "district": "Mahoba",
+    "area_sqkm": 3.1,
+    "salinity": "Freshwater",
+    "key_feature": "Medieval Chandel Dynasty Architecture, Agricultural Irrigation",
+    "lat": 25.26,
+    "lng": 79.58
+  }
+]
